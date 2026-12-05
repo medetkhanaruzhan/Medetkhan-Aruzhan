@@ -1,0 +1,32 @@
+@startuml
+start
+:Render localized login form;
+:Receive HTTPS POST;
+if (Valid CSRF and form fields?) then (yes)
+  :Check persistent account and source buckets;
+  if (Throttled?) then (yes)
+    :Return generic failure;
+    stop
+  else (no)
+    :Load account and verify password\nwith comparable path for unknown account;
+    if (Enabled account and valid credentials?) then (yes)
+      :Update successful-login throttle state;
+      :Rehash password if needed;
+      :Regenerate session credential and create authenticated state\nwith account ID, version and timestamps;
+      :React requests dashboard data;
+      :Authorize enabled account, version and session expiry;
+      if (Session authorized?) then (yes)
+        :Return protected dashboard data to React;
+      else (no)
+        :Clear invalid session and return to login;
+      endif
+    else (no)
+      :Atomically record failed attempt;
+      :Return generic failure;
+    endif
+  endif
+else (no)
+  :Reject invalid token or show validation feedback;
+endif
+stop
+@enduml

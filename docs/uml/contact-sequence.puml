@@ -1,0 +1,51 @@
+@startuml
+actor Visitor
+participant Frontend
+participant "CSRF middleware" as CSRF
+participant Controller
+participant Validator
+participant "ContactService" as Service
+database Database
+participant Response
+
+Visitor -> Frontend : Open contact form
+Frontend -> Controller : GET /api/v1/contact-token
+Controller -> Response : Return short-lived form token and server timestamp
+Response --> Visitor : 200 localized form
+Visitor -> Frontend : Enter name, reply email and message
+Frontend -> CSRF : POST /api/v1/contact with fields and token
+alt Missing or invalid token
+ CSRF -> Response : 403 safe localized feedback
+else Valid token
+ CSRF -> Controller : Dispatch allowed request
+ Controller -> Validator : Check types, lengths and email
+ alt Invalid fields
+  Validator --> Controller : Field error codes
+  Controller -> Response : 422 localized field errors
+ else Valid fields
+  Validator --> Controller : Validated fields
+  Controller -> Service : Submit with anti-spam context
+  Service -> Service : Check honeypot and server-held form age
+  alt Failed spam signals
+   Service --> Controller : Rejected
+   Controller -> Response : Safe localized rejection
+  else Spam signals passed
+   Service -> Database : Atomically check limit and insert with bound values
+   alt Threshold reached
+    Database --> Service : No insert
+    Service --> Controller : Throttled
+    Controller -> Response : 429 localized feedback
+   else Persistence failure
+    Database --> Service : Rollback
+    Service --> Controller : Failure
+    Controller -> Response : 503 safe error
+   else Commit succeeded
+    Database --> Service : Committed
+    Service --> Controller : Saved
+    Controller -> Response : 201 accepted receipt after commit
+   end
+  end
+ end
+end
+Response --> Visitor : Result or redirect
+@enduml

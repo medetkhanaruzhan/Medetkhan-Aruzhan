@@ -1,0 +1,78 @@
+@startuml
+!pragma layout smetana
+class Router { 
+ +dispatch()
+}
+class LocaleResolver
+class CsrfMiddleware
+class AuthorizationMiddleware
+class PortfolioController
+class ProjectController
+class ContactController {
+ +form()
+ +submit()
+}
+class AdminController
+class AuthController
+class Validator
+class ReactViews
+class ContentService
+class ContactService
+class AuthService
+class MediaService
+class SessionStore
+class SQLAlchemySessionFactory
+class ContentRepository
+class AccountRepository
+class ContactRepository
+class MediaRepository
+class RateLimitRepository
+class ContentItem
+class Translation
+class MediaAsset
+class MediaTranslation
+class ContactMessage
+class Administrator
+
+Router ..> LocaleResolver
+Router ..> CsrfMiddleware
+Router ..> AuthorizationMiddleware
+Router ..> PortfolioController
+Router ..> ProjectController
+Router ..> ContactController
+Router ..> AdminController
+Router ..> AuthController
+AuthorizationMiddleware ..> AuthService
+PortfolioController ..> ContentService
+ProjectController ..> ContentService
+ContactController ..> Validator
+ContactController ..> ContactService
+ContactController ..> ReactViews
+AdminController ..> Validator
+AdminController ..> ContentService
+AdminController ..> ContactService
+AdminController ..> MediaService
+AuthController ..> AuthService
+ContentService ..> ContentRepository
+ContentService ..> MediaService
+MediaService ..> MediaRepository
+ContactService ..> ContactRepository
+ContactService ..> RateLimitRepository
+AuthService ..> AccountRepository
+AuthService ..> RateLimitRepository
+AuthService ..> SessionStore
+ContentRepository ..> SQLAlchemySessionFactory
+AccountRepository ..> SQLAlchemySessionFactory
+ContactRepository ..> SQLAlchemySessionFactory
+MediaRepository ..> SQLAlchemySessionFactory
+RateLimitRepository ..> SQLAlchemySessionFactory
+ContentRepository ..> ContentItem
+ContactRepository ..> ContactMessage
+AccountRepository ..> Administrator
+MediaRepository ..> MediaAsset
+ContentItem "1" *-- "0..4" Translation
+ContentItem "0..1" -- "0..*" ContentItem : education / subjects
+ContentItem "0..*" -- "0..*" ContentItem : projects / skills
+ContentItem "0..*" -- "0..*" MediaAsset : placements
+MediaAsset "1" *-- "0..4" MediaTranslation
+@enduml

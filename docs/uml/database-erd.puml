@@ -1,0 +1,99 @@
+@startuml
+!pragma layout smetana
+hide circle
+entity administrators {
+ * id : PK
+ --
+ username_normalized : UQ
+ password_hash
+ session_version
+ enabled
+}
+entity content_items {
+ * id : PK
+ --
+ parent_id : FK nullable
+ kind
+ slug
+ status
+ sort_order
+ semester
+ course_completion
+ category
+ skill_evidence
+ development_status
+ event_date : date nullable
+ issuer : varchar nullable
+ source_url
+ demo_url
+}
+entity translations {
+ * content_item_id : PK, FK
+ * locale : PK
+ --
+ title
+ summary
+ body
+ contribution
+}
+entity project_skills {
+ * project_id : PK, FK
+ * skill_id : PK, FK
+}
+entity media {
+ * id : PK
+ --
+ storage_key : UQ
+ mime
+ bytes
+ dimensions
+ rights_basis
+ attribution
+ review_status
+}
+entity content_media {
+ * content_item_id : PK, FK
+ * media_id : PK, FK
+ --
+ role
+ position
+ cover_slot : nullable
+}
+entity media_translations {
+ * media_id : PK, FK
+ * locale : PK
+ --
+ alt_text
+ caption
+}
+entity contact_messages {
+ * id : PK
+ --
+ name
+ subject
+ reply_email
+ body
+ received_at
+ is_read
+}
+entity rate_limits {
+ * scope : PK
+ * bucket_hash : PK
+ --
+ count
+ window_started_at
+ expires_at
+ blocked_until
+}
+content_items |o--o{ content_items : parent / subjects
+content_items ||--o{ translations : localized
+content_items ||--o{ project_skills : project
+content_items ||--o{ project_skills : skill
+content_items ||--o{ content_media : placement
+media ||--o{ content_media : asset
+media ||--o{ media_translations : localized
+note bottom of translations
+  Four locale rows required for publish.
+  UNIQUE content_items(kind, slug)
+end note
+@enduml

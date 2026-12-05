@@ -1,0 +1,48 @@
+@startuml
+!pragma layout smetana
+left to right direction
+actor "Website Visitor" as V
+actor Administrator as A
+rectangle Portfolio {
+ usecase "Browse portfolio" as UC01
+ usecase "View education" as UC02
+ usecase "Browse projects" as UC03
+ usecase "View project details" as UC04
+ usecase "View achievements" as UC05
+ usecase "Change language" as UC06
+ usecase "Change theme" as UC07
+ usecase "Submit contact message" as UC08
+ usecase "Log in" as UC09
+ usecase "Manage profile" as UC10
+ usecase "Manage education" as UC11
+ usecase "Manage projects" as UC12
+ usecase "Manage skills" as UC13
+ usecase "Manage activities" as UC14
+ usecase "Manage achievements" as UC15
+ usecase "Manage translations" as UC16
+ usecase "Manage contact messages" as UC17
+ usecase "Change password" as UC18
+ usecase "Log out" as UC19
+ usecase "Access dashboard" as UC20
+}
+V -- UC01
+V -- UC02
+V -- UC03
+V -- UC04
+V -- UC05
+V -- UC06
+V -- UC07
+V -- UC08
+A -- UC09
+A -- UC10
+A -- UC11
+A -- UC12
+A -- UC13
+A -- UC14
+A -- UC15
+A -- UC16
+A -- UC17
+A -- UC18
+A -- UC19
+A -- UC20
+@enduml
