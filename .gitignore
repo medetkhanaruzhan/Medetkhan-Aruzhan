@@ -1,0 +1,111 @@
+# Secrets and environment (example templates must contain placeholders only)
+.env
+.env.*
+!.env.example
+!.env.sample
+/secrets/
+/credentials/
+credentials.*
+secrets.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local configuration and database credentials
+/config/local.*
+/config/database.*
+/config/credentials.*
+/config/secrets.*
+/config/private/
+/config.php
+/database.php
+/db_config.php
+*.local.php
+*.local.json
+*.local.ini
+
+# macOS and IDE/editor state
+.DS_Store
+._*
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+*.code-workspace
+*.sublime-workspace
+
+# Logs, temporary files, runtime caches and sessions
+*.log
+*.log.*
+/logs/
+/storage/logs/
+/tmp/
+/temp/
+/cache/
+/storage/cache/
+/storage/sessions/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Dependency directories and generated local test output
+vendor/
+node_modules/
+.venv/
+venv/
+.phpunit.cache/
+/playwright-report/
+/test-results/
+/coverage/
+
+# Private assets; this is Git hygiene, not HTTP access control
+/private/
+/private-assets/
+/assets/private/
+/public/assets/private/
+/storage/private/
+/uploads/private/
+/docs/private/
+
+# Database exports/backups may contain personal information
+/backups/
+/dumps/
+/database/dumps/
+/storage/dumps/
+*.dump
+*.dump.*
+*.sql
+*.sql.gz
+*.sql.zip
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+# Future reviewed, non-sensitive schema/migration files need a narrow exception.
+# Do not force-add a dump or place secrets in an example template.
+
+# Python development artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# API keys and additional credential/config file conventions
+api-key*
+api_key*
+apikey*
+*.secret
+*.secrets
+secrets/
+credentials/
+config.local.*
+config.private.*
+.ruff_cache/
+.mypy_cache/
+.tox/
