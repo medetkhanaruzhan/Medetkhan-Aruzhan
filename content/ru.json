@@ -1,0 +1,710 @@
+{
+  "format_version": 1,
+  "locale": "ru",
+  "default_locale": "en",
+  "supported_locales": [
+    "en",
+    "kk",
+    "ru",
+    "nl"
+  ],
+  "section_labels": {
+    "home": "Главная",
+    "about": "Обо мне",
+    "education": "Образование",
+    "courses": "Университетские дисциплины",
+    "projects": "Проекты",
+    "skills": "Технические навыки",
+    "interests": "Хобби и интересы",
+    "achievements": "Достижения",
+    "activities": "Университетская деятельность",
+    "future": "Учебные и карьерные планы",
+    "contact": "Контакты",
+    "privacy": "Заявление о конфиденциальности"
+  },
+  "skill_category_labels": {
+    "programming": "Программирование",
+    "frontend": "Фронтенд-разработка",
+    "backend": "Бэкенд-разработка",
+    "databases": "Базы данных",
+    "software-engineering": "Программная инженерия",
+    "cybersecurity": "Кибербезопасность",
+    "cloud": "Облачные вычисления",
+    "networks": "Компьютерные сети",
+    "enterprise-architecture": "Архитектура предприятия",
+    "information-systems": "Информационные системы",
+    "data-analysis": "Анализ данных",
+    "development-tools": "Инструменты разработки"
+  },
+  "records": [
+    {
+      "id": "HOME-01",
+      "section": "home",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Aruzhan Medetkhan"
+    },
+    {
+      "id": "HOME-02",
+      "section": "home",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Я студентка третьего курса специальности «Информационные системы» в Казахстанско-Британском техническом университете (КБТУ). Продолжаю изучать разработку программного обеспечения и информационные системы."
+    },
+    {
+      "id": "ABOUT-01",
+      "section": "about",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Я заинтересовалась информационными технологиями в девятом классе и тогда же начала изучать Python."
+    },
+    {
+      "id": "EDU-01",
+      "section": "education",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Казахстанско-Британский технический университет (КБТУ), «Информационные системы», третий курс."
+    },
+    {
+      "id": "EDU-02",
+      "section": "education",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Окончила специализированный лицей № 39 с физико-математическим уклоном."
+    },
+    {
+      "id": "EDU-03",
+      "section": "education",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "В школе участвовала в исследовательских проектах по физике."
+    },
+    {
+      "id": "ACT-01",
+      "section": "activities",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Как участница KBTU Choice, я помогаю знакомить будущих студентов с университетом, участвую в днях открытых дверей и других мероприятиях КБТУ. Также я внесла вклад в работу по приёму абитуриентов."
+    },
+    {
+      "id": "ACH-01",
+      "section": "achievements",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Благодарственное письмо ректора Казахстанско-Британского технического университета, 2026 год. Отмечены преданность делу, ответственность и вклад в работу приёмной комиссии 2026 года."
+    },
+    {
+      "id": "COURSE-1-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Основы программирования I"
+    },
+    {
+      "id": "COURSE-1-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Математический анализ I"
+    },
+    {
+      "id": "COURSE-1-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Английский язык"
+    },
+    {
+      "id": "COURSE-1-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "История Казахстана"
+    },
+    {
+      "id": "COURSE-1-05",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Линейная алгебра для инженеров"
+    },
+    {
+      "id": "COURSE-1-06",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Информационно-коммуникационные технологии"
+    },
+    {
+      "id": "COURSE-2-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Основы программирования II"
+    },
+    {
+      "id": "COURSE-2-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Математический анализ II"
+    },
+    {
+      "id": "COURSE-2-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Английский язык"
+    },
+    {
+      "id": "COURSE-2-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Социальные и политические исследования"
+    },
+    {
+      "id": "COURSE-2-05",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Дискретные структуры"
+    },
+    {
+      "id": "COURSE-3-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Статистика"
+    },
+    {
+      "id": "COURSE-3-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Базы данных"
+    },
+    {
+      "id": "COURSE-3-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Алгоритмы и структуры данных"
+    },
+    {
+      "id": "COURSE-3-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Архитектура компьютерных систем"
+    },
+    {
+      "id": "COURSE-3-05",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Казахский/русский язык"
+    },
+    {
+      "id": "COURSE-3-06",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Физическая культура"
+    },
+    {
+      "id": "COURSE-4-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Веб-разработка"
+    },
+    {
+      "id": "COURSE-4-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "ИТ-инфраструктура и компьютерные сети"
+    },
+    {
+      "id": "COURSE-4-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Объектно-ориентированное программирование и проектирование"
+    },
+    {
+      "id": "COURSE-4-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Казахский/русский язык"
+    },
+    {
+      "id": "COURSE-4-05",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Физическая культура"
+    },
+    {
+      "id": "COURSE-5-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 5,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Инструменты разработки программного обеспечения"
+    },
+    {
+      "id": "COURSE-5-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 5,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Основы бизнеса для информационных систем"
+    },
+    {
+      "id": "COURSE-5-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 5,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Основы информационных систем"
+    },
+    {
+      "id": "COURSE-5-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 5,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Основы кибербезопасности"
+    },
+    {
+      "id": "COURSE-X-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": null,
+      "group": "additional",
+      "completion_status": null,
+      "text": "Архитектура предприятия"
+    },
+    {
+      "id": "COURSE-X-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": null,
+      "group": "additional",
+      "completion_status": null,
+      "text": "Облачные вычисления"
+    },
+    {
+      "id": "COURSE-X-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": null,
+      "group": "additional",
+      "completion_status": null,
+      "text": "Турецкий язык"
+    },
+    {
+      "id": "SKILL-01",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "programming",
+      "evidence_level": "owner_reported_learning",
+      "text": "Python (начала изучать в девятом классе)"
+    },
+    {
+      "id": "SKILL-02",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "programming",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-3-03",
+        "COURSE-4-03"
+      ],
+      "text": "Алгоритмы и объектно-ориентированное программирование"
+    },
+    {
+      "id": "SKILL-03",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "frontend",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-4-01"
+      ],
+      "text": "Разработка клиентской части сайтов"
+    },
+    {
+      "id": "SKILL-04",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "backend",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-4-01"
+      ],
+      "text": "Разработка серверной части сайтов"
+    },
+    {
+      "id": "SKILL-05",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "databases",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-3-02"
+      ],
+      "text": "Реляционные базы данных"
+    },
+    {
+      "id": "SKILL-06",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "software-engineering",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-4-03"
+      ],
+      "text": "Объектно-ориентированное проектирование"
+    },
+    {
+      "id": "SKILL-07",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "cybersecurity",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-5-04"
+      ],
+      "text": "Основы кибербезопасности"
+    },
+    {
+      "id": "SKILL-08",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "cloud",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-X-02"
+      ],
+      "text": "Основы облачных вычислений"
+    },
+    {
+      "id": "SKILL-09",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "networks",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-4-02"
+      ],
+      "text": "Компьютерные сети и инфраструктура"
+    },
+    {
+      "id": "SKILL-10",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "enterprise-architecture",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-X-01"
+      ],
+      "text": "Основы архитектуры предприятия"
+    },
+    {
+      "id": "SKILL-11",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "information-systems",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-5-03"
+      ],
+      "text": "Основы информационных систем"
+    },
+    {
+      "id": "SKILL-12",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "data-analysis",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-3-01"
+      ],
+      "text": "Статистический анализ данных"
+    },
+    {
+      "id": "SKILL-13",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "development-tools",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-5-01"
+      ],
+      "text": "Инструменты разработки ПО"
+    },
+    {
+      "id": "PROJ-01",
+      "section": "projects",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "text": null
+    },
+    {
+      "id": "INT-01",
+      "section": "interests",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "text": null
+    },
+    {
+      "id": "FUT-01",
+      "section": "future",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "text": null
+    },
+    {
+      "id": "PHOTO-01",
+      "section": "about",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "text": null
+    },
+    {
+      "id": "LINK-01",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "github",
+      "value": null,
+      "text": "GitHub"
+    },
+    {
+      "id": "LINK-02",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "linkedin",
+      "value": null,
+      "text": "LinkedIn"
+    },
+    {
+      "id": "LINK-03",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "instagram",
+      "value": null,
+      "text": "Instagram"
+    },
+    {
+      "id": "LINK-04",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "email",
+      "value": null,
+      "text": "Профессиональная электронная почта"
+    },
+    {
+      "id": "LINK-05",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "additional",
+      "value": null,
+      "text": "Другие ссылки"
+    },
+    {
+      "id": "CONTACT-01",
+      "section": "contact",
+      "source": "policy_draft",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Форма обратной связи"
+    },
+    {
+      "id": "PRIV-01",
+      "section": "privacy",
+      "source": "policy_draft",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Форма обратной связи запрашивает ваше имя, адрес электронной почты для ответа и сообщение. Сайт фиксирует время отправки и отметку о прочтении. Администратор портфолио использует эти данные, чтобы обработать обращение и ответить на него. Доступ к сообщениям планируется предоставлять только вошедшему администратору через защищённый раздел по HTTPS. Предполагаемый срок хранения — до 90 дней с момента получения. Чтобы запросить более раннее удаление, отправьте запрос через ту же форму, указав исходный адрес электронной почты. Не отправляйте конфиденциальные сведения. Сайт может сохранять выбранные язык и тему и использовать сеансовый cookie для входа администратора."
+    }
+  ],
+  "projects": [],
+  "project_template": {
+    "title": null,
+    "short_description": null,
+    "detailed_description": null,
+    "technologies": [],
+    "category": null,
+    "github_url": null,
+    "live_demo_url": null,
+    "cover_image": null,
+    "gallery": [],
+    "personal_contribution": null,
+    "development_status": null
+  },
+  "profile_photo": {
+    "asset_id": "ASSET-01",
+    "source": null,
+    "alt": null,
+    "placeholder": "decorative_css"
+  },
+  "additional_social_links": []
+}

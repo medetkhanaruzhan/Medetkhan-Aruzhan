@@ -1,0 +1,710 @@
+{
+  "format_version": 1,
+  "locale": "nl",
+  "default_locale": "en",
+  "supported_locales": [
+    "en",
+    "kk",
+    "ru",
+    "nl"
+  ],
+  "section_labels": {
+    "home": "Home",
+    "about": "Over mij",
+    "education": "Opleiding",
+    "courses": "Universiteitsvakken",
+    "projects": "Projecten",
+    "skills": "Technische vaardigheden",
+    "interests": "Hobby’s en interesses",
+    "achievements": "Prestaties",
+    "activities": "Universitaire activiteiten",
+    "future": "Studie- en loopbaanplannen",
+    "contact": "Contact",
+    "privacy": "Privacyverklaring"
+  },
+  "skill_category_labels": {
+    "programming": "Programmeren",
+    "frontend": "Frontendontwikkeling",
+    "backend": "Backendontwikkeling",
+    "databases": "Databases",
+    "software-engineering": "Software-engineering",
+    "cybersecurity": "Cyberbeveiliging",
+    "cloud": "Cloudcomputing",
+    "networks": "Computernetwerken",
+    "enterprise-architecture": "Ondernemingsarchitectuur",
+    "information-systems": "Informatiesystemen",
+    "data-analysis": "Data-analyse",
+    "development-tools": "Ontwikkelhulpmiddelen"
+  },
+  "records": [
+    {
+      "id": "HOME-01",
+      "section": "home",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Aruzhan Medetkhan"
+    },
+    {
+      "id": "HOME-02",
+      "section": "home",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Ik zit in het derde jaar van de opleiding Informatiesystemen aan de Kazachs-Britse Technische Universiteit (KBTU). Ik verdiep me verder in softwareontwikkeling en informatiesystemen."
+    },
+    {
+      "id": "ABOUT-01",
+      "section": "about",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Mijn interesse in informatietechnologie begon in de negende klas. Dat jaar begon ik ook Python te leren."
+    },
+    {
+      "id": "EDU-01",
+      "section": "education",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Kazachs-Britse Technische Universiteit (KBTU), Informatiesystemen, derde studiejaar."
+    },
+    {
+      "id": "EDU-02",
+      "section": "education",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Ik heb mijn diploma behaald aan gespecialiseerd lyceum nr. 39, met wiskunde en natuurkunde als zwaartepunt."
+    },
+    {
+      "id": "EDU-03",
+      "section": "education",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Op school nam ik deel aan onderzoeksprojecten op het gebied van natuurkunde."
+    },
+    {
+      "id": "ACT-01",
+      "section": "activities",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Als lid van KBTU Choice help ik de universiteit onder de aandacht te brengen en doe ik mee aan open dagen en andere universiteitsevenementen. Ik heb ook bijgedragen aan activiteiten rond de toelating van nieuwe studenten."
+    },
+    {
+      "id": "ACH-01",
+      "section": "achievements",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Dankbrief van de rector van de Kazachs-Britse Technische Universiteit, 2026. Erkenning voor mijn inzet, verantwoordelijkheidsgevoel en bijdrage aan de toelatingscommissie van 2026."
+    },
+    {
+      "id": "COURSE-1-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Beginselen van programmeren I"
+    },
+    {
+      "id": "COURSE-1-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Wiskundige analyse I"
+    },
+    {
+      "id": "COURSE-1-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Engels"
+    },
+    {
+      "id": "COURSE-1-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Geschiedenis van Kazachstan"
+    },
+    {
+      "id": "COURSE-1-05",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Lineaire algebra voor ingenieurs"
+    },
+    {
+      "id": "COURSE-1-06",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Informatie- en communicatietechnologie"
+    },
+    {
+      "id": "COURSE-2-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Beginselen van programmeren II"
+    },
+    {
+      "id": "COURSE-2-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Wiskundige analyse II"
+    },
+    {
+      "id": "COURSE-2-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Engels"
+    },
+    {
+      "id": "COURSE-2-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Sociale en politieke studies"
+    },
+    {
+      "id": "COURSE-2-05",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Discrete structuren"
+    },
+    {
+      "id": "COURSE-3-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Statistiek"
+    },
+    {
+      "id": "COURSE-3-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Databases"
+    },
+    {
+      "id": "COURSE-3-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Algoritmen en datastructuren"
+    },
+    {
+      "id": "COURSE-3-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Architectuur van computersystemen"
+    },
+    {
+      "id": "COURSE-3-05",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Kazachs/Russisch"
+    },
+    {
+      "id": "COURSE-3-06",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Lichamelijke opvoeding"
+    },
+    {
+      "id": "COURSE-4-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Webontwikkeling"
+    },
+    {
+      "id": "COURSE-4-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "IT-infrastructuur en computernetwerken"
+    },
+    {
+      "id": "COURSE-4-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Objectgeoriënteerd programmeren en ontwerpen"
+    },
+    {
+      "id": "COURSE-4-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Kazachs/Russisch"
+    },
+    {
+      "id": "COURSE-4-05",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Lichamelijke opvoeding"
+    },
+    {
+      "id": "COURSE-5-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 5,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Hulpmiddelen voor softwareontwikkeling"
+    },
+    {
+      "id": "COURSE-5-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 5,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Bedrijfsgrondslagen voor informatiesystemen"
+    },
+    {
+      "id": "COURSE-5-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 5,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Grondslagen van informatiesystemen"
+    },
+    {
+      "id": "COURSE-5-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 5,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Grondslagen van cyberbeveiliging"
+    },
+    {
+      "id": "COURSE-X-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": null,
+      "group": "additional",
+      "completion_status": null,
+      "text": "Ondernemingsarchitectuur"
+    },
+    {
+      "id": "COURSE-X-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": null,
+      "group": "additional",
+      "completion_status": null,
+      "text": "Cloudcomputing"
+    },
+    {
+      "id": "COURSE-X-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": null,
+      "group": "additional",
+      "completion_status": null,
+      "text": "Turks"
+    },
+    {
+      "id": "SKILL-01",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "programming",
+      "evidence_level": "owner_reported_learning",
+      "text": "Python (begonnen met leren in de negende klas)"
+    },
+    {
+      "id": "SKILL-02",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "programming",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-3-03",
+        "COURSE-4-03"
+      ],
+      "text": "Algoritmen en objectgeoriënteerd programmeren"
+    },
+    {
+      "id": "SKILL-03",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "frontend",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-4-01"
+      ],
+      "text": "Frontendwebontwikkeling"
+    },
+    {
+      "id": "SKILL-04",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "backend",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-4-01"
+      ],
+      "text": "Webontwikkeling aan de serverkant"
+    },
+    {
+      "id": "SKILL-05",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "databases",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-3-02"
+      ],
+      "text": "Relationele databases"
+    },
+    {
+      "id": "SKILL-06",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "software-engineering",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-4-03"
+      ],
+      "text": "Objectgeoriënteerd ontwerpen"
+    },
+    {
+      "id": "SKILL-07",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "cybersecurity",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-5-04"
+      ],
+      "text": "Grondslagen van cyberbeveiliging"
+    },
+    {
+      "id": "SKILL-08",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "cloud",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-X-02"
+      ],
+      "text": "Basisconcepten van cloudcomputing"
+    },
+    {
+      "id": "SKILL-09",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "networks",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-4-02"
+      ],
+      "text": "Computernetwerken en infrastructuur"
+    },
+    {
+      "id": "SKILL-10",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "enterprise-architecture",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-X-01"
+      ],
+      "text": "Basisconcepten van ondernemingsarchitectuur"
+    },
+    {
+      "id": "SKILL-11",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "information-systems",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-5-03"
+      ],
+      "text": "Basisconcepten van informatiesystemen"
+    },
+    {
+      "id": "SKILL-12",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "data-analysis",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-3-01"
+      ],
+      "text": "Statistische data-analyse"
+    },
+    {
+      "id": "SKILL-13",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "development-tools",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-5-01"
+      ],
+      "text": "Hulpmiddelen voor softwareontwikkeling"
+    },
+    {
+      "id": "PROJ-01",
+      "section": "projects",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "text": null
+    },
+    {
+      "id": "INT-01",
+      "section": "interests",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "text": null
+    },
+    {
+      "id": "FUT-01",
+      "section": "future",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "text": null
+    },
+    {
+      "id": "PHOTO-01",
+      "section": "about",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "text": null
+    },
+    {
+      "id": "LINK-01",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "github",
+      "value": null,
+      "text": "GitHub"
+    },
+    {
+      "id": "LINK-02",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "linkedin",
+      "value": null,
+      "text": "LinkedIn"
+    },
+    {
+      "id": "LINK-03",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "instagram",
+      "value": null,
+      "text": "Instagram"
+    },
+    {
+      "id": "LINK-04",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "email",
+      "value": null,
+      "text": "Professioneel e-mailadres"
+    },
+    {
+      "id": "LINK-05",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "additional",
+      "value": null,
+      "text": "Andere links"
+    },
+    {
+      "id": "CONTACT-01",
+      "section": "contact",
+      "source": "policy_draft",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Contactformulier"
+    },
+    {
+      "id": "PRIV-01",
+      "section": "privacy",
+      "source": "policy_draft",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Het contactformulier vraagt om je naam, je e-mailadres voor een reactie en je bericht. De site registreert wanneer je bericht is verstuurd en of het is gelezen. De beheerder van het portfolio gebruikt die gegevens om je vraag te behandelen en te beantwoorden. Alleen de ingelogde beheerder hoort toegang te hebben tot berichten, via een beveiligde inbox en HTTPS. De beoogde bewaartermijn is maximaal 90 dagen na ontvangst. Wil je je bericht eerder laten verwijderen? Dien dan via hetzelfde formulier een verzoek in met het oorspronkelijke e-mailadres. Stuur geen gevoelige informatie mee. De site kan je taal- en thema-instellingen bewaren en gebruikt mogelijk een sessiecookie om de beheerder te laten inloggen."
+    }
+  ],
+  "projects": [],
+  "project_template": {
+    "title": null,
+    "short_description": null,
+    "detailed_description": null,
+    "technologies": [],
+    "category": null,
+    "github_url": null,
+    "live_demo_url": null,
+    "cover_image": null,
+    "gallery": [],
+    "personal_contribution": null,
+    "development_status": null
+  },
+  "profile_photo": {
+    "asset_id": "ASSET-01",
+    "source": null,
+    "alt": null,
+    "placeholder": "decorative_css"
+  },
+  "additional_social_links": []
+}

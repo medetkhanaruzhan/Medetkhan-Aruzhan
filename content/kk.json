@@ -1,0 +1,710 @@
+{
+  "format_version": 1,
+  "locale": "kk",
+  "default_locale": "en",
+  "supported_locales": [
+    "en",
+    "kk",
+    "ru",
+    "nl"
+  ],
+  "section_labels": {
+    "home": "Басты бет",
+    "about": "Өзім туралы",
+    "education": "Білім",
+    "courses": "Университет пәндері",
+    "projects": "Жобалар",
+    "skills": "Техникалық дағдылар",
+    "interests": "Хобби мен қызығушылықтар",
+    "achievements": "Жетістіктер",
+    "activities": "Университеттегі белсенділік",
+    "future": "Оқу және мансап жоспарлары",
+    "contact": "Байланыс",
+    "privacy": "Құпиялық туралы мәлімдеме"
+  },
+  "skill_category_labels": {
+    "programming": "Бағдарламалау",
+    "frontend": "Фронтенд әзірлеу",
+    "backend": "Бэкенд әзірлеу",
+    "databases": "Дерекқорлар",
+    "software-engineering": "Бағдарламалық инженерия",
+    "cybersecurity": "Киберқауіпсіздік",
+    "cloud": "Бұлттық есептеулер",
+    "networks": "Компьютерлік желілер",
+    "enterprise-architecture": "Кәсіпорын архитектурасы",
+    "information-systems": "Ақпараттық жүйелер",
+    "data-analysis": "Деректерді талдау",
+    "development-tools": "Әзірлеу құралдары"
+  },
+  "records": [
+    {
+      "id": "HOME-01",
+      "section": "home",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Aruzhan Medetkhan"
+    },
+    {
+      "id": "HOME-02",
+      "section": "home",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Мен Қазақстан-Британ техникалық университетінде (ҚБТУ) «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. Бағдарламалық жасақтама әзірлеу және ақпараттық жүйелер бойынша білімімді жетілдіріп жүрмін."
+    },
+    {
+      "id": "ABOUT-01",
+      "section": "about",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Тоғызыншы сыныпта ақпараттық технологияларға қызығып, сол жылы Python тілін үйрене бастадым."
+    },
+    {
+      "id": "EDU-01",
+      "section": "education",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Қазақстан-Британ техникалық университеті (ҚБТУ), «Ақпараттық жүйелер», үшінші курс."
+    },
+    {
+      "id": "EDU-02",
+      "section": "education",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Математика мен физикаға бейінделген № 39 мамандандырылған лицейді бітірдім."
+    },
+    {
+      "id": "EDU-03",
+      "section": "education",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Мектепте физика бойынша ғылыми зерттеу жобаларына қатыстым."
+    },
+    {
+      "id": "ACT-01",
+      "section": "activities",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "KBTU Choice мүшесі ретінде университетті таныстыруға, ашық есік күндеріне және басқа да университет іс-шараларына қатысамын. Талапкерлерді қабылдауға байланысты жұмыстарға да үлес қостым."
+    },
+    {
+      "id": "ACH-01",
+      "section": "achievements",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Қазақстан-Британ техникалық университеті ректорының алғыс хаты, 2026 жыл. Жауапкершілікпен әрі беріліп атқарған жұмысыма және 2026 жылғы қабылдау комиссиясының жұмысына қосқан үлесіме берілген алғыс."
+    },
+    {
+      "id": "COURSE-1-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Бағдарламалау негіздері I"
+    },
+    {
+      "id": "COURSE-1-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Математикалық талдау I"
+    },
+    {
+      "id": "COURSE-1-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Ағылшын тілі"
+    },
+    {
+      "id": "COURSE-1-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Қазақстан тарихы"
+    },
+    {
+      "id": "COURSE-1-05",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Инженерлерге арналған сызықтық алгебра"
+    },
+    {
+      "id": "COURSE-1-06",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Ақпараттық-коммуникациялық технологиялар"
+    },
+    {
+      "id": "COURSE-2-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Бағдарламалау негіздері II"
+    },
+    {
+      "id": "COURSE-2-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Математикалық талдау II"
+    },
+    {
+      "id": "COURSE-2-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Ағылшын тілі"
+    },
+    {
+      "id": "COURSE-2-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Әлеуметтік және саяси зерттеулер"
+    },
+    {
+      "id": "COURSE-2-05",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Дискретті құрылымдар"
+    },
+    {
+      "id": "COURSE-3-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Статистика"
+    },
+    {
+      "id": "COURSE-3-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Дерекқорлар"
+    },
+    {
+      "id": "COURSE-3-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Алгоритмдер және деректер құрылымдары"
+    },
+    {
+      "id": "COURSE-3-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Компьютерлік жүйелер архитектурасы"
+    },
+    {
+      "id": "COURSE-3-05",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Қазақ/орыс тілі"
+    },
+    {
+      "id": "COURSE-3-06",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Дене шынықтыру"
+    },
+    {
+      "id": "COURSE-4-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Веб-әзірлеу"
+    },
+    {
+      "id": "COURSE-4-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "АТ инфрақұрылымы және компьютерлік желілер"
+    },
+    {
+      "id": "COURSE-4-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Объектіге бағытталған бағдарламалау және жобалау"
+    },
+    {
+      "id": "COURSE-4-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Қазақ/орыс тілі"
+    },
+    {
+      "id": "COURSE-4-05",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Дене шынықтыру"
+    },
+    {
+      "id": "COURSE-5-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 5,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Бағдарламалық жасақтама әзірлеу құралдары"
+    },
+    {
+      "id": "COURSE-5-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 5,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Ақпараттық жүйелерге арналған бизнес негіздері"
+    },
+    {
+      "id": "COURSE-5-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 5,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Ақпараттық жүйелер негіздері"
+    },
+    {
+      "id": "COURSE-5-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 5,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Киберқауіпсіздік негіздері"
+    },
+    {
+      "id": "COURSE-X-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": null,
+      "group": "additional",
+      "completion_status": null,
+      "text": "Кәсіпорын архитектурасы"
+    },
+    {
+      "id": "COURSE-X-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": null,
+      "group": "additional",
+      "completion_status": null,
+      "text": "Бұлттық есептеулер"
+    },
+    {
+      "id": "COURSE-X-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": null,
+      "group": "additional",
+      "completion_status": null,
+      "text": "Түрік тілі"
+    },
+    {
+      "id": "SKILL-01",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "programming",
+      "evidence_level": "owner_reported_learning",
+      "text": "Python (тоғызыншы сыныптан бастап үйрендім)"
+    },
+    {
+      "id": "SKILL-02",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "programming",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-3-03",
+        "COURSE-4-03"
+      ],
+      "text": "Алгоритмдер және объектіге бағытталған бағдарламалау"
+    },
+    {
+      "id": "SKILL-03",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "frontend",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-4-01"
+      ],
+      "text": "Фронтенд веб-әзірлеу"
+    },
+    {
+      "id": "SKILL-04",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "backend",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-4-01"
+      ],
+      "text": "Серверлік веб-әзірлеу"
+    },
+    {
+      "id": "SKILL-05",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "databases",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-3-02"
+      ],
+      "text": "Реляциялық дерекқорлар"
+    },
+    {
+      "id": "SKILL-06",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "software-engineering",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-4-03"
+      ],
+      "text": "Объектіге бағытталған жобалау"
+    },
+    {
+      "id": "SKILL-07",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "cybersecurity",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-5-04"
+      ],
+      "text": "Киберқауіпсіздік негіздері"
+    },
+    {
+      "id": "SKILL-08",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "cloud",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-X-02"
+      ],
+      "text": "Бұлттық есептеу ұғымдары"
+    },
+    {
+      "id": "SKILL-09",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "networks",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-4-02"
+      ],
+      "text": "Компьютерлік желілер және инфрақұрылым"
+    },
+    {
+      "id": "SKILL-10",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "enterprise-architecture",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-X-01"
+      ],
+      "text": "Кәсіпорын архитектурасының ұғымдары"
+    },
+    {
+      "id": "SKILL-11",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "information-systems",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-5-03"
+      ],
+      "text": "Ақпараттық жүйе ұғымдары"
+    },
+    {
+      "id": "SKILL-12",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "data-analysis",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-3-01"
+      ],
+      "text": "Деректерді статистикалық талдау"
+    },
+    {
+      "id": "SKILL-13",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "development-tools",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-5-01"
+      ],
+      "text": "Бағдарламалық жасақтама әзірлеу құралдары"
+    },
+    {
+      "id": "PROJ-01",
+      "section": "projects",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "text": null
+    },
+    {
+      "id": "INT-01",
+      "section": "interests",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "text": null
+    },
+    {
+      "id": "FUT-01",
+      "section": "future",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "text": null
+    },
+    {
+      "id": "PHOTO-01",
+      "section": "about",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "text": null
+    },
+    {
+      "id": "LINK-01",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "github",
+      "value": null,
+      "text": "GitHub"
+    },
+    {
+      "id": "LINK-02",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "linkedin",
+      "value": null,
+      "text": "LinkedIn"
+    },
+    {
+      "id": "LINK-03",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "instagram",
+      "value": null,
+      "text": "Instagram"
+    },
+    {
+      "id": "LINK-04",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "email",
+      "value": null,
+      "text": "Жұмысқа арналған электрондық пошта"
+    },
+    {
+      "id": "LINK-05",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "additional",
+      "value": null,
+      "text": "Басқа сілтемелер"
+    },
+    {
+      "id": "CONTACT-01",
+      "section": "contact",
+      "source": "policy_draft",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Байланыс нысаны"
+    },
+    {
+      "id": "PRIV-01",
+      "section": "privacy",
+      "source": "policy_draft",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Байланыс нысанында атыңызды, жауап алатын электрондық пошта мекенжайыңызды және хабарламаңызды көрсетесіз. Сайт хабарламаның жіберілген уақытын және оқылған-оқылмағанын тіркейді. Портфолио әкімшісі бұл ақпаратты өтінішіңізді қарап, жауап беру үшін пайдаланады. Хабарламаларды тек жүйеге кірген әкімші HTTPS арқылы қорғалған бөлімнен көре алатындай ету көзделген. Хабарламалар түскен күннен бастап 90 күнге дейін сақталады деп жоспарланған. Ертерек жоюды сұрау үшін сол нысан арқылы бастапқы электрондық пошта мекенжайыңызды көрсетіп, өтініш жіберіңіз. Құпия ақпаратты жібермеңіз. Сайт тіл мен тақырып таңдауыңызды сақтауы және әкімші кіруі үшін сеанстық cookie файлын қолдануы мүмкін."
+    }
+  ],
+  "projects": [],
+  "project_template": {
+    "title": null,
+    "short_description": null,
+    "detailed_description": null,
+    "technologies": [],
+    "category": null,
+    "github_url": null,
+    "live_demo_url": null,
+    "cover_image": null,
+    "gallery": [],
+    "personal_contribution": null,
+    "development_status": null
+  },
+  "profile_photo": {
+    "asset_id": "ASSET-01",
+    "source": null,
+    "alt": null,
+    "placeholder": "decorative_css"
+  },
+  "additional_social_links": []
+}

@@ -1,0 +1,710 @@
+{
+  "format_version": 1,
+  "locale": "en",
+  "default_locale": "en",
+  "supported_locales": [
+    "en",
+    "kk",
+    "ru",
+    "nl"
+  ],
+  "section_labels": {
+    "home": "Home",
+    "about": "About me",
+    "education": "Education",
+    "courses": "University courses",
+    "projects": "Projects",
+    "skills": "Technical skills",
+    "interests": "Hobbies and interests",
+    "achievements": "Achievements",
+    "activities": "University activities",
+    "future": "Study and career plans",
+    "contact": "Contact",
+    "privacy": "Privacy statement"
+  },
+  "skill_category_labels": {
+    "programming": "Programming",
+    "frontend": "Frontend Development",
+    "backend": "Backend Development",
+    "databases": "Databases",
+    "software-engineering": "Software Engineering",
+    "cybersecurity": "Cybersecurity",
+    "cloud": "Cloud Computing",
+    "networks": "Computer Networks",
+    "enterprise-architecture": "Enterprise Architecture",
+    "information-systems": "Information Systems",
+    "data-analysis": "Data Analysis",
+    "development-tools": "Development Tools"
+  },
+  "records": [
+    {
+      "id": "HOME-01",
+      "section": "home",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Aruzhan Medetkhan"
+    },
+    {
+      "id": "HOME-02",
+      "section": "home",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "I’m a third-year Information Systems student at Kazakh-British Technical University (KBTU). I’m continuing to learn about software development and information systems."
+    },
+    {
+      "id": "ABOUT-01",
+      "section": "about",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "I became interested in information technology in ninth grade and started learning Python that year."
+    },
+    {
+      "id": "EDU-01",
+      "section": "education",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Kazakh-British Technical University (KBTU), Information Systems, third year."
+    },
+    {
+      "id": "EDU-02",
+      "section": "education",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Graduated from Specialized Lyceum No. 39 with a focus on mathematics and physics."
+    },
+    {
+      "id": "EDU-03",
+      "section": "education",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "At school I took part in physics research projects."
+    },
+    {
+      "id": "ACT-01",
+      "section": "activities",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "As a member of KBTU Choice, I take part in university outreach, open days and other university events. I also contributed to admissions activities."
+    },
+    {
+      "id": "ACH-01",
+      "section": "achievements",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Rector’s Letter of Appreciation, Kazakh-British Technical University, 2026. Recognition for dedication, responsibility and contribution to the 2026 Admissions Committee."
+    },
+    {
+      "id": "COURSE-1-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Principles of Programming I"
+    },
+    {
+      "id": "COURSE-1-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Calculus I"
+    },
+    {
+      "id": "COURSE-1-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "English"
+    },
+    {
+      "id": "COURSE-1-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "History of Kazakhstan"
+    },
+    {
+      "id": "COURSE-1-05",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Linear Algebra for Engineers"
+    },
+    {
+      "id": "COURSE-1-06",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 1,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Information and Communication Technologies"
+    },
+    {
+      "id": "COURSE-2-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Principles of Programming II"
+    },
+    {
+      "id": "COURSE-2-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Calculus II"
+    },
+    {
+      "id": "COURSE-2-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "English"
+    },
+    {
+      "id": "COURSE-2-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Social and Political Studies"
+    },
+    {
+      "id": "COURSE-2-05",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 2,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Discrete Structures"
+    },
+    {
+      "id": "COURSE-3-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Statistics"
+    },
+    {
+      "id": "COURSE-3-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Databases"
+    },
+    {
+      "id": "COURSE-3-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Algorithms and Data Structures"
+    },
+    {
+      "id": "COURSE-3-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Computer Systems Architecture"
+    },
+    {
+      "id": "COURSE-3-05",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Kazakh/Russian Language"
+    },
+    {
+      "id": "COURSE-3-06",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 3,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Physical Education"
+    },
+    {
+      "id": "COURSE-4-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Web Development"
+    },
+    {
+      "id": "COURSE-4-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "IT Infrastructure and Computer Networks"
+    },
+    {
+      "id": "COURSE-4-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Object-Oriented Programming and Design"
+    },
+    {
+      "id": "COURSE-4-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Kazakh/Russian Language"
+    },
+    {
+      "id": "COURSE-4-05",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 4,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Physical Education"
+    },
+    {
+      "id": "COURSE-5-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 5,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Software Development Tools"
+    },
+    {
+      "id": "COURSE-5-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 5,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Business Fundamentals for Information Systems"
+    },
+    {
+      "id": "COURSE-5-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 5,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Fundamentals of Information Systems"
+    },
+    {
+      "id": "COURSE-5-04",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": 5,
+      "group": "semester",
+      "completion_status": null,
+      "text": "Fundamentals of Cybersecurity"
+    },
+    {
+      "id": "COURSE-X-01",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": null,
+      "group": "additional",
+      "completion_status": null,
+      "text": "Enterprise Architecture"
+    },
+    {
+      "id": "COURSE-X-02",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": null,
+      "group": "additional",
+      "completion_status": null,
+      "text": "Cloud Computing"
+    },
+    {
+      "id": "COURSE-X-03",
+      "section": "courses",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "semester": null,
+      "group": "additional",
+      "completion_status": null,
+      "text": "Turkish Language"
+    },
+    {
+      "id": "SKILL-01",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "programming",
+      "evidence_level": "owner_reported_learning",
+      "text": "Python (started learning in ninth grade)"
+    },
+    {
+      "id": "SKILL-02",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "programming",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-3-03",
+        "COURSE-4-03"
+      ],
+      "text": "Algorithms and object-oriented programming"
+    },
+    {
+      "id": "SKILL-03",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "frontend",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-4-01"
+      ],
+      "text": "Frontend web development"
+    },
+    {
+      "id": "SKILL-04",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "backend",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-4-01"
+      ],
+      "text": "Server-side web development"
+    },
+    {
+      "id": "SKILL-05",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "databases",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-3-02"
+      ],
+      "text": "Relational databases"
+    },
+    {
+      "id": "SKILL-06",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "software-engineering",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-4-03"
+      ],
+      "text": "Object-oriented design"
+    },
+    {
+      "id": "SKILL-07",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "cybersecurity",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-5-04"
+      ],
+      "text": "Cybersecurity fundamentals"
+    },
+    {
+      "id": "SKILL-08",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "cloud",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-X-02"
+      ],
+      "text": "Cloud computing concepts"
+    },
+    {
+      "id": "SKILL-09",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "networks",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-4-02"
+      ],
+      "text": "Computer networks and infrastructure"
+    },
+    {
+      "id": "SKILL-10",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "enterprise-architecture",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-X-01"
+      ],
+      "text": "Enterprise architecture concepts"
+    },
+    {
+      "id": "SKILL-11",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "information-systems",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-5-03"
+      ],
+      "text": "Information systems concepts"
+    },
+    {
+      "id": "SKILL-12",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "data-analysis",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-3-01"
+      ],
+      "text": "Statistical data analysis"
+    },
+    {
+      "id": "SKILL-13",
+      "section": "skills",
+      "source": "course_inference",
+      "privacy": "Public",
+      "status": "needs_confirmation",
+      "category": "development-tools",
+      "evidence_level": "suggested",
+      "course_refs": [
+        "COURSE-5-01"
+      ],
+      "text": "Software development tools"
+    },
+    {
+      "id": "PROJ-01",
+      "section": "projects",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "text": null
+    },
+    {
+      "id": "INT-01",
+      "section": "interests",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "text": null
+    },
+    {
+      "id": "FUT-01",
+      "section": "future",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "text": null
+    },
+    {
+      "id": "PHOTO-01",
+      "section": "about",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "text": null
+    },
+    {
+      "id": "LINK-01",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "github",
+      "value": null,
+      "text": "GitHub"
+    },
+    {
+      "id": "LINK-02",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "linkedin",
+      "value": null,
+      "text": "LinkedIn"
+    },
+    {
+      "id": "LINK-03",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "instagram",
+      "value": null,
+      "text": "Instagram"
+    },
+    {
+      "id": "LINK-04",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "email",
+      "value": null,
+      "text": "Professional email"
+    },
+    {
+      "id": "LINK-05",
+      "section": "contact",
+      "source": "not_supplied",
+      "privacy": "Public",
+      "status": "awaiting_input",
+      "channel": "additional",
+      "value": null,
+      "text": "Other links"
+    },
+    {
+      "id": "CONTACT-01",
+      "section": "contact",
+      "source": "policy_draft",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "Contact form"
+    },
+    {
+      "id": "PRIV-01",
+      "section": "privacy",
+      "source": "policy_draft",
+      "privacy": "Public",
+      "status": "draft_review",
+      "text": "If you use the contact form, it asks for your name, reply email address and message. The site records when you sent it and whether it has been read. The portfolio administrator uses this information to handle and reply to your enquiry. Message access is intended for the signed-in administrator only, using HTTPS and a protected inbox. The planned retention period is up to 90 days from receipt. To request deletion sooner, send a request through the same form using the original reply email address. Avoid sending sensitive information. The site may store your language and theme preferences and use a session cookie for administrator sign-in."
+    }
+  ],
+  "projects": [],
+  "project_template": {
+    "title": null,
+    "short_description": null,
+    "detailed_description": null,
+    "technologies": [],
+    "category": null,
+    "github_url": null,
+    "live_demo_url": null,
+    "cover_image": null,
+    "gallery": [],
+    "personal_contribution": null,
+    "development_status": null
+  },
+  "profile_photo": {
+    "asset_id": "ASSET-01",
+    "source": null,
+    "alt": null,
+    "placeholder": "decorative_css"
+  },
+  "additional_social_links": []
+}
