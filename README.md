@@ -1,0 +1,74 @@
+# Aruzhan Medetkhan · Full-stack Portfolio
+
+React/TypeScript/Vite frontend and Flask/SQLAlchemy/PostgreSQL backend. English, Kazakh, Russian and Dutch public content, light/dark themes and an authenticated content management interface.
+
+## macOS local setup
+
+Use Node 22.12+ or 24, Python 3.12+ and PostgreSQL 16+. Verification used Node 24 and Python 3.14. From the repository directory (its name begins with a space):
+
+```sh
+python3 -m venv backend/.venv
+backend/.venv/bin/python -m pip install -r backend/requirements.lock.txt
+npm --prefix frontend ci
+cp backend/.env.example backend/.env
+```
+
+Edit backend/.env privately. For a local PostgreSQL cluster, set DATABASE_URL to a local database URL using the postgresql+psycopg scheme. Generate a random SECRET_KEY and write it directly into the ignored .env file; never paste it into evidence. FRONTEND_ORIGIN and ADMIN_ORIGIN must match the browser address exactly, for example http://127.0.0.1:5173. Set FLASK_ENV=development.
+
+One isolated local PostgreSQL option using a fresh directory and loopback-only trust authentication is below. Use this only for local development, with no production data. The port must be free.
+
+```sh
+export PORTFOLIO_PGDATA="$(mktemp -d /tmp/portfolio-local-XXXXXX)"
+/opt/homebrew/opt/postgresql@16/bin/initdb -D "$PORTFOLIO_PGDATA/data" -A trust -U portfolio_local --encoding=UTF8
+/opt/homebrew/opt/postgresql@16/bin/pg_ctl -D "$PORTFOLIO_PGDATA/data" -l "$PORTFOLIO_PGDATA/server.log" -o "-h 127.0.0.1 -p 55439 -k $PORTFOLIO_PGDATA" start
+/opt/homebrew/opt/postgresql@16/bin/createdb -h 127.0.0.1 -p 55439 -U portfolio_local portfolio_local
+/opt/homebrew/opt/postgresql@16/bin/createdb -h 127.0.0.1 -p 55439 -U portfolio_local portfolio_test
+```
+
+The matching development DATABASE_URL is postgresql+psycopg://portfolio_local@127.0.0.1:55439/portfolio_local. Leave DATABASE_URL_UNPOOLED empty locally or use the same local URL.
+
+```sh
+cd backend
+.venv/bin/flask --app wsgi db upgrade
+.venv/bin/flask --app wsgi db check
+.venv/bin/flask --app wsgi seed
+.venv/bin/flask --app wsgi create-admin
+.venv/bin/flask --app wsgi run --host 127.0.0.1 --port 5001
+```
+
+The seed defaults to drafts. Review/publish in CMS, or explicitly run seed --publish-owner-content for the supplied owner facts in an isolated preview. Re-running the seed preserves edits. Administrator creation prompts for email and a confirmed password. No default credentials exist.
+
+In a second terminal at the repository root:
+
+```sh
+npm --prefix frontend run dev -- --host 127.0.0.1
+```
+
+Open /en for public pages and /admin/login for administration at the Vite URL. Vite proxies /api to Flask on port 5001 while preserving the browser Origin. To use another backend locally, set API_PROXY_TARGET when launching Vite. If browser port changes, update the backend origin settings and restart it.
+
+## Verification
+
+```sh
+npm --prefix frontend run typecheck
+npm --prefix frontend run lint
+npm --prefix frontend test
+npm --prefix frontend run build
+cd backend
+TEST_DATABASE_URL=postgresql+psycopg://portfolio_local@127.0.0.1:55439/portfolio_test .venv/bin/pytest
+```
+
+Pytest refuses remote or non-test database names before its isolated TRUNCATE cleanup. It applies Alembic migrations, never production create/drop operations. requirements.lock.txt pins the verified environment including test/audit tooling.
+
+Full-stack Playwright expects installed Chrome, Vite on 4173 and the backend configured with FRONTEND_ORIGIN/ADMIN_ORIGIN=http://127.0.0.1:4173. Use a separate local database ending in _e2e, run migrations there, then backend/.venv/bin/python backend/scripts/prepare_e2e.py with that backend configuration. The helper generates a private /tmp/portfolio-e2e-credentials.json and imports isolated seed facts. It refuses remote/non-test databases. Then run npm --prefix frontend run test:e2e -- --workers=1. Do not run this against production data.
+
+## Deployment and secrets
+
+Public frontend/dist remains intended for InfinityFree. The Flask API and same-origin admin SPA are proposed for Vercel, with Neon PostgreSQL. Teacher acceptance and actual hosted verification remain pending. Package the built frontend/dist with the Flask app for its /admin, /assets, /fonts and /images handlers. Verify provider file inclusion and routing before release.
+
+Set Neon pooled DATABASE_URL and direct DATABASE_URL_UNPOOLED with sslmode=require or verify-full. Set FLASK_ENV=production and strong SECRET_KEY, exact HTTPS public/admin origins and ADMIN_EMAIL. Serverless requests use NullPool; migrations use the direct URL. A compatible persistent Python host may run gunicorn --bind 127.0.0.1:5001 wsgi:app from backend.
+
+VITE_API_BASE_URL is public configuration for the public API only. Admin always uses its own origin. Database URLs/passwords belong only in backend environment. Signed admin cookies are HttpOnly/SameSite=Lax and Secure in production. Credentials never enter localStorage.
+
+Media uses owner-approved references and metadata, with local file inspection available through backend/scripts/inspect_image.py. Uploads and durable external media storage are not configured. Run flask --app wsgi cleanup on a controlled daily schedule for the 90-day retention policy and verify matching backup expiry. No email notifications are configured.
+
+Actual results and remaining limits are in docs/16-implementation-verification.md. No push or deployment has occurred.

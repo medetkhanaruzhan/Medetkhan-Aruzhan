@@ -1,0 +1,129 @@
+# AI-use record
+
+## E-01 - Planning / Phase 01
+- Date: 2026-12-03, Asia/Almaty.
+- Tool/platform: Codex desktop, OpenAI coding assistant. Exact model/version identifier is not exposed in this session; not inferred.
+- Prompt: exact supplied user message in [Phase 01 evidence](evidence/phase-01-prompt.md). Summary: inspect Personal-Portfolio and assignment, create T1 requirements/Agile/security/evidence documentation only, stop after Phase 01.
+- Output used: eight requested Markdown files; complete first artifact bodies preserved in the evidence snapshot. This is one meaningful planning exchange, not six exchanges.
+- Sources: current user request; supplied 55-page PDF (all-page text extraction; visual review of pp.18-19, 48, 52); actual filesystem/Git inspection. No web sources or reference-site designs copied.
+- Actual tools: functions.exec/exec_command, existing Python/pypdf for document extraction and temporary authoring/validation, existing pdftoppm and view_image for PDF review, bundled dependency lookup, running-summary tool. These are development tools only; no production runtime added. No dependencies installed, no browser application tests, no subagents, no push/deployment.
+- Decisions: honor user's stricter minimum counts and mandatory authentication; document 32 FR, 12 NFR, 16 US, 42 AC and 12 risks; propose two iterations, preserve pending checkpoint statuses and separate proposed policy defaults from approvals.
+- Problems found: empty target without local Git root; Git inherited home repository. Initial unscoped Git status listed unrelated home filenames; these are deliberately not copied into project evidence. Subsequent Git inspection was project-scoped; no Git mutation. Initial running-summary payload used the wrong argument and was rejected; corrected to the documented labels schema.
+- Final verification correction: after embedding artifact copies, the link checker initially treated relative links inside fenced examples as live evidence-page links. It was corrected to skip fenced blocks, then rerun. This was a documentation-checker issue, not an application test failure.
+- Changes made: planning documents only, original prompt transcript, exact user-visible response transcript, compact context handoff and first-output artifact snapshot. No biography, teacher feedback or test pass fabricated.
+- Student evaluation: pending. AI structural verification is not independent student/teacher validation. No accepted/corrected/rejected code-review suggestions have yet been recorded; later assignment requirement remains 3 accepted, 1 corrected and 1 rejected, supported by real findings.
+- Verification completed: `python3 /tmp/check_portfolio_phase01.py` passed file/count/ID/traceability/Given-When-Then/link/MoSCoW/iteration/actor/checkpoint and response-length checks. All 9 live local Markdown links and 8 final-response file targets resolved. No application/schema/dependency files exist; future website acceptance tests TC-01 through TC-42 remain NOT RUN. Validator source and actual result are preserved in the evidence file. Snapshot byte equality was also checked after capture.
+
+Source PDF SHA-256: `c0a09013b5c747944aa9b13e1ee6319db22d7f7368e2e31d66c21a7ba35ed5d7`.
+
+## Evidence retention
+This record contains the complete user-visible assistant prose for this exchange. Generated file contents are part of the usable output, not merely a chat summary; the first-output snapshot in the evidence file retains them exactly (excluding the evidence container itself to avoid recursion). Tool results are summarized above; a raw tool transcript is not claimed. Preserve the snapshot unchanged when live documentation evolves. Future exchanges need their own exact prompt, full response/artifact snapshot, evaluation and evidence references; do not manufacture the remaining five exchanges now.
+
+## Exact assistant responses
+
+### Commentary 1
+
+~~~~text
+Проверю папку Personal-Portfolio, состояние Git и задание в PDF. Затем создам только документацию Phase 01 и сохраню исходный запрос как evidence. Для чтения PDF использую навык pdf.
+~~~~
+
+### Commentary 2
+
+~~~~text
+Папка Personal-Portfolio пуста. У неё нет собственного Git-репозитория: Git подхватывает репозиторий из домашней папки. Зафиксирую это в рисках; Git-настройки и посторонние файлы менять не буду.
+~~~~
+
+### Commentary 3
+
+~~~~text
+В PDF минимумы для T1 ниже, чем в вашем запросе; использую ваши: не менее 16 FR, 8 NFR и 10 историй. Подготовлю критерии с проверяемыми результатами, связи с backlog и пустой журнал согласований. Личные данные, параметры хостинга и предлагаемые настройки отмечу как требующие подтверждения.
+~~~~
+
+### Commentary 4
+
+~~~~text
+Основная документация готова: 32 функциональных требования, 12 нефункциональных, 16 пользовательских историй и 42 критерия приёмки. Проверю ссылки и идентификаторы, затем завершу журнал AI и краткий handoff. Все тесты сайта отмечены как NOT RUN, все проверки преподавателя — Pending.
+~~~~
+
+### Final response
+
+~~~~text
+Phase: 01 — T1
+
+Status: Завершена документация; согласования ожидаются. Код и схемы не создавались.
+
+Created files:
+
+- [AGENTS.md](</Users/aruzhanmedetkhan/Desktop/ Personal-Portfolio/AGENTS.md>)
+- [01-requirements.md](</Users/aruzhanmedetkhan/Desktop/ Personal-Portfolio/docs/01-requirements.md>)
+- [02-agile-backlog.md](</Users/aruzhanmedetkhan/Desktop/ Personal-Portfolio/docs/02-agile-backlog.md>)
+- [risk-register.md](</Users/aruzhanmedetkhan/Desktop/ Personal-Portfolio/docs/risk-register.md>)
+- [teacher-checkpoints.md](</Users/aruzhanmedetkhan/Desktop/ Personal-Portfolio/docs/teacher-checkpoints.md>)
+- [progress.md](</Users/aruzhanmedetkhan/Desktop/ Personal-Portfolio/docs/progress.md>)
+- [ai-use-record.md](</Users/aruzhanmedetkhan/Desktop/ Personal-Portfolio/docs/ai-use-record.md>)
+- [phase-01-prompt.md](</Users/aruzhanmedetkhan/Desktop/ Personal-Portfolio/docs/evidence/phase-01-prompt.md>)
+
+Functional requirements count: 32
+
+Non-functional requirements count: 12
+
+User stories count: 16
+
+Acceptance criteria count: 42
+
+Agile iterations: 2 — основной сайт/backend; администрирование, локализация, безопасность и запуск.
+
+Risks: 12. Обнаружен родительский Git-репозиторий в домашней папке; перед коммитами нужна изоляция проекта.
+
+Required user input: Для следующих этапов — реальные данные портфолио, предпочтительный язык, подтверждение предлагаемых политик и часового пояса дедлайна.
+
+Next phase: Phase 02 ожидает отдельного задания; не начата.
+~~~~
+
+
+## E-02 - Phase 02 collection turn / Git isolation
+- Date: 2026-12-03, Asia/Almaty. Platform: Codex desktop. Exact model/version identifier not exposed; not inferred.
+- Exact user prompt and complete user-visible assistant responses: [Phase 02 evidence](evidence/phase-02-prompt.md). Prompt summary: isolate project Git, create secret-aware ignore rules, ask one 14-item questionnaire, wait for answers before personal content.
+- Existing documentation inputs limited to AGENTS.md, progress, requirements and risk register. Current Phase 02 instruction supersedes historical Phase 01-only scope; no baseline regeneration.
+- Actual output used: project-local independent Git repository, .gitignore (complete body in evidence), targeted progress/R-12 updates and collection questionnaire. No personal data invented and no final multilingual content generated.
+- Verification: root/local .git correct; 23 sensitive/generated sample paths ignored and 8 intended documentation/content/example paths unignored; parent selected Git metadata fingerprints unchanged; zero commits/remotes and no push. All application tests NOT RUN. No dependencies installed.
+- Tools: functions.exec/exec_command, existing local Python for file operations/hash comparison, Git init/rev-parse/check-ignore/status. No production Node/Python requirement introduced.
+- Decisions: local initial branch codex/phase-02-content; broad dump exclusion with future narrow schema exceptions; examples allowed only with placeholders. Git ignore rules are not web access controls.
+- Student evaluation, questionnaire answers, publication/translation approval and policy confirmation: pending. Phase 02 Steps 3-7 and Phase 03 have not started. This is the second recorded real exchange, not completion of the six-exchange assignment requirement.
+
+## E-03 - Phase 02 content and privacy deliverables
+
+- Date 2026-12-05, Asia/Almaty. Codex desktop with GPT-6.2 Sol as displayed in the session configuration.
+- Exact prompt and user-facing response in [T2 evidence](evidence/phase-02-prompt.md#e-03--december-5-content-and-privacy-deliverables). The owner supplied facts and updated locale scope. The GitHub code view and local repository inspection supplied repository context. Both lacked implementation evidence.
+- Output includes four JSON drafts, content and asset inventories, a privacy statement and contact policy, updated risks and a handoff. Decisions include keeping course completion unknown, preserving the supplied name spelling across locales, treating Python as learning and requiring evidence before publishing suggested skills.
+- Tools used include local Git/ripgrep/Python, GitHub page inspection and Codex chat retrieval for the exact prompt. Verified seed structure, risk linkage and representative Git ignore patterns. Student translation and policy review remain pending. No teacher approvals or runtime test results are recorded.
+
+## E-04 - Phase 03 design and architecture
+
+- Date 2026-12-05, Asia/Almaty. Codex desktop, GPT-6.2 Sol.
+- Reviewed the Google Stitch source and mapped T1/T2 to a revised editorial design, PHP architecture, security decisions, five UML/ERD sources and seven annotated wireframes.
+- Checked provider capabilities against InfinityFree documentation and font sources against Google Fonts. Used local Git, Python, temporary upstream font files with Java glyph checks, and a temporary PlantUML jar. No production dependencies were added.
+- Verified five generated SVGs, 32 FR mappings, internal links, nine logical entities, seven wireframes and palette ratios. Runtime, owner and teacher reviews remain pending.
+- Exact exchange and output checksums are in [T3 evidence](evidence/phase-03-prompt.md).
+
+## E-05 — Phase 04 architecture migration and implementation
+
+Date 2026-12-05, Asia/Almaty. Codex desktop. The session used GPT-6.2 Sol and resumed with GPT-6.1 Sol as identified in session instructions. The user replaced the interrupted PHP frontend task with an explicit React/Flask migration and then asked to continue.
+
+Actual output includes strict React/TypeScript source, styles and local assets, typed future API contracts, tests and production output. Architecture/security/database/traceability/UML were migrated and originals archived first. The complete main prompts and retrieved user-visible exchange are preserved in phase-04-prompt.md, with output hashes.
+
+Accepted suggestions include shared route/component layout, evidence-qualified seed filtering and honest contact validation. Screenshot review corrected CTA margins and animation capture. Rejected publishing invented sample projects or cosmetic authentication. Synthetic test project fixtures remain test-only browser responses.
+
+Verification completed with TypeScript, ESLint, 3 Vitest, 3 Chrome Playwright and Vite build. Production dependency audit found zero vulnerabilities. Screenshots were visually reviewed. Pytest and backend behavior remain pending. No teacher approval, database connection, commit, push or deployment occurred. Local PHP installation was started for the superseded instruction before the architecture changed; it is not a project dependency.
+
+Applied skills were Sites local workflow, imagegen, Neon overview/Postgres, Vercel backend guidance and React review. The botanical image was generated with the built-in tool, converted to a local JPEG and used as decorative art. Its complete generation prompt is retained in evidence. Font licenses are included with local font files.
+
+## E-06 — Phases 05–07 full-stack implementation
+
+Date 2026-12-05, Asia/Almaty. Codex desktop, GPT-6.1 Sol as visible in session instructions. The exact user request and user-visible exchange are preserved in evidence/phase-05-07-prompt.md.
+
+Implemented Flask/PostgreSQL models, migrations, seed, public/auth/contact/admin APIs, React CMS and API integration. Accepted the same-origin admin design to avoid third-party cookies and retained the nine-table model. Rejected fake statistics, localStorage authentication and silent static fallback. Missing Neon secrets were handled through isolated local PostgreSQL, without claiming cloud connectivity.
+
+Actual corrections include server executable selection, migration interpolation, dynamic public collections, admin route ranking, explicit editor labels, non-project serialized payload handling, login revocation and screenshot loading timing. Added backend round-trip regression coverage. Updated vulnerable Pillow/pip versions and repeated the audit.
+
+Verification passed 32 Pytest, 3 Vitest and 4 Chrome Playwright tests, TypeScript, ESLint, build, migration check and repeat dependency audits. Owner translations and teacher approval remain pending. Actual screenshots contain synthetic test data only. No external messages, push or deployment were performed.
