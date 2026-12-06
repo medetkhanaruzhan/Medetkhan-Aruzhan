@@ -107,4 +107,6 @@ def create_app(overrides=None):
     register_import(app)
     from .services.owner_updates import register_owner_updates
     register_owner_updates(app)
+    from .services.final_refinement import register_final_refinement
+    register_final_refinement(app)
     return app

@@ -84,9 +84,20 @@ def message(pk):
 def media():
     if request.method=="GET":
         return jsonify([dict(id=m.id,source=m.storage_key,review_status=m.review_status,rights_basis=m.rights_basis,
-            mime=m.mime,bytes=m.bytes,width=m.width,height=m.height,
+            mime=m.mime,bytes=m.bytes,width=m.width,height=m.height,attribution=m.attribution,
             translations={t.locale:dict(alt_text=t.alt_text,caption=t.caption) for t in m.translations}) for m in db.session.execute(db.select(Media)).scalars()])
-    data=request.get_json()
+    return save_media(request.get_json())
+
+
+@bp.put("/admin/media/<int:pk>")
+@authenticated
+def update_media(pk):
+    row=db.session.get(Media,pk)
+    if not row:abort(404)
+    return save_media(request.get_json(),row)
+
+
+def save_media(data,row=None):
     if not isinstance(data,dict):abort(422)
     source=url(data.get("source"),media=True)
     if not source:abort(422)
@@ -96,14 +107,18 @@ def media():
     approved=data.get("review_status","pending")=="approved"
     if not isinstance(translations,dict) or not set(translations)<=set(LOCALES):abort(422)
     if approved and set(translations)!=set(LOCALES):abort(422,description="Four alt translations required")
-    row=Media(storage_key=source,mime=mime,bytes=integer(data.get("bytes"),1,10000000),
+    created=row is None
+    if created:row=Media()
+    values=dict(storage_key=source,mime=mime,bytes=integer(data.get("bytes"),1,10000000),
         width=integer(data.get("width"),1,8000),height=integer(data.get("height"),1,8000),
         rights_basis=text(data.get("rights_basis"),1,500),attribution=text(data.get("attribution",""),0,500),
         review_status="approved" if approved else "pending")
+    for key,value in values.items():setattr(row,key,value)
     db.session.add(row)
+    row.translations.clear()
     db.session.flush()
     for lang,tr in translations.items():
         if not isinstance(tr,dict):abort(422)
         row.translations.append(MediaTranslation(locale=lang,alt_text=text(tr.get("alt_text"),1,500),caption=text(tr.get("caption",""),0,1000)))
     db.session.commit()
-    return jsonify(id=row.id),201
+    return jsonify(id=row.id),201 if created else 200

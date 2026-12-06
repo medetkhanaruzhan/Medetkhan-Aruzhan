@@ -12,6 +12,7 @@ from app.models import Administrator, RateLimit
 from app.services.seed import seed_content
 from app.services.github_import import import_projects
 from app.services.owner_updates import apply_owner_updates
+from app.services.final_refinement import apply_final_refinement
 from werkzeug.security import generate_password_hash
 
 app=create_app()
@@ -22,6 +23,7 @@ with app.app_context():
     seed_content(True)
     import_projects()
     apply_owner_updates()
+    apply_final_refinement()
     account=db.session.execute(db.select(Administrator).filter_by(username_normalized="e2e@example.invalid")).scalar_one_or_none()
     secret=secrets.token_urlsafe(32)
     if account:

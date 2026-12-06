@@ -91,6 +91,7 @@ class ContentMedia(db.Model):
     __tablename__ = "content_media"
     content_item_id = db.Column(db.Integer, db.ForeignKey("content_items.id", ondelete="CASCADE"), primary_key=True)
     media_id = db.Column(db.Integer, db.ForeignKey("media.id", ondelete="RESTRICT"), primary_key=True)
+    asset = db.relationship("Media")
     role = db.Column(db.String(20), nullable=False)
     position = db.Column(db.Integer, nullable=False, default=0)
     cover_slot = db.Column(db.Integer)

@@ -1,0 +1,458 @@
+{
+  "review_date": "2026-12-06",
+  "approval": "Owner-supplied photographs approved for portfolio use; IMG_5710 explicitly approved in follow-up answer 2. No badge or QR asset.",
+  "records": [
+    {
+      "kind": "interest",
+      "slug": "int-01",
+      "title": {
+        "en": "Art, music & everyday curiosity",
+        "kk": "Өнер, музыка және қызығушылық",
+        "ru": "Искусство, музыка и любопытство",
+        "nl": "Kunst, muziek en nieuwsgierigheid"
+      },
+      "body": {
+        "en": "Outside my studies, I enjoy drawing and art. Visiting museums gives me time to look closely at colour, texture and the stories behind a work. Travel is another way for me to discover art and see familiar things from a different perspective.\n\nI started learning piano in summer 2026. It is a new interest that I am taking time to explore, one piece at a time.",
+        "kk": "Оқудан тыс уақытта сурет салғанды және өнерді ұнатамын. Музейге барғанда түске, фактураға және туындының тарихына асықпай назар аударамын. Саяхат та өнермен танысуға және таныс нәрселерге басқа қырынан қарауға мүмкіндік береді.\n\n2026 жылдың жазында фортепиано үйрене бастадым. Бұл — әр шығарманы біртіндеп меңгеріп, зерттеп жүрген жаңа қызығушылығым.",
+        "ru": "Вне учёбы я люблю рисовать и интересуюсь искусством. В музеях мне нравится рассматривать цвет, фактуру и истории произведений. Путешествия помогают знакомиться с искусством и замечать привычные вещи с другой стороны.\n\nЛетом 2026 года я начала учиться играть на фортепиано. Это новое увлечение, которое я осваиваю постепенно, произведение за произведением.",
+        "nl": "Naast mijn studie teken ik graag en houd ik van kunst. In musea neem ik de tijd voor kleur, textuur en de verhalen achter een werk. Reizen laat me kunst ontdekken en vertrouwde dingen vanuit een ander perspectief bekijken.\n\nIn de zomer van 2026 ben ik piano gaan leren spelen. Het is een nieuwe interesse die ik rustig verken, stuk voor stuk."
+      }
+    },
+    {
+      "kind": "interest",
+      "slug": "int-02",
+      "title": {
+        "en": "Books & languages",
+        "kk": "Кітаптар мен тілдер",
+        "ru": "Книги и языки",
+        "nl": "Boeken en talen"
+      },
+      "body": {
+        "en": "I also enjoy reading fiction: a chance to spend time with different characters and ways of seeing the world. I speak Kazakh, Russian and English, and I have studied Turkish. Languages, books and travel all give me more ways to connect with people and their stories.",
+        "kk": "Көркем әдебиет оқығанды да ұнатамын: ол әртүрлі кейіпкерлермен және әлемге деген түрлі көзқарастармен танысуға мүмкіндік береді. Қазақ, орыс және ағылшын тілдерінде сөйлеймін, түрік тілін де оқыдым. Тілдер, кітаптар мен саяхат адамдарды және олардың әңгімелерін жақынырақ тануға көмектеседі.",
+        "ru": "Ещё я люблю читать художественную литературу — знакомиться с разными героями и взглядами на мир. Я говорю на казахском, русском и английском языках, а также изучала турецкий. Языки, книги и путешествия помогают мне лучше понимать людей и их истории.",
+        "nl": "Ik lees ook graag fictie: een kans om andere personages en wereldbeelden te leren kennen. Ik spreek Kazachs, Russisch en Engels en heb Turks gestudeerd. Talen, boeken en reizen geven me meer manieren om mensen en hun verhalen te begrijpen."
+      }
+    },
+    {
+      "kind": "future",
+      "slug": "fut-01",
+      "title": {
+        "en": "Where I want to grow",
+        "kk": "Даму бағытым",
+        "ru": "Куда я хочу расти",
+        "nl": "Waar ik wil groeien"
+      },
+      "body": {
+        "en": "I am exploring backend development and data engineering as directions for my next steps. I want to deepen my understanding of how reliable services are built and how data moves through a system. Learning Go is one of my goals; it is a language I plan to study, rather than a skill I already claim.\n\nI would like to pursue a master’s degree and gain experience studying or working abroad. Booking.com in Amsterdam is one of the companies I would love to work for in the future. These are ambitions that guide my learning, not current qualifications or employment.",
+        "kk": "Келесі қадамдарым үшін бэкенд әзірлеу мен деректер инженериясын зерттеп жүрмін. Сенімді сервистердің қалай құрылатынын және деректердің жүйеде қалай өтетінін тереңірек түсінгім келеді. Go тілін үйрену — мақсаттарымның бірі; әзірге оны меңгерген дағдым ретінде көрсетпеймін.\n\nМагистратурада оқып, шетелде оқу немесе жұмыс істеу тәжірибесін алғым келеді. Амстердамдағы Booking.com — болашақта жұмыс істегім келетін компаниялардың бірі. Бұл — қазіргі біліктілігім не жұмыс орным емес, оқу бағытымды айқындайтын мақсаттарым.",
+        "ru": "Сейчас я рассматриваю бэкенд-разработку и инженерию данных как направления дальнейшего развития. Хочу глубже понимать, как создаются надёжные сервисы и как данные проходят через систему. Одна из моих целей — изучить Go; пока это план, а не навык, который я уже освоила.\n\nЯ хотела бы поступить в магистратуру и получить опыт учёбы или работы за рубежом. Booking.com в Амстердаме — одна из компаний, в которых мне хотелось бы работать в будущем. Эти стремления помогают выбирать направление обучения; они не означают нынешнюю квалификацию или трудоустройство.",
+        "nl": "Ik verken backendontwikkeling en data engineering als richtingen voor mijn volgende stappen. Ik wil beter begrijpen hoe betrouwbare diensten worden gebouwd en hoe data door een systeem stroomt. Go leren is een van mijn doelen; het is een taal die ik wil bestuderen, geen vaardigheid die ik al beheers.\n\nIk zou graag een masteropleiding volgen en ervaring opdoen met studeren of werken in het buitenland. Booking.com in Amsterdam is een van de bedrijven waar ik in de toekomst graag zou werken. Dit zijn ambities die mijn leerproces richting geven, geen huidige kwalificaties of baan."
+      }
+    }
+  ],
+  "media": [
+    {
+      "original": "IMG_8581.JPG",
+      "source": "/images/personal/portrait.webp",
+      "width": 960,
+      "height": 1280,
+      "bytes": 322692,
+      "sha256": "fdf5f9022ea964dc91535783a9de4df8961ce3edced52c12e74ce82ad99352c5",
+      "translations": {
+        "en": {
+          "alt_text": "Portrait of Aruzhan outdoors beside a canal and a brick castle",
+          "caption": ""
+        },
+        "kk": {
+          "alt_text": "Канал мен кірпіш қамал жанындағы Аружанның портреті",
+          "caption": ""
+        },
+        "ru": {
+          "alt_text": "Аружан у канала на фоне кирпичного замка",
+          "caption": ""
+        },
+        "nl": {
+          "alt_text": "Portret van Aruzhan bij een kanaal en een bakstenen kasteel",
+          "caption": ""
+        }
+      },
+      "placement": {
+        "kind": "profile",
+        "slug": "home-01",
+        "role": "portrait"
+      },
+      "position": 0
+    },
+    {
+      "original": "IMG_4395 2.JPG",
+      "source": "/images/personal/museum-visit.webp",
+      "width": 1067,
+      "height": 1600,
+      "bytes": 234898,
+      "sha256": "f5769f3da8a729dc76432fe7a6059b7e2c53e120a2ece8dd82770f528ac15f98",
+      "translations": {
+        "en": {
+          "alt_text": "Looking up at an ornate museum ceiling",
+          "caption": "Looking up at an ornate museum ceiling"
+        },
+        "kk": {
+          "alt_text": "Музейдің әшекейлі төбесін тамашалау",
+          "caption": "Музейдің әшекейлі төбесін тамашалау"
+        },
+        "ru": {
+          "alt_text": "Под сводами музейного зала",
+          "caption": "Под сводами музейного зала"
+        },
+        "nl": {
+          "alt_text": "Onder een rijk versierd museumplafond",
+          "caption": "Onder een rijk versierd museumplafond"
+        }
+      },
+      "placement": {
+        "kind": "interest",
+        "slug": "int-01",
+        "role": "gallery"
+      },
+      "position": 1
+    },
+    {
+      "original": "IMG_3380.JPG",
+      "source": "/images/personal/museum-tapestry.webp",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 263110,
+      "sha256": "e7f0f65bdb2041db334554c0a31230094dbfc2bc17fcf42182250d7a50c9bb65",
+      "translations": {
+        "en": {
+          "alt_text": "A woven tapestry with figures, animals and foliage",
+          "caption": "A woven tapestry with figures, animals and foliage"
+        },
+        "kk": {
+          "alt_text": "Адамдар, жануарлар мен өсімдіктер бейнеленген гобелен",
+          "caption": "Адамдар, жануарлар мен өсімдіктер бейнеленген гобелен"
+        },
+        "ru": {
+          "alt_text": "Гобелен с фигурами людей, животными и растениями",
+          "caption": "Гобелен с фигурами людей, животными и растениями"
+        },
+        "nl": {
+          "alt_text": "Een wandtapijt met figuren, dieren en planten",
+          "caption": "Een wandtapijt met figuren, dieren en planten"
+        }
+      },
+      "placement": {
+        "kind": "interest",
+        "slug": "int-01",
+        "role": "gallery"
+      },
+      "position": 2
+    },
+    {
+      "original": "0c388d3c-bf0b-49ca-a760-d96cce7d0c3d 3.JPG",
+      "source": "/images/personal/mona-lisa.webp",
+      "width": 1200,
+      "height": 1600,
+      "bytes": 124084,
+      "sha256": "6a769e9d2b64d34b4e75edf567e9bee621d7061de6ecd01f2e73c22766ca9186",
+      "translations": {
+        "en": {
+          "alt_text": "The Mona Lisa on display in a museum",
+          "caption": "The Mona Lisa on display in a museum"
+        },
+        "kk": {
+          "alt_text": "Музейдегі Мона Лиза картинасы",
+          "caption": "Музейдегі Мона Лиза картинасы"
+        },
+        "ru": {
+          "alt_text": "Мона Лиза в музейной экспозиции",
+          "caption": "Мона Лиза в музейной экспозиции"
+        },
+        "nl": {
+          "alt_text": "De Mona Lisa in een museum",
+          "caption": "De Mona Lisa in een museum"
+        }
+      },
+      "placement": {
+        "kind": "interest",
+        "slug": "int-01",
+        "role": "gallery"
+      },
+      "position": 3
+    },
+    {
+      "original": "IMG_6491.JPG",
+      "source": "/images/personal/library-visit.webp",
+      "width": 1200,
+      "height": 1600,
+      "bytes": 414946,
+      "sha256": "c20f571550b6562429281603e61fed11dff6da410d94e7ae18be68761453f72e",
+      "translations": {
+        "en": {
+          "alt_text": "Aruzhan looking into a library with tall bookshelves and arched windows",
+          "caption": "Aruzhan looking into a library with tall bookshelves and arched windows"
+        },
+        "kk": {
+          "alt_text": "Биік кітап сөрелері мен аркалы терезелері бар кітапханадағы Аружан",
+          "caption": "Биік кітап сөрелері мен аркалы терезелері бар кітапханадағы Аружан"
+        },
+        "ru": {
+          "alt_text": "Аружан в библиотеке с высокими книжными полками и арочными окнами",
+          "caption": "Аружан в библиотеке с высокими книжными полками и арочными окнами"
+        },
+        "nl": {
+          "alt_text": "Aruzhan in een bibliotheek met hoge boekenkasten en boogramen",
+          "caption": "Aruzhan in een bibliotheek met hoge boekenkasten en boogramen"
+        }
+      },
+      "placement": {
+        "kind": "interest",
+        "slug": "int-02",
+        "role": "gallery"
+      },
+      "position": 4
+    },
+    {
+      "original": "IMG_4489 2.JPG",
+      "source": "/images/personal/museum-interior.webp",
+      "width": 1067,
+      "height": 1600,
+      "bytes": 287060,
+      "sha256": "3cd0db8392d49ea0619a4ec0c65faca7b6d10d1a11b9aafd3f3f0623d136c5c7",
+      "translations": {
+        "en": {
+          "alt_text": "Chandeliers above a long table in an ornate museum interior",
+          "caption": "Chandeliers above a long table in an ornate museum interior"
+        },
+        "kk": {
+          "alt_text": "Музейдің сәнді залындағы ұзын үстел үстіндегі люстралар",
+          "caption": "Музейдің сәнді залындағы ұзын үстел үстіндегі люстралар"
+        },
+        "ru": {
+          "alt_text": "Люстры над длинным столом в парадном музейном интерьере",
+          "caption": "Люстры над длинным столом в парадном музейном интерьере"
+        },
+        "nl": {
+          "alt_text": "Kroonluchters boven een lange tafel in een rijk versierd museuminterieur",
+          "caption": "Kroonluchters boven een lange tafel in een rijk versierd museuminterieur"
+        }
+      },
+      "placement": {
+        "kind": "interest",
+        "slug": "int-01",
+        "role": "gallery"
+      },
+      "position": 5
+    },
+    {
+      "original": " -19.jpg",
+      "source": "/images/personal/kbtu-building.webp",
+      "width": 736,
+      "height": 1104,
+      "bytes": 92100,
+      "sha256": "2283392e94255c0fa2d690901ec36988d29c3958162a36ffafb5ce6bdb2c51e8",
+      "translations": {
+        "en": {
+          "alt_text": "The columned facade of the KBTU building",
+          "caption": "The columned facade of the KBTU building"
+        },
+        "kk": {
+          "alt_text": "ҚБТУ ғимаратының бағаналы қасбеті",
+          "caption": "ҚБТУ ғимаратының бағаналы қасбеті"
+        },
+        "ru": {
+          "alt_text": "Фасад здания КБТУ с колоннами",
+          "caption": "Фасад здания КБТУ с колоннами"
+        },
+        "nl": {
+          "alt_text": "De gevel met zuilen van het KBTU-gebouw",
+          "caption": "De gevel met zuilen van het KBTU-gebouw"
+        }
+      },
+      "placement": {
+        "kind": "education",
+        "slug": "edu-01",
+        "role": "gallery"
+      },
+      "position": 6
+    },
+    {
+      "original": "IMG_5612.JPG",
+      "source": "/images/personal/university-group.webp",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 176096,
+      "sha256": "f8d72cd8b87a99b3a6eaf5ca724e44f814f0fb300dc324e1d9ce27964607b077",
+      "translations": {
+        "en": {
+          "alt_text": "A group photograph at a university recognition event",
+          "caption": "A group photograph at a university recognition event"
+        },
+        "kk": {
+          "alt_text": "Университеттегі марапаттау шарасының топтық суреті",
+          "caption": "Университеттегі марапаттау шарасының топтық суреті"
+        },
+        "ru": {
+          "alt_text": "Общее фото университетского мероприятия с вручением благодарностей",
+          "caption": "Общее фото университетского мероприятия с вручением благодарностей"
+        },
+        "nl": {
+          "alt_text": "Een groepsfoto bij een universitaire bijeenkomst met dankbetuigingen",
+          "caption": "Een groepsfoto bij een universitaire bijeenkomst met dankbetuigingen"
+        }
+      },
+      "placement": {
+        "kind": "activity",
+        "slug": "act-01",
+        "role": "gallery"
+      },
+      "position": 7
+    },
+    {
+      "original": "IMG_5710.JPG",
+      "source": "/images/personal/university-recognition.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 54682,
+      "sha256": "681bf4e2e6e9d35d4639f8aa78d3088083868555052ab11ac8e40a2530ca6e56",
+      "translations": {
+        "en": {
+          "alt_text": "Aruzhan with university representatives at a recognition event",
+          "caption": "Aruzhan with university representatives at a recognition event"
+        },
+        "kk": {
+          "alt_text": "Аружан университет өкілдерімен марапаттау шарасында",
+          "caption": "Аружан университет өкілдерімен марапаттау шарасында"
+        },
+        "ru": {
+          "alt_text": "Аружан с представителями университета на вручении благодарности",
+          "caption": "Аружан с представителями университета на вручении благодарности"
+        },
+        "nl": {
+          "alt_text": "Aruzhan met vertegenwoordigers van de universiteit bij een dankbetuiging",
+          "caption": "Aruzhan met vertegenwoordigers van de universiteit bij een dankbetuiging"
+        }
+      },
+      "placement": {
+        "kind": "achievement",
+        "slug": "ach-01",
+        "role": "gallery"
+      },
+      "position": 8
+    },
+    {
+      "original": "C9D0E5BA-5133-4CBD-9865-07605ADD4A60.JPG",
+      "source": "/images/personal/university-hall.webp",
+      "width": 900,
+      "height": 1600,
+      "bytes": 129866,
+      "sha256": "b97af07657d088c1ef4dce2022dfba39e5edf84d025e04fdb266fb78922186e2",
+      "translations": {
+        "en": {
+          "alt_text": "A KBTU meeting room with an admissions campaign presentation",
+          "caption": "A KBTU meeting room with an admissions campaign presentation"
+        },
+        "kk": {
+          "alt_text": "Қабылдау науқаны туралы презентация көрсетілген ҚБТУ мәжіліс залы",
+          "caption": "Қабылдау науқаны туралы презентация көрсетілген ҚБТУ мәжіліс залы"
+        },
+        "ru": {
+          "alt_text": "Зал КБТУ с презентацией об итогах приёмной кампании",
+          "caption": "Зал КБТУ с презентацией об итогах приёмной кампании"
+        },
+        "nl": {
+          "alt_text": "Een vergaderzaal van KBTU met een presentatie over de toelatingscampagne",
+          "caption": "Een vergaderzaal van KBTU met een presentatie over de toelatingscampagne"
+        }
+      },
+      "placement": {
+        "kind": "activity",
+        "slug": "act-01",
+        "role": "gallery"
+      },
+      "position": 9
+    },
+    {
+      "original": "IMG_2782.HEIC",
+      "source": "/images/personal/booking-atrium.webp",
+      "width": 1200,
+      "height": 1600,
+      "bytes": 355950,
+      "sha256": "9e94d9d0fc1fb179b3cca95bda7a00abf43ef7a0facf5835edd3dfca87fef32b",
+      "translations": {
+        "en": {
+          "alt_text": "An atrium inside the Booking.com office",
+          "caption": "An atrium inside the Booking.com office"
+        },
+        "kk": {
+          "alt_text": "Booking.com кеңсесінің атриумы",
+          "caption": "Booking.com кеңсесінің атриумы"
+        },
+        "ru": {
+          "alt_text": "Атриум офиса Booking.com",
+          "caption": "Атриум офиса Booking.com"
+        },
+        "nl": {
+          "alt_text": "Een atrium in het kantoor van Booking.com",
+          "caption": "Een atrium in het kantoor van Booking.com"
+        }
+      },
+      "placement": {
+        "kind": "future",
+        "slug": "fut-01",
+        "role": "gallery"
+      },
+      "position": 10
+    },
+    {
+      "original": "IMG_2754.HEIC",
+      "source": "/images/personal/booking-entrance.webp",
+      "width": 1200,
+      "height": 1600,
+      "bytes": 253758,
+      "sha256": "65f6dd3413efa04f286acff7315d8eb3b9b088b8138ea75fa244b23dd2ca9194",
+      "translations": {
+        "en": {
+          "alt_text": "The Booking.com sign at an office entrance",
+          "caption": "The Booking.com sign at an office entrance"
+        },
+        "kk": {
+          "alt_text": "Кеңсе кіреберісіндегі Booking.com белгісі",
+          "caption": "Кеңсе кіреберісіндегі Booking.com белгісі"
+        },
+        "ru": {
+          "alt_text": "Вывеска Booking.com у входа в офис",
+          "caption": "Вывеска Booking.com у входа в офис"
+        },
+        "nl": {
+          "alt_text": "Het Booking.com-logo bij een kantooringang",
+          "caption": "Het Booking.com-logo bij een kantooringang"
+        }
+      },
+      "placement": {
+        "kind": "future",
+        "slug": "fut-01",
+        "role": "gallery"
+      },
+      "position": 11
+    }
+  ],
+  "updates": {
+    "en": {
+      "previous": "If you use the contact form, it asks for your name, reply email address and message. The site records when you sent it and whether it has been read. The portfolio administrator uses this information to handle and reply to your enquiry. Message access is intended for the signed-in administrator only, using HTTPS and a protected inbox. The planned retention period is up to 90 days from receipt. To request deletion sooner, send a request through the same form using the original reply email address. Avoid sending sensitive information. The site may store your language and theme preferences and use a session cookie for administrator sign-in. The form also collects a subject (1–120 characters).",
+      "text": "The contact form collects your name, reply email address, subject and message, together with the time received and a read/unread status. The portfolio administrator uses these details to handle and reply to your enquiry. Only a signed-in administrator can access the inbox. Messages have a retention limit of 90 days; the administrator can delete them sooner. To request deletion, use the same form with your original reply email address. Avoid sending sensitive information. Your language and theme preferences are stored in your browser. Administrator sign-in uses a protected session cookie. Production connections must use HTTPS."
+    },
+    "kk": {
+      "previous": "Байланыс нысанында атыңызды, жауап алатын электрондық пошта мекенжайыңызды және хабарламаңызды көрсетесіз. Сайт хабарламаның жіберілген уақытын және оқылған-оқылмағанын тіркейді. Портфолио әкімшісі бұл ақпаратты өтінішіңізді қарап, жауап беру үшін пайдаланады. Хабарламаларды тек жүйеге кірген әкімші HTTPS арқылы қорғалған бөлімнен көре алатындай ету көзделген. Хабарламалар түскен күннен бастап 90 күнге дейін сақталады деп жоспарланған. Ертерек жоюды сұрау үшін сол нысан арқылы бастапқы электрондық пошта мекенжайыңызды көрсетіп, өтініш жіберіңіз. Құпия ақпаратты жібермеңіз. Сайт тіл мен тақырып таңдауыңызды сақтауы және әкімші кіруі үшін сеанстық cookie файлын қолдануы мүмкін. Нысан тақырыпты да жинайды (1–120 таңба).",
+      "text": "Байланыс нысаны атыңызды, жауап алатын электрондық поштаңызды, тақырып пен хабарламаны, сондай-ақ қабылданған уақыт пен оқылған-оқылмағанын жинайды. Портфолио әкімшісі бұл деректерді өтінішіңізді қарап, жауап беру үшін пайдаланады. Хабарламаларға тек жүйеге кірген әкімші қол жеткізе алады. Сақтау мерзімі 90 күнмен шектелген; әкімші оларды ертерек жоя алады. Жоюды сұрау үшін сол нысанды бастапқы электрондық поштаңызбен пайдаланыңыз. Құпия ақпарат жібермеңіз. Тіл мен тақырып таңдауыңыз браузерде сақталады. Әкімшіге кіру қорғалған сеанстық cookie арқылы орындалады. Жарияланған сайттағы қосылымдар HTTPS арқылы болуы тиіс."
+    },
+    "ru": {
+      "previous": "Форма обратной связи запрашивает ваше имя, адрес электронной почты для ответа и сообщение. Сайт фиксирует время отправки и отметку о прочтении. Администратор портфолио использует эти данные, чтобы обработать обращение и ответить на него. Доступ к сообщениям планируется предоставлять только вошедшему администратору через защищённый раздел по HTTPS. Предполагаемый срок хранения — до 90 дней с момента получения. Чтобы запросить более раннее удаление, отправьте запрос через ту же форму, указав исходный адрес электронной почты. Не отправляйте конфиденциальные сведения. Сайт может сохранять выбранные язык и тему и использовать сеансовый cookie для входа администратора. Форма также собирает тему обращения (1–120 символов).",
+      "text": "Форма обратной связи собирает имя, электронную почту для ответа, тему и текст сообщения, а также время получения и отметку о прочтении. Администратор портфолио использует эти данные, чтобы обработать обращение и ответить на него. Доступ к сообщениям есть только у вошедшего администратора. Срок хранения ограничен 90 днями; администратор может удалить сообщение раньше. Для запроса на удаление используйте ту же форму и исходный адрес электронной почты. Не отправляйте конфиденциальные сведения. Выбранные язык и тема сохраняются в браузере. Для входа администратора используется защищённый сеансовый cookie. На опубликованном сайте соединения должны использовать HTTPS."
+    },
+    "nl": {
+      "previous": "Het contactformulier vraagt om je naam, je e-mailadres voor een reactie en je bericht. De site registreert wanneer je bericht is verstuurd en of het is gelezen. De beheerder van het portfolio gebruikt die gegevens om je vraag te behandelen en te beantwoorden. Alleen de ingelogde beheerder hoort toegang te hebben tot berichten, via een beveiligde inbox en HTTPS. De beoogde bewaartermijn is maximaal 90 dagen na ontvangst. Wil je je bericht eerder laten verwijderen? Dien dan via hetzelfde formulier een verzoek in met het oorspronkelijke e-mailadres. Stuur geen gevoelige informatie mee. De site kan je taal- en thema-instellingen bewaren en gebruikt mogelijk een sessiecookie om de beheerder te laten inloggen. Het formulier vraagt ook om een onderwerp (1–120 tekens).",
+      "text": "Het contactformulier verzamelt je naam, e-mailadres voor een reactie, onderwerp en bericht, plus het tijdstip van ontvangst en de leesstatus. De beheerder van het portfolio gebruikt deze gegevens om je vraag te behandelen en te beantwoorden. Alleen een ingelogde beheerder heeft toegang tot de inbox. De bewaartermijn is maximaal 90 dagen; de beheerder kan berichten eerder verwijderen. Gebruik hetzelfde formulier met je oorspronkelijke e-mailadres om verwijdering aan te vragen. Stuur geen gevoelige informatie. Je taal- en themavoorkeuren worden in je browser opgeslagen. De beheerder logt in met een beveiligde sessiecookie. Verbindingen met de gepubliceerde website moeten HTTPS gebruiken."
+    }
+  }
+}
