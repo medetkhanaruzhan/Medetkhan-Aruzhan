@@ -136,3 +136,14 @@ On 2026-12-05 the user explicitly authorized commits, regular pushes and a persi
 Reviewed 122 publishable files. Added explicit API-key/secret/cache ignore conventions and verified 13 ignored-path probes. Re-ran TypeScript, ESLint, 3 Vitest, production build, Python compile checks and pip check. Gitleaks v8.30.1 found 0 findings in a staged-index export and in committed history.
 
 Created six meaningful grouped commits including the already-completed Phases 05–07 backend, because the user requested all completed project work. Ordinary push succeeded; a subsequent fetch and live ls-remote check matched local/fetched/live GitHub HEAD at dce706b69255282ce0f492e3fbca69ccfca759e5. All six commits were ancestors of the remote branch, ahead/behind was 0/0 and working tree was clean. This final operational log update follows the same commit/push workflow. No force push, parent-repository change or deployment was performed.
+
+
+## E-08 — Owner-directed frontend revision and GitHub catalog
+
+2026-12-06, Asia/Almaty, Codex desktop. The exact owner request, role clarification and visible responses are in evidence/frontend-refresh-prompt.md; generated source/docs remain in Git. Inspected the second local Stitch export, GitHub profile, repository trees and relevant README/source files. Did not execute external project code or copy raw personal records.
+
+Accepted: 20 source-reviewed entries covering all ten public repositories, owner-confirmed team roles, four-language paraphrases, native CSS project covers, explicit idempotent import preserving human edits and separate repository technology tags. Rejected fabricated projects/demos, LLM claims for rule-based ProposalAI, inferred personal proficiency and copying music/private documents. The owner confirmed Scrawl backend and Student Marketplace RBAC/frontend/authentication/authorization/messaging; public main evidence is distinguished in the catalog.
+
+Applied the React review and full-story verification guidance. Refined the actual frontend from the new reference, retained previous working CMS/API architecture and fixed a real stale-record edit race. Corrected an unordered-translation test assumption, ESM JSON import, accessible-name expectation, shared-fixture test concurrency and screenshot timing/label assumptions. See docs/18 for actual failed checks and fixes.
+
+33 Pytest, 3 Vitest, 5 Chrome Playwright, TypeScript, ESLint and production build passed. Matrices and real screenshots cover six widths, four locales and both themes; full-stack CMS regression used separate local PostgreSQL. The owner’s preview database was only given the authorized project import and scoped file-link corrections. No cloud connectivity, teacher approval or deployment is claimed. Git review/scan/synchronization follows the user’s persistent authorization.

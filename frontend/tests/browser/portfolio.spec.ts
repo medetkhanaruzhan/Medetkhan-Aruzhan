@@ -28,6 +28,7 @@ test('public pages, locale/theme, semester and honest contact', async ({page}) =
   expect(errors).toEqual([])
 })
 test('responsive four-locale matrix, assets and mobile menu', async ({page}) => {
+  test.setTimeout(90000)
   const failed:string[]=[]
   page.on('response',response=>{if(response.status()>=400)failed.push(response.url())})
   for (const width of [320,390,768,1024,1440,1920]) {
@@ -35,6 +36,7 @@ test('responsive four-locale matrix, assets and mobile menu', async ({page}) => 
     for(const locale of ['en','kk','ru','nl']) {
       for(const path of ['', '/education','/contact']) {
         await page.goto('/'+locale+path)
+        await expect(page.locator('h1')).toBeVisible()
         await page.evaluate(()=>document.fonts.ready)
         expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy()
       }
@@ -47,10 +49,10 @@ test('responsive four-locale matrix, assets and mobile menu', async ({page}) => 
   await page.keyboard.press('Escape')
   await expect(page.locator('#mobile-menu')).not.toBeVisible()
   await page.waitForTimeout(800)
-  await page.screenshot({animations:'disabled',path:'../docs/evidence/screenshots/phase-04-mobile.png',fullPage:true})
+  await page.screenshot({animations:'disabled',path:'test-results/screenshots/phase-04-mobile.png',fullPage:true})
   await page.setViewportSize({width:1440,height:1000})
   await page.waitForTimeout(800)
-  await page.screenshot({animations:'disabled',path:'../docs/evidence/screenshots/phase-04-desktop.png',fullPage:true})
+  await page.screenshot({animations:'disabled',path:'test-results/screenshots/phase-04-desktop.png',fullPage:true})
   expect(failed).toEqual([])
 })
 test('synthetic project filtering and gallery, without changing owner content', async ({page}) => {

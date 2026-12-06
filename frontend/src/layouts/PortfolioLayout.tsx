@@ -25,7 +25,7 @@ function Header() {
     }}>{seed.section_labels[label]}</NavLink>
 
   useEffect(() => {
-    const query = matchMedia('(min-width: 960px)')
+    const query = matchMedia('(min-width: 1151px)')
     const close = (event: MediaQueryListEvent) => { if (event.matches) menu.current?.close() }
     query.addEventListener('change', close)
     return () => query.removeEventListener('change', close)
@@ -42,10 +42,11 @@ function Header() {
   return <header className="site-header" id="top">
     <div className="shell header-inner">
       <Link className="brand" to={url()} aria-label={text('HOME-01')}>
-        <span className="brand-mark" aria-hidden="true">am.</span><span className="brand-name">{text('HOME-01')}</span>
+        <img className="brand-emblem" src="/images/stitch-sun-emblem.png" alt="" width="38" height="38"/><span className="brand-name">{text('HOME-01')}</span>
       </Link>
       <nav aria-label={copy.collection} className="desktop-nav">
-        {navigation.slice(0, 3).map(navLink)}
+        <NavLink to={url()} end>{seed.section_labels.home}</NavLink>
+        {navigation.slice(0, 4).map(navLink)}
         <details ref={explore} className="explore" onKeyDown={event => {
           if (event.key === 'Escape' && explore.current?.open) {
             explore.current.open = false
@@ -53,7 +54,7 @@ function Header() {
           }
         }}>
           <summary>{copy.explore}</summary>
-          <div>{navigation.slice(3, 7).map(navLink)}</div>
+          <div>{navigation.slice(4, 7).map(navLink)}</div>
         </details>
         {navLink(navigation[7])}
       </nav>

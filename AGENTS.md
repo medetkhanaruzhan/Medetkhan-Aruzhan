@@ -49,3 +49,8 @@ Backend commands from backend are .venv/bin/flask --app wsgi db upgrade, db chec
 6. Fetch and verify that the local commit ID matches the remote branch, with a clean working tree.
 
 The user authorizes Git commits and regular pushes. Force pushes, destructive Git operations and production deployments require separate approval. Fetch and inspect remote history first. Preserve remote changes and resolve conflicts without overwriting them. Never operate on the parent home-directory repository.
+
+
+## Reviewed project catalog follow-up
+
+The owner authorized the 2026-12-06 second-Stitch frontend revision and almost all GitHub projects/mini-projects. See docs/17–18 and content/github-projects.json. `flask --app wsgi import-github-projects` publishes missing reviewed entries while preserving edits/drafts. Repository technology taxonomy must stay excluded from public personal Skills. Team contributions are limited to owner confirmation/source evidence. Run the importer on isolated E2E fixtures before browser tests; one test worker avoids concurrent mutations of shared data. Preserve prior screenshots/evidence when recapturing. Personal photos, private documents and unverified claims remain restricted.

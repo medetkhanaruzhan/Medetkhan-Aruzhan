@@ -2,8 +2,9 @@ import { useRef, useState } from 'react'
 import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { usePortfolio } from '../hooks/usePortfolio'
-import { mediaUrl } from '../services/content'
+import { mediaUrl, safeUrl } from '../services/content'
 import type { Media, Project } from '../types/portfolio'
+import { projectCategory } from '../locales/projectCategories'
 
 export function Action({to, children, quiet = false}: {to: string; children: ReactNode; quiet?: boolean}) {
   return <Link className={'action' + (quiet ? ' action--quiet' : '')} to={to}>{children}</Link>
@@ -30,19 +31,24 @@ export function Tags({tags}: {tags: string[]}) {
   return tags.length > 0 && <ul className="tags">{tags.map(tag => <li key={tag}>{tag}</li>)}</ul>
 }
 export function ProjectCard({project}: {project: Project}) {
-  const {copy, url} = usePortfolio()
+  const {copy, url, locale} = usePortfolio()
   const cover = mediaUrl(project.cover_image?.source)
-  return <article className={'project-card' + (cover ? ' project-card--image' : '')}>
-    {cover && <img src={cover} alt={project.cover_image?.alt ?? ''} loading="lazy" />}
-    <div>
-      <p className="eyebrow">{project.category}</p>
+  const repository = safeUrl(project.github_url)
+  return <article className="project-card" data-category={project.category}>
+    <Link to={url('projects/' + project.slug)} className="project-art-link" tabIndex={-1} aria-hidden="true">
+      {cover ? <img src={cover} alt="" loading="lazy" /> : <div className="project-art"><div className="art-window"><i/><i/><i/><div className="art-content"><span/><span/><span/><span/></div></div></div>}
+    </Link>
+    <div className="project-card-copy">
+      <p className="eyebrow">{projectCategory(project.category, locale)}</p>
       <h2><Link to={url('projects/' + project.slug)}>{project.title}</Link></h2>
       <p>{project.short_description}</p>
       <Tags tags={project.technologies} />
-      <Link className="text-link" to={url('projects/' + project.slug)}>{copy.openProject}<span className="sr-only">: {project.title}</span></Link>
+      <div className="project-card-links"><Link className="text-link" to={url('projects/' + project.slug)}>{copy.openProject}<span className="sr-only">: {project.title}</span></Link>
+      {repository && <a className="text-link" href={repository}>GitHub<span className="sr-only">: {project.title}</span></a>}</div>
     </div>
   </article>
 }
+
 export function Gallery({items, fallback = false}: {items: Media[]; fallback?: boolean}) {
   const {copy} = usePortfolio()
   const dialog = useRef<HTMLDialogElement>(null)

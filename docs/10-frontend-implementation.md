@@ -31,3 +31,6 @@ Backend, Pytest, API delivery, administrative authentication, real project data,
 ## Phase 05 integration
 
 Implement the API contracts and server validation, token/age/source spam controls, durable limits, secrets and PostgreSQL transactions. Add subject to public privacy notices before accepting submissions. Replace the seed adapter with runtime-validated API reads. Confirm split-hosting acceptance and the same-origin admin proposal.
+# Revision — 2026-12-06
+
+The second owner-supplied Stitch export informed an actual editorial layout revision. The public site now consumes 20 reviewed repository/mini-project records from PostgreSQL. Existing API-driven pages, four-language navigation and CMS remain. See [catalog](17-github-project-catalog.md) and [actual revision verification](18-frontend-refresh-verification.md). Earlier phase evidence below is historical.

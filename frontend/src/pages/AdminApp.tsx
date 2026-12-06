@@ -370,6 +370,7 @@ export function AdminApp() {
                         <td>
                           <button
                             className="action action--quiet"
+                            disabled={busy}
                             onClick={() => {
                               setEditing(structuredClone(c));
                               setLanguage("en");
@@ -396,8 +397,8 @@ export function AdminApp() {
                         editing,
                       );
                       setEditing(null);
-                      setNotice("Content saved.");
                       await refresh();
+                      setNotice("Content saved.");
                     });
                   }}
                 >

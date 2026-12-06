@@ -2,44 +2,48 @@ import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { Action, AchievementCard, Empty, Gallery, PageHeading, Portrait, ProjectCard, Tags } from '../components/Editorial'
 import { usePortfolio } from '../hooks/usePortfolio'
 import { mediaUrl, safeUrl } from '../services/content'
+import { projectCategory } from '../locales/projectCategories'
 
 export function HomePage() {
   const {copy, text, url, seed, socials, projects, skills} = usePortfolio()
-  const [first, ...last] = text('HOME-01').split(' ')
   return <>
     <section className="shell hero">
       <div className="hero-intro">
-        <p className="eyebrow hero-role">{seed.professional_title || copy.role}</p>
-        <h1 aria-label={text('HOME-01')}><span>{first}</span>{' '}<span>{last.join(' ')}</span></h1>
-        <div className="hero-summary">
-          <p>{text('HOME-02')}</p>
+        <p className="eyebrow hero-role">{copy.role}</p>
+        <h1>{text('HOME-01')}</h1>
+        <p className="hero-title">{seed.professional_title || copy.title}</p>
+        <div className="hero-summary mosaic-edge"><p>{text('HOME-02')}</p></div>
+        <div className="hero-links">
           <div className="actions"><Action to={url('projects')}>{copy.viewWork}</Action><Action quiet to={url('about')}>{copy.about}</Action></div>
-          {socials.length > 0 && <ul className="inline-links">{socials.map(link => <li key={link.url}><a href={link.url}>{link.label}</a></li>)}</ul>}
+          {socials.length > 0 && <ul className="inline-links">{socials.map(link => <li key={link.url}><a href={link.url} rel="me">{link.label}</a></li>)}</ul>}
         </div>
       </div>
-      <div className="hero-visual"><Portrait /><p className="image-caption">{copy.subtitle}</p></div>
-    </section>
-    <section className="work-band section">
-      <div className="shell">
-        <div className="section-head"><h2>{copy.selected}</h2><Link className="text-link" to={url('projects')}>{copy.projects}</Link></div>
-        {projects.length ? <div className="projects">{projects.slice(0, 3).map(project => <ProjectCard key={project.slug} project={project} />)}</div> : <Empty>{copy.projectEmpty}</Empty>}
+      <div className="hero-visual">
+        <div className="portrait-frame"><Portrait /><div className="portrait-caption"><span>KBTU</span><span>{seed.section_labels.education}</span></div></div>
       </div>
     </section>
-    <section className="shell section">
-      <div className="section-head"><h2>{copy.overview}</h2></div>
-      <div className="editorial-rows">
-        {[
-          ['education', seed.section_labels.education, text('EDU-01')],
-          ['skills', seed.section_labels.skills, skills[0]?.text],
-          ['university-life', seed.section_labels.activities, text('ACT-01')],
-          ['achievements', seed.section_labels.achievements, text('ACH-01')],
-        ].map(([path, label, summary]) => <article key={path}>
-          <h3><Link to={url(path ?? '')}>{label}</Link></h3><p>{summary}</p>
-        </article>)}
+    <section className="section section-rule"><div className="shell">
+      <div className="section-head"><div><p className="eyebrow">{seed.section_labels.about}</p><h2>{copy.story}</h2></div><Link className="text-link" to={url('about')}>{copy.about}</Link></div>
+      <div className="story-panel"><div><p className="eyebrow">{copy.school}</p><p className="story-copy">{text('ABOUT-01')}</p><p>{text('EDU-02')}</p></div>
+        <div className="story-side"><span className="serif-callout">Python</span><p>{skills[0]?.text}</p><Link className="text-link" to={url('skills')}>{seed.section_labels.skills}</Link></div>
       </div>
+    </div></section>
+    <section className="section education-band"><div className="shell">
+      <div className="section-head"><div><p className="eyebrow">{copy.academic}</p><h2>{seed.section_labels.education}</h2></div><Link className="text-link" to={url('education')}>{copy.courses}</Link></div>
+      <div className="education-preview"><div><p className="eyebrow">{copy.current}</p><h3>KBTU</h3><p>{text('EDU-01')}</p></div>
+        <div><p className="eyebrow">{copy.highSchool}</p><h3>№ 39</h3><p>{text('EDU-02')} {text('EDU-03')}</p></div>
+      </div>
+    </div></section>
+    <section className="section section-rule"><div className="shell">
+      <div className="section-head"><div><p className="eyebrow">{copy.collection}</p><h2>{copy.selected}</h2></div><Link className="text-link" to={url('projects')}>{copy.projects}</Link></div>
+      {projects.length ? <div className="projects project-grid">{projects.slice(0, 3).map(project => <ProjectCard key={project.slug} project={project} />)}</div> : <Empty>{copy.projectEmpty}</Empty>}
+    </div></section>
+    <section className="shell section campus-preview">
+      <div><p className="eyebrow">{seed.section_labels.activities}</p><h2>{copy.activityName}</h2><p>{text('ACT-01')}</p><Link className="text-link" to={url('university-life')}>{copy.activities}</Link></div>
+      <AchievementCard/>
     </section>
     <section className="cta-band section"><div className="shell section-head">
-      <div><h2>{copy.contact}</h2><p>{copy.contactLead}</p></div>
+      <div><p className="eyebrow">{seed.section_labels.contact}</p><h2>{copy.contact}</h2><p>{copy.contactLead}</p></div>
       <Action to={url('contact')}>{seed.section_labels.contact}</Action>
     </div></section>
   </>
@@ -94,7 +98,7 @@ export function EducationPage() {
 }
 
 export function ProjectsPage() {
-  const {copy, seed, projects} = usePortfolio()
+  const {copy, seed, projects, locale} = usePortfolio()
   const [params, setParams] = useSearchParams()
   const categories = [...new Set(projects.map(project => project.category))].sort()
   const wanted = params.get('category')
@@ -105,10 +109,10 @@ export function ProjectsPage() {
     <section className="shell section">
       {categories.length > 1 && <div className="semester-picker"><label htmlFor="category">{copy.filter}</label>
         <select id="category" value={selected} onChange={e => setParams(e.target.value ? {category:e.target.value} : {}, {replace:true})}>
-          <option value="">{copy.all}</option>{categories.map(category => <option key={category}>{category}</option>)}
+          <option value="">{copy.all}</option>{categories.map(category => <option key={category} value={category}>{projectCategory(category, locale)}</option>)}
         </select>
       </div>}
-      {visible.length ? <div className="projects">{visible.map(project => <ProjectCard key={project.slug} project={project} />)}</div>
+      {visible.length ? <div className="projects project-grid">{visible.map(project => <ProjectCard key={project.slug} project={project} />)}</div>
         : <Empty>{projects.length ? copy.noResults : copy.projectEmpty}</Empty>}
     </section>
   </>
@@ -116,14 +120,14 @@ export function ProjectsPage() {
 
 export function ProjectDetailsPage() {
   const {slug} = useParams()
-  const {copy, url, projects} = usePortfolio()
+  const {copy, url, projects, locale} = usePortfolio()
   const project = projects.find(item => item.slug === slug)
   if (!project) return <NotFoundPage projects />
   const cover = mediaUrl(project.cover_image?.source)
   const github = safeUrl(project.github_url)
   const demo = safeUrl(project.live_demo_url)
   return <>
-    <PageHeading title={project.title} kicker={project.category}>{project.short_description}</PageHeading>
+    <PageHeading title={project.title} kicker={projectCategory(project.category, locale)}>{project.short_description}</PageHeading>
     <section className="shell section prose-stack">
       <Link className="text-link" to={url('projects')}>{copy.projects}</Link>
       {cover && <img className="project-cover" src={cover} alt={project.cover_image?.alt ?? ''}/>}

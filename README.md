@@ -71,4 +71,18 @@ VITE_API_BASE_URL is public configuration for the public API only. Admin always 
 
 Media uses owner-approved references and metadata, with local file inspection available through backend/scripts/inspect_image.py. Uploads and durable external media storage are not configured. Run flask --app wsgi cleanup on a controlled daily schedule for the 90-day retention policy and verify matching backup expiry. No email notifications are configured.
 
-Actual results and remaining limits are in docs/16-implementation-verification.md. No push or deployment has occurred.
+Actual results and remaining limits are in docs/16-implementation-verification.md. Regular GitHub pushes are authorized; no deployment has occurred.
+
+
+## Reviewed GitHub projects and latest design revision
+
+The 2026-12-06 update follows the second supplied Stitch reference. It adds 20 reviewed project/mini-project descriptions in four languages, with sources and team contributions in [docs/17-github-project-catalog.md](docs/17-github-project-catalog.md). Import them explicitly after migrations/owner seed:
+
+```sh
+cd backend
+.venv/bin/flask --app wsgi import-github-projects
+```
+
+The command publishes the reviewed manifest, adds project technology tags and the supplied GitHub profile, and preserves existing CMS edits/drafts. Repeat imports insert zero. No schema change is required. Review manifest facts and translations before use outside the local preview. Technology tags are excluded from the personal Skills collection.
+
+For browser tests, run prepare_e2e.py before each full suite (it resets only isolated test rate buckets and rotates the synthetic account password), then run this importer in that E2E database. The suite uses one worker to keep CMS mutations isolated from catalog-count checks. A second local API at 5002 can be tested with `API_PROXY_TARGET=http://127.0.0.1:5002 npm --prefix frontend run test:e2e`; set that API’s exact allowed origins to http://127.0.0.1:4173. Keep the owner preview API at 5001 independent. Actual results, screenshots and remaining release limitations are in [docs/18-frontend-refresh-verification.md](docs/18-frontend-refresh-verification.md).

@@ -1,29 +1,29 @@
 # Compact project handoff
 
-Updated 2026-12-05 (Asia/Almaty). Authorized Phases 05–07 implementation completed locally. Git commits and regular pushes are now explicitly authorized. No deployment or teacher approval.
+Updated 2026-12-06 (Asia/Almaty). Phases 01–07 completed locally; current follow-up implements the owner’s requested second-Stitch frontend revision and GitHub project catalog. No deployment or teacher approval.
 
-## Location and architecture
+## Repository and stack
 
-Repository /Users/aruzhanmedetkhan/Desktop/ Personal-Portfolio has its own Git metadata and origin https://github.com/medetkhanaruzhan/Medetkhan-Aruzhan.git. Branch codex/phase-02-content tracks origin/codex/phase-02-content. The initially empty remote received six grouped commits, and live GitHub HEAD matched local HEAD at dce706b69255282ce0f492e3fbca69ccfca759e5 with 0/0 ahead/behind and a clean working tree. This handoff update is committed through the same authorized workflow. Preserve prior T1–T4 evidence. React/TypeScript/Vite frontend integrates with Flask factory/blueprints/services, SQLAlchemy 2, Psycopg, Alembic and PostgreSQL. Nine application tables remain. InfinityFree public frontend plus Vercel API/same-origin admin and Neon is proposed; teacher acceptance and hosted verification are pending.
+Independent root: `/Users/aruzhanmedetkhan/Desktop/ Personal-Portfolio` (leading space). Branch `codex/phase-02-content`; origin `https://github.com/medetkhanaruzhan/Medetkhan-Aruzhan.git`. Preserve previous evidence and remote changes. Regular commits/pushes are authorized; force pushes, destructive Git and deployment require separate approval.
 
-## Completed implementation
+React/TypeScript/Vite, four locales en/kk/ru/nl, light/dark themes; Flask factory/blueprints/services, SQLAlchemy/Psycopg/Alembic and nine PostgreSQL tables. Signed/revocable HttpOnly admin sessions, CSRF/origin controls, persistent rate limits, contact persistence and real CRUD are implemented. InfinityFree frontend + Vercel API/same-origin admin + Neon remains a proposed split requiring teacher acceptance.
 
-Backend models/migration, idempotent four-language seed, public endpoints, signed one-use contact token and private message persistence, persistent rate limits, signed/revocable admin sessions, CSRF/origin controls, password change and CLI provisioning are implemented. No default admin exists. API aliases /api and /api/v1 share handlers. Media is a validated metadata/reference workflow with local file inspection CLI.
+## Current completed follow-up
 
-React public pages fetch API content, visibly report loading/errors and never silently fall back to seed facts. Static catalogs retain UI labels. Admin routes cover dashboard/profile/education/projects/skills/activities/achievements/translations/messages/settings. Real forms persist edits and enforce publication completeness. Contact succeeds only after committed API receipt. The user must provide projects/photos/links/goals before those appear.
+Rebuilt header, homepage composition, education previews and project grid from the second supplied Stitch export, retaining botanical colors, fonts, existing pages/CMS and earlier source evidence. Decorative emblem comes from the supplied export; rights confirmation remains a release gate. Personal photos are still absent.
+
+`content/github-projects.json` contains 20 reviewed projects/mini-projects representing all ten public GitHub repositories. Owner confirmed Scrawl backend and Marketplace RBAC/frontend/authentication/authorization/messaging roles. Other claims are limited to source evidence. Course iterations are grouped. No student IDs, music or private documents were copied. All four locales have content; translation review remains pending.
+
+`flask --app wsgi import-github-projects` inserts missing project records/tags/GitHub profile and preserves existing edits, publication state and translations. Local owner preview now contains all 20. Repeat import inserts zero. Technology taxonomy uses existing skills/project_skills but is excluded from public personal Skills. No schema migration. Public content remains API-driven with visible errors, no static fallback.
+
+Fixed a CMS race: success notice now follows list refresh and Edit is disabled while busy, preventing consecutive edits from loading stale content.
 
 ## Actual verification
 
-Baseline frontend checks passed. Final verification: 32 PostgreSQL Pytest, 3 Vitest and 4 Chrome Playwright tests; TypeScript, ESLint, Vite build, migration metadata check and dependency audits passed. Seed inserted 39 missing records, then 0. Browser verified CRUD/public refresh for six content workflows, NL translation update, contact/inbox/read/delete/logout. Real synthetic-data admin screenshots were reviewed. Defects and corrections are in docs/16-implementation-verification.md.
+33 isolated PostgreSQL Pytest, 3 Vitest and 5 Chrome Playwright tests passed, plus TypeScript, ESLint and production build. Six-width/four-locale matrices cover Home/Education/Contact and Projects. Real synthetic admin edits/public refresh/contact/inbox/logout verified on separate local `portfolio_refresh_e2e`; no owner preview data is reset. Earlier screenshot files preserved; new real captures use refresh-* names. See docs/17 and docs/18 for catalog sources, limitations and defects/corrections.
 
-Only isolated local PostgreSQL was exercised. Neon URLs/secrets were absent. Tests refuse remote/non-test database cleanup. No actual production connectivity is claimed. Local test credentials were generated privately outside the repository.
+## Local development and remaining work
 
-## Next session
+Vite runs at `http://127.0.0.1:5173/en`, Flask at 5001 and local PostgreSQL at 55439. Private ignored backend/.env supplies the local development configuration; never print it. No default admin credentials exist. Local preview data is not Neon data. Configure cloud credentials privately, verify hosted connectivity, review translations/design/media rights and confirm split hosting before any authorized deployment. Goals, personal photographs and live demo URLs remain unprovided.
 
-Read AGENTS.md, README and docs/12–16. Configure real backend environment privately, verify Neon and split-host acceptance, review four-language content/admin UI and media permissions, plan cleanup/backup maintenance and deploy only with explicit authorization. Admin labels remain English, while content editing supports all four languages. Do not declare all 42 AC passed; independent review, hosted checks, complete accessibility/localization and performance remain open. README gives macOS commands for migrations, seed, admin creation, Flask/Vite and isolated tests.
-
-## Git workflow update
-
-After each phase, run checks, review staged changes, scan for secrets, commit, push normally and compare local/remote commit IDs. Force pushes, destructive Git operations and production deployment require separate approval. Current synchronization re-ran TypeScript, ESLint, Vitest (3 passed), production build, Python compile/import checks and pip check. Gitleaks v8.30.1 reported 0 findings for the staged-index export; 13 ignore probes passed. Full PostgreSQL/browser results from Phases 05–07 remain recorded in docs/16.
-
-GitHub synchronization verified on 2026-12-05. Initial commits cover requirements/Agile, content/privacy, architecture/UML, React frontend/CMS, Flask backend and engineering evidence/workflow. Both staged-index and committed-history Gitleaks scans reported 0 findings. No force push or deployment occurred. Ignored dependencies, virtual environments and generated artifacts remain local.
+README and docs/12–18 give setup and verification commands. E2E requires an isolated local *_e2e database, migrations, prepare_e2e.py and import-github-projects, with its backend allowed origins at 4173. Test runner uses one worker because it shares one fixture database. Keep local user servers available after verification. Do not claim all historical AC or a full accessibility audit passed.

@@ -161,7 +161,7 @@ test("real login, PostgreSQL content edits, public refresh, inbox and logout", a
     message.getByRole("button", { name: "Mark unread" }),
   ).toBeVisible();
   await page.screenshot({
-    path: "../docs/evidence/screenshots/phase-05-admin-messages.png",
+    path: "test-results/screenshots/phase-05-admin-messages.png",
     fullPage: true,
   });
   page.once("dialog", (dialog) => dialog.accept());
@@ -172,7 +172,7 @@ test("real login, PostgreSQL content edits, public refresh, inbox and logout", a
   await page.goto("/admin");
   await expect(page.locator(".admin-stats > div")).toHaveCount(4);
   await page.screenshot({
-    path: "../docs/evidence/screenshots/phase-05-dashboard.png",
+    path: "test-results/screenshots/phase-05-dashboard.png",
     fullPage: true,
   });
   await page.getByRole("button", { name: "Log out", exact: true }).click();
