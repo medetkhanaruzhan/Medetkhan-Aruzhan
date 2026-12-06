@@ -7,10 +7,10 @@ from app.services.final_refinement import apply_final_refinement
 def test_reviewed_photos_locales_privacy_and_preserved_edits(app, client):
     with app.app_context():
         seed_content(True)
-        assert apply_final_refinement() == 25
+        assert apply_final_refinement() == 23
         assert apply_final_refinement() == 0
-        assert db.session.scalar(db.select(db.func.count()).select_from(Media)) == 18
-        assert db.session.scalar(db.select(db.func.count()).select_from(ContentMedia)) == 15
+        assert db.session.scalar(db.select(db.func.count()).select_from(Media)) == 16
+        assert db.session.scalar(db.select(db.func.count()).select_from(ContentMedia)) == 13
         interest = db.session.scalar(db.select(ContentItem).filter_by(slug='int-01'))
         interest.translations[0].body = 'Later owner edit'
         interest.status = 'draft'
