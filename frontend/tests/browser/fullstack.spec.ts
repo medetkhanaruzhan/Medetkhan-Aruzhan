@@ -173,12 +173,14 @@ test("real login, PostgreSQL content edits, public refresh, inbox and logout", a
   try {
     await page.goto('/admin/settings');
     await page.getByLabel('Edit existing image', {exact:true}).selectOption(String(asset.id));
-    const updated = {...asset, translations:{...asset.translations,en:{...asset.translations.en,caption:'Synthetic CMS photo caption'}}};
+    const updated = {...asset, translations:{...asset.translations,en:{...asset.translations.en,caption:'Synthetic CMS photo caption',alt_text:'Synthetic CMS photo alternative'}}};
     await page.getByLabel('Image metadata JSON', {exact:true}).fill(JSON.stringify(updated));
     await page.getByRole('button',{name:'Save image reference',exact:true}).click();
     await expect(page.getByRole('status')).toHaveText('Media saved.');
     await page.goto('/en/university-life');
-    await expect(page.locator('figcaption').filter({hasText:'Synthetic CMS photo caption'})).toBeVisible();
+    await expect(page.getByRole('img',{name:'Synthetic CMS photo alternative',exact:true})).toBeVisible();
+    const savedAsset = (await (await page.request.get('/api/v1/admin/media')).json()).find((m:{id:number})=>m.id===asset.id);
+    expect(savedAsset.translations.en.caption).toBe('Synthetic CMS photo caption');
   } finally {
     expect((await page.request.put('/api/v1/admin/media/'+asset.id,{headers,data:asset})).status()).toBe(200);
   }

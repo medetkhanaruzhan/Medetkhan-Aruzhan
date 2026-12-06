@@ -34,7 +34,7 @@ export function Photo({item, className = ''}: {item?: Media; className?: string}
   const source = item?.alt.trim() ? mediaUrl(item.source) : null
   if (!source || !item) return null
   return <figure className={'editorial-photo ' + className}>
-    <img src={source} alt={item.alt} width={item.width} height={item.height} loading="lazy" decoding="async"/>
+    <img src={source} alt={item.alt} width={item.width} height={item.height} decoding="async"/>
     {item.caption && <figcaption>{item.caption}</figcaption>}
   </figure>
 }
@@ -47,10 +47,11 @@ export function Tags({tags}: {tags: string[]}) {
 export function ProjectCard({project}: {project: Project}) {
   const {copy, url, locale} = usePortfolio()
   const cover = mediaUrl(project.cover_image?.source)
+  const isPortraitCover = Boolean(project.cover_image?.height && project.cover_image?.width && project.cover_image.height > project.cover_image.width)
   const repository = safeUrl(project.github_url)
   return <article className="project-card" data-category={project.category}>
-    <Link to={url('projects/' + project.slug)} className="project-art-link" tabIndex={-1} aria-hidden="true">
-      {cover ? <img src={cover} alt="" loading="lazy" /> : <div className="project-art"><div className="art-window"><i/><i/><i/><div className="art-content"><span/><span/><span/><span/></div></div></div>}
+    <Link to={url('projects/' + project.slug)} className="project-art-link" data-orientation={isPortraitCover ? 'portrait' : 'landscape'} tabIndex={-1} aria-hidden="true">
+      {cover ? <img src={cover} alt="" width={project.cover_image?.width} height={project.cover_image?.height} decoding="async" /> : <div className="project-art"><div className="art-window"><i/><i/><i/><div className="art-content"><span/><span/><span/><span/></div></div></div>}
     </Link>
     <div className="project-card-copy">
       <p className="eyebrow">{projectCategory(project.category, locale)}</p>

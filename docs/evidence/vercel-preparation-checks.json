@@ -26,18 +26,20 @@
   "checks": {
     "pytest": {
       "passed": 52,
-      "seconds": 8.57
+      "seconds": 8.24
     },
     "vitest": {
       "passed": 3
     },
     "playwright_built_frontend": {
       "passed": 7,
-      "duration": "1.5m"
+      "source": "merged remote f8e80e9 plus deployment preparation",
+      "command_exit_code": 0
     },
     "playwright_native_services": {
       "passed": 1,
-      "seconds": 14.1
+      "seconds": 13.0,
+      "manifest_media_verified": 18
     },
     "typescript": "passed",
     "eslint": "passed",
@@ -46,7 +48,22 @@
     "official_vercel_schema": "passed",
     "read_only_local_ready_check": "passed",
     "repeat_local_migration": "no new upgrade operations",
-    "ui_src_and_public": "unchanged from b1e58fe"
+    "ui_src_and_public": "identical to remote f8e80e9; all three concurrent remote commits preserved",
+    "production_bundle_kb": {
+      "css": 39.8,
+      "js": 392.08,
+      "css_gzip": 9.31,
+      "js_gzip": 112.61
+    },
+    "final_staged_gitleaks": {
+      "findings": 0,
+      "exit_code": 0
+    }
   },
-  "vercel_schema_sha256": "b3e3878a3c4d4076f8e9dbdd834a6a7ad56361fd439107fa994befd6970b2b81"
+  "vercel_schema_sha256": "b3e3878a3c4d4076f8e9dbdd834a6a7ad56361fd439107fa994befd6970b2b81",
+  "concurrent_remote_commits_preserved": [
+    "8323125",
+    "4935671",
+    "f8e80e9"
+  ]
 }

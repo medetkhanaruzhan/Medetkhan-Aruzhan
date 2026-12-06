@@ -5,12 +5,12 @@ export const languageNames: Record<Locale, string> = {en: 'English', kk: 'Қаз
 const en = {
   skip:'Skip to content', menu:'Menu', close:'Close', explore:'Explore', language:'Language', theme:'Color theme',
   dark:'Dark mode', light:'Light mode', top:'Back to top', title:'Information Systems student', subtitle:'Software development & information systems',
-  role:'KBTU · Information Systems', viewWork:'Explore projects', about:'About me', selected:'Selected work', overview:'Education & practice',
+  role:'KBTU · Information Systems', viewWork:'Explore projects', about:'About me', selected:'Recent Projects', overview:'Education & practice',
   activities:'University life', contact:'Get in touch', contactLead:'For questions about this portfolio or opportunities to collaborate.',
   projectEmpty:'No projects have been published yet.', noResults:'No projects match this category.',
   all:'All categories', filter:'Project category', openProject:'View project', projects:'All projects', technologies:'Technologies',
   contribution:'My contribution', source:'View source', demo:'Live demo', gallery:'Gallery', galleryPending:'University event photography will appear here when approved.',
-  story:'My path into technology', school:'Mathematics and physics', current:'Current studies', interests:'Interests',
+  story:'Background & perspective', school:'Mathematics and physics', current:'Current studies', interests:'Interests',
   semesters:'Semester', moreCourses:'Additional courses', academic:'Academic timeline', courses:'Courses',
   learning:'Learning and practice', plansEmpty:'Study and career plans will appear here when they are ready to share.',
   university:'University', highSchool:'High school', awards:'Recognition', award:'Rector’s Letter of Appreciation',
@@ -26,10 +26,10 @@ const en = {
 type Copy = typeof en
 const kk: Copy = {
   skip:'Негізгі мазмұнға өту',menu:'Мәзір',close:'Жабу',explore:'Бөлімдер',language:'Тіл',theme:'Түс тақырыбы',dark:'Қараңғы режим',light:'Жарық режим',top:'Жоғарыға',
-  title:'Ақпараттық жүйелер мамандығының студенті',subtitle:'Бағдарламалық жасақтама және ақпараттық жүйелер',role:'ҚБТУ · Ақпараттық жүйелер',viewWork:'Жобаларды қарау',about:'Өзім туралы',selected:'Таңдаулы жобалар',overview:'Білім және тәжірибе',
+  title:'Ақпараттық жүйелер мамандығының студенті',subtitle:'Бағдарламалық жасақтама және ақпараттық жүйелер',role:'ҚБТУ · Ақпараттық жүйелер',viewWork:'Жобаларды қарау',about:'Өзім туралы',selected:'Соңғы жобалар',overview:'Білім және тәжірибе',
   activities:'Университет өмірі',contact:'Байланысу',contactLead:'Портфолио туралы сұрақтар мен ынтымақтастық ұсыныстары үшін.',
   projectEmpty:'Әзірге жарияланған жобалар жоқ.',noResults:'Бұл санатқа сәйкес жобалар жоқ.',all:'Барлық санат',filter:'Жоба санаты',openProject:'Жобаны қарау',projects:'Барлық жобалар',technologies:'Технологиялар',contribution:'Менің үлесім',source:'Бастапқы код',demo:'Демо нұсқа',
-  gallery:'Галерея',galleryPending:'Университет іс-шараларының фотолары мақұлданғаннан кейін қосылады.',story:'Технологияға келу жолым',school:'Математика және физика',current:'Қазіргі оқуым',interests:'Қызығушылықтар',
+  gallery:'Галерея',galleryPending:'Университет іс-шараларының фотолары мақұлданғаннан кейін қосылады.',story:'Өмірбаян және көзқарас',school:'Математика және физика',current:'Қазіргі оқуым',interests:'Қызығушылықтар',
   semesters:'Семестр',moreCourses:'Қосымша пәндер',academic:'Оқу жолы',courses:'Пәндер',learning:'Оқу және тәжірибе',plansEmpty:'Оқу және мансап жоспарларым жариялауға дайын болғанда осында қосылады.',university:'Университет',highSchool:'Мектеп',
   awards:'Марапат',award:'Ректордың алғыс хаты',collection:'Портфолио',activityName:'KBTU Choice',details:'Жоба туралы',notFound:'Бет табылмады',goHome:'Басты бетке қайту',
   privacy:'Құпиялық саясаты',policyDraft:'Бұл саясат жоспарланған байланыс қызметін сипаттайды. Алдын ала нұсқа хабарламаларды қабылдамайды және сақтамайды.',
@@ -39,10 +39,10 @@ const kk: Copy = {
 }
 const ru: Copy = {
   skip:'Перейти к содержанию',menu:'Меню',close:'Закрыть',explore:'Разделы',language:'Язык',theme:'Цветовая тема',dark:'Тёмная тема',light:'Светлая тема',top:'Наверх',
-  title:'Студентка специальности «Информационные системы»',subtitle:'Разработка ПО и информационные системы',role:'КБТУ · Информационные системы',viewWork:'Смотреть проекты',about:'Обо мне',selected:'Избранные проекты',overview:'Учёба и практика',
+  title:'Студентка специальности «Информационные системы»',subtitle:'Разработка ПО и информационные системы',role:'КБТУ · Информационные системы',viewWork:'Смотреть проекты',about:'Обо мне',selected:'Последние работы',overview:'Учёба и практика',
   activities:'Университетская жизнь',contact:'Связаться',contactLead:'Для вопросов о портфолио и предложений о сотрудничестве.',
   projectEmpty:'Проекты пока не опубликованы.',noResults:'В этой категории нет проектов.',all:'Все категории',filter:'Категория проекта',openProject:'Смотреть проект',projects:'Все проекты',technologies:'Технологии',contribution:'Мой вклад',source:'Исходный код',demo:'Демо',
-  gallery:'Галерея',galleryPending:'Фотографии университетских мероприятий появятся после согласования.',story:'Мой путь в технологии',school:'Математика и физика',current:'Текущая учёба',interests:'Интересы',
+  gallery:'Галерея',galleryPending:'Фотографии университетских мероприятий появятся после согласования.',story:'О себе и взглядах',school:'Математика и физика',current:'Текущая учёба',interests:'Интересы',
   semesters:'Семестр',moreCourses:'Дополнительные дисциплины',academic:'Образовательный путь',courses:'Дисциплины',learning:'Учёба и практика',plansEmpty:'Планы на учёбу и карьеру появятся, когда будут готовы к публикации.',university:'Университет',highSchool:'Школа',
   awards:'Признание',award:'Благодарственное письмо ректора',collection:'Портфолио',activityName:'KBTU Choice',details:'О проекте',notFound:'Страница не найдена',goHome:'На главную',
   privacy:'Политика конфиденциальности',policyDraft:'Эта политика описывает будущую службу связи. В предварительной версии сообщения не принимаются и не хранятся.',
@@ -52,10 +52,10 @@ const ru: Copy = {
 }
 const nl: Copy = {
   skip:'Naar de inhoud',menu:'Menu',close:'Sluiten',explore:'Meer',language:'Taal',theme:'Kleurthema',dark:'Donkere modus',light:'Lichte modus',top:'Naar boven',
-  title:'Student Informatiesystemen',subtitle:'Softwareontwikkeling en informatiesystemen',role:'KBTU · Informatiesystemen',viewWork:'Bekijk projecten',about:'Over mij',selected:'Uitgelichte projecten',overview:'Studie en praktijk',
+  title:'Student Informatiesystemen',subtitle:'Softwareontwikkeling en informatiesystemen',role:'KBTU · Informatiesystemen',viewWork:'Bekijk projecten',about:'Over mij',selected:'Recente projecten',overview:'Studie en praktijk',
   activities:'Universitair leven',contact:'Neem contact op',contactLead:'Voor vragen over dit portfolio en voorstellen voor samenwerking.',
   projectEmpty:'Er zijn nog geen projecten gepubliceerd.',noResults:'Er zijn geen projecten in deze categorie.',all:'Alle categorieën',filter:'Projectcategorie',openProject:'Bekijk project',projects:'Alle projecten',technologies:'Technologieën',contribution:'Mijn bijdrage',source:'Broncode bekijken',demo:'Live demo',
-  gallery:'Galerij',galleryPending:'Foto’s van universiteitsevenementen verschijnen hier na goedkeuring.',story:'Mijn weg naar technologie',school:'Wiskunde en natuurkunde',current:'Huidige opleiding',interests:'Interesses',
+  gallery:'Galerij',galleryPending:'Foto’s van universiteitsevenementen verschijnen hier na goedkeuring.',story:'Achtergrond & perspectief',school:'Wiskunde en natuurkunde',current:'Huidige opleiding',interests:'Interesses',
   semesters:'Semester',moreCourses:'Aanvullende vakken',academic:'Opleidingstraject',courses:'Vakken',learning:'Leren en oefenen',plansEmpty:'Mijn studie- en loopbaanplannen verschijnen hier zodra ik ze kan delen.',university:'Universiteit',highSchool:'Middelbare school',
   awards:'Erkenning',award:'Dankbrief van de rector',collection:'Portfolio',activityName:'KBTU Choice',details:'Projectdetails',notFound:'Pagina niet gevonden',goHome:'Terug naar home',
   privacy:'Privacyverklaring',policyDraft:'Deze verklaring beschrijft de geplande contactdienst. In deze preview worden geen berichten ontvangen of opgeslagen.',

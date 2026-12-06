@@ -7,10 +7,10 @@ from app.services.final_refinement import apply_final_refinement
 def test_reviewed_photos_locales_privacy_and_preserved_edits(app, client):
     with app.app_context():
         seed_content(True)
-        assert apply_final_refinement() == 19
+        assert apply_final_refinement() == 25
         assert apply_final_refinement() == 0
-        assert db.session.scalar(db.select(db.func.count()).select_from(Media)) == 12
-        assert db.session.scalar(db.select(db.func.count()).select_from(ContentMedia)) == 12
+        assert db.session.scalar(db.select(db.func.count()).select_from(Media)) == 18
+        assert db.session.scalar(db.select(db.func.count()).select_from(ContentMedia)) == 15
         interest = db.session.scalar(db.select(ContentItem).filter_by(slug='int-01'))
         interest.translations[0].body = 'Later owner edit'
         interest.status = 'draft'
@@ -23,7 +23,7 @@ def test_reviewed_photos_locales_privacy_and_preserved_edits(app, client):
     for locale in ('en', 'kk', 'ru', 'nl'):
         data = client.get('/api/v1/content?locale=' + locale).json
         assert data['profile_photo']['source'].endswith('portrait.webp')
-        assert data['profile_photo']['width'] == 960
+        assert data['profile_photo']['width'] == 768
         assert data['profile_photo']['alt']
         assert not any(r['id'] == 'INT-01' for r in data['records'])
         award = next(r for r in data['records'] if r['id'] == 'ACH-01')

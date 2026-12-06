@@ -12,10 +12,10 @@
         "nl": "Kunst, muziek en nieuwsgierigheid"
       },
       "body": {
-        "en": "Outside my studies, I enjoy drawing and art. Visiting museums gives me time to look closely at colour, texture and the stories behind a work. Travel is another way for me to discover art and see familiar things from a different perspective.\n\nI started learning piano in summer 2026. It is a new interest that I am taking time to explore, one piece at a time.",
-        "kk": "Оқудан тыс уақытта сурет салғанды және өнерді ұнатамын. Музейге барғанда түске, фактураға және туындының тарихына асықпай назар аударамын. Саяхат та өнермен танысуға және таныс нәрселерге басқа қырынан қарауға мүмкіндік береді.\n\n2026 жылдың жазында фортепиано үйрене бастадым. Бұл — әр шығарманы біртіндеп меңгеріп, зерттеп жүрген жаңа қызығушылығым.",
-        "ru": "Вне учёбы я люблю рисовать и интересуюсь искусством. В музеях мне нравится рассматривать цвет, фактуру и истории произведений. Путешествия помогают знакомиться с искусством и замечать привычные вещи с другой стороны.\n\nЛетом 2026 года я начала учиться играть на фортепиано. Это новое увлечение, которое я осваиваю постепенно, произведение за произведением.",
-        "nl": "Naast mijn studie teken ik graag en houd ik van kunst. In musea neem ik de tijd voor kleur, textuur en de verhalen achter een werk. Reizen laat me kunst ontdekken en vertrouwde dingen vanuit een ander perspectief bekijken.\n\nIn de zomer van 2026 ben ik piano gaan leren spelen. Het is een nieuwe interesse die ik rustig verken, stuk voor stuk."
+        "en": "Outside my studies, I enjoy drawing and art. Visiting museums gives me time to look closely at colour, texture and the stories behind a work. Travel is another way for me to discover art and see familiar things from a different perspective.\n\nI started learning piano in summer 2026. It is a new interest that I am taking time to explore, one piece at a time.\n\nIn my free time, I also attend workshops and IT events to keep learning and connect with the tech community.",
+        "kk": "Оқудан тыс уақытта сурет салғанды және өнерді ұнатамын. Музейге барғанда түске, фактураға және туындының тарихына асықпай назар аударамын. Саяхат та өнермен танысуға және таныс нәрселерге басқа қырынан қарауға мүмкіндік береді.\n\n2026 жылдың жазында фортепиано үйрене бастадым. Бұл — әр шығарманы біртіндеп меңгеріп, зерттеп жүрген жаңа қызығушылығым.\n\nБос уақытымда жаңа білім алып, IT қауымдастығымен байланысу үшін воркшоптар мен IT іс-шараларға да қатысамын.",
+        "ru": "Вне учёбы я люблю рисовать и интересуюсь искусством. В музеях мне нравится рассматривать цвет, фактуру и истории произведений. Путешествия помогают знакомиться с искусством и замечать привычные вещи с другой стороны.\n\nЛетом 2026 года я начала учиться играть на фортепиано. Это новое увлечение, которое я осваиваю постепенно, произведение за произведением.\n\nВ свободное время я также посещаю воркшопы и IT-мероприятия, чтобы узнавать новое и общаться с профессиональным сообществом.",
+        "nl": "Naast mijn studie teken ik graag en houd ik van kunst. In musea neem ik de tijd voor kleur, textuur en de verhalen achter een werk. Reizen laat me kunst ontdekken en vertrouwde dingen vanuit een ander perspectief bekijken.\n\nIn de zomer van 2026 ben ik piano gaan leren spelen. Het is een nieuwe interesse die ik rustig verken, stuk voor stuk.\n\nIn mijn vrije tijd bezoek ik ook workshops en IT-evenementen om bij te leren en contact te leggen met de techcommunity."
       }
     },
     {
@@ -53,27 +53,27 @@
   ],
   "media": [
     {
-      "original": "IMG_8581.JPG",
+      "original": "home-portrait.jpg",
       "source": "/images/personal/portrait.webp",
-      "width": 960,
-      "height": 1280,
-      "bytes": 322692,
-      "sha256": "fdf5f9022ea964dc91535783a9de4df8961ce3edced52c12e74ce82ad99352c5",
+      "width": 768,
+      "height": 1024,
+      "bytes": 277350,
+      "sha256": "a18d8826c1ad9833980baf57e1c230a1b05d933d9a7a2083cb63c877e01282d6",
       "translations": {
         "en": {
-          "alt_text": "Portrait of Aruzhan outdoors beside a canal and a brick castle",
+          "alt_text": "Portrait of Aruzhan kneeling beside a Shiba Inu dog in front of pink and white hydrangeas",
           "caption": ""
         },
         "kk": {
-          "alt_text": "Канал мен кірпіш қамал жанындағы Аружанның портреті",
+          "alt_text": "Аружан қызғылт және ақ гортензия гүлдерінің жанында шиба-ину итімен бірге",
           "caption": ""
         },
         "ru": {
-          "alt_text": "Аружан у канала на фоне кирпичного замка",
+          "alt_text": "Аружан рядом с собакой породы сиба-ину на фоне розовых и белых гортензий",
           "caption": ""
         },
         "nl": {
-          "alt_text": "Portret van Aruzhan bij een kanaal en een bakstenen kasteel",
+          "alt_text": "Portret van Aruzhan naast een Shiba Inu voor roze en witte hortensia's",
           "caption": ""
         }
       },
@@ -94,19 +94,19 @@
       "translations": {
         "en": {
           "alt_text": "Looking up at an ornate museum ceiling",
-          "caption": "Looking up at an ornate museum ceiling"
+          "caption": ""
         },
         "kk": {
           "alt_text": "Музейдің әшекейлі төбесін тамашалау",
-          "caption": "Музейдің әшекейлі төбесін тамашалау"
+          "caption": ""
         },
         "ru": {
           "alt_text": "Под сводами музейного зала",
-          "caption": "Под сводами музейного зала"
+          "caption": ""
         },
         "nl": {
           "alt_text": "Onder een rijk versierd museumplafond",
-          "caption": "Onder een rijk versierd museumplafond"
+          "caption": ""
         }
       },
       "placement": {
@@ -126,19 +126,19 @@
       "translations": {
         "en": {
           "alt_text": "A woven tapestry with figures, animals and foliage",
-          "caption": "A woven tapestry with figures, animals and foliage"
+          "caption": ""
         },
         "kk": {
           "alt_text": "Адамдар, жануарлар мен өсімдіктер бейнеленген гобелен",
-          "caption": "Адамдар, жануарлар мен өсімдіктер бейнеленген гобелен"
+          "caption": ""
         },
         "ru": {
           "alt_text": "Гобелен с фигурами людей, животными и растениями",
-          "caption": "Гобелен с фигурами людей, животными и растениями"
+          "caption": ""
         },
         "nl": {
           "alt_text": "Een wandtapijt met figuren, dieren en planten",
-          "caption": "Een wandtapijt met figuren, dieren en planten"
+          "caption": ""
         }
       },
       "placement": {
@@ -158,19 +158,19 @@
       "translations": {
         "en": {
           "alt_text": "The Mona Lisa on display in a museum",
-          "caption": "The Mona Lisa on display in a museum"
+          "caption": ""
         },
         "kk": {
           "alt_text": "Музейдегі Мона Лиза картинасы",
-          "caption": "Музейдегі Мона Лиза картинасы"
+          "caption": ""
         },
         "ru": {
           "alt_text": "Мона Лиза в музейной экспозиции",
-          "caption": "Мона Лиза в музейной экспозиции"
+          "caption": ""
         },
         "nl": {
           "alt_text": "De Mona Lisa in een museum",
-          "caption": "De Mona Lisa in een museum"
+          "caption": ""
         }
       },
       "placement": {
@@ -190,19 +190,19 @@
       "translations": {
         "en": {
           "alt_text": "Aruzhan looking into a library with tall bookshelves and arched windows",
-          "caption": "Aruzhan looking into a library with tall bookshelves and arched windows"
+          "caption": ""
         },
         "kk": {
           "alt_text": "Биік кітап сөрелері мен аркалы терезелері бар кітапханадағы Аружан",
-          "caption": "Биік кітап сөрелері мен аркалы терезелері бар кітапханадағы Аружан"
+          "caption": ""
         },
         "ru": {
           "alt_text": "Аружан в библиотеке с высокими книжными полками и арочными окнами",
-          "caption": "Аружан в библиотеке с высокими книжными полками и арочными окнами"
+          "caption": ""
         },
         "nl": {
           "alt_text": "Aruzhan in een bibliotheek met hoge boekenkasten en boogramen",
-          "caption": "Aruzhan in een bibliotheek met hoge boekenkasten en boogramen"
+          "caption": ""
         }
       },
       "placement": {
@@ -222,19 +222,19 @@
       "translations": {
         "en": {
           "alt_text": "Chandeliers above a long table in an ornate museum interior",
-          "caption": "Chandeliers above a long table in an ornate museum interior"
+          "caption": ""
         },
         "kk": {
           "alt_text": "Музейдің сәнді залындағы ұзын үстел үстіндегі люстралар",
-          "caption": "Музейдің сәнді залындағы ұзын үстел үстіндегі люстралар"
+          "caption": ""
         },
         "ru": {
           "alt_text": "Люстры над длинным столом в парадном музейном интерьере",
-          "caption": "Люстры над длинным столом в парадном музейном интерьере"
+          "caption": ""
         },
         "nl": {
           "alt_text": "Kroonluchters boven een lange tafel in een rijk versierd museuminterieur",
-          "caption": "Kroonluchters boven een lange tafel in een rijk versierd museuminterieur"
+          "caption": ""
         }
       },
       "placement": {
@@ -286,19 +286,19 @@
       "translations": {
         "en": {
           "alt_text": "A group photograph at a university recognition event",
-          "caption": "A group photograph at a university recognition event"
+          "caption": ""
         },
         "kk": {
           "alt_text": "Университеттегі марапаттау шарасының топтық суреті",
-          "caption": "Университеттегі марапаттау шарасының топтық суреті"
+          "caption": ""
         },
         "ru": {
           "alt_text": "Общее фото университетского мероприятия с вручением благодарностей",
-          "caption": "Общее фото университетского мероприятия с вручением благодарностей"
+          "caption": ""
         },
         "nl": {
           "alt_text": "Een groepsfoto bij een universitaire bijeenkomst met dankbetuigingen",
-          "caption": "Een groepsfoto bij een universitaire bijeenkomst met dankbetuigingen"
+          "caption": ""
         }
       },
       "placement": {
@@ -318,19 +318,19 @@
       "translations": {
         "en": {
           "alt_text": "Aruzhan with university representatives at a recognition event",
-          "caption": "Aruzhan with university representatives at a recognition event"
+          "caption": ""
         },
         "kk": {
           "alt_text": "Аружан университет өкілдерімен марапаттау шарасында",
-          "caption": "Аружан университет өкілдерімен марапаттау шарасында"
+          "caption": ""
         },
         "ru": {
           "alt_text": "Аружан с представителями университета на вручении благодарности",
-          "caption": "Аружан с представителями университета на вручении благодарности"
+          "caption": ""
         },
         "nl": {
           "alt_text": "Aruzhan met vertegenwoordigers van de universiteit bij een dankbetuiging",
-          "caption": "Aruzhan met vertegenwoordigers van de universiteit bij een dankbetuiging"
+          "caption": ""
         }
       },
       "placement": {
@@ -350,19 +350,19 @@
       "translations": {
         "en": {
           "alt_text": "A KBTU meeting room with an admissions campaign presentation",
-          "caption": "A KBTU meeting room with an admissions campaign presentation"
+          "caption": ""
         },
         "kk": {
           "alt_text": "Қабылдау науқаны туралы презентация көрсетілген ҚБТУ мәжіліс залы",
-          "caption": "Қабылдау науқаны туралы презентация көрсетілген ҚБТУ мәжіліс залы"
+          "caption": ""
         },
         "ru": {
           "alt_text": "Зал КБТУ с презентацией об итогах приёмной кампании",
-          "caption": "Зал КБТУ с презентацией об итогах приёмной кампании"
+          "caption": ""
         },
         "nl": {
           "alt_text": "Een vergaderzaal van KBTU met een presentatie over de toelatingscampagne",
-          "caption": "Een vergaderzaal van KBTU met een presentatie over de toelatingscampagne"
+          "caption": ""
         }
       },
       "placement": {
@@ -435,6 +435,198 @@
         "role": "gallery"
       },
       "position": 11
+    },
+    {
+      "original": "kbtu-choice-card.jpg",
+      "source": "/images/personal/kbtu-choice-card.webp",
+      "width": 1024,
+      "height": 592,
+      "bytes": 52838,
+      "sha256": "53992b7e1868f20b7ebf49b08d6d6f40a4a6a7c045a9d0a828f5f0a37da79a70",
+      "translations": {
+        "en": {
+          "alt_text": "Digital KBTU Choice member card for Aruzhan M, Year 3 SITE Almaty",
+          "caption": ""
+        },
+        "kk": {
+          "alt_text": "Аружан М. үшін KBTU Choice мүшелік картасы, 3-курс, SITE, Алматы",
+          "caption": ""
+        },
+        "ru": {
+          "alt_text": "Цифровая карта участника KBTU Choice на имя Aruzhan M, 3 курс SITE, Алматы",
+          "caption": ""
+        },
+        "nl": {
+          "alt_text": "Digitale KBTU Choice-lidmaatschapskaart voor Aruzhan M, derdejaars SITE Almaty",
+          "caption": ""
+        }
+      },
+      "placement": {
+        "kind": "activity",
+        "slug": "act-01",
+        "role": "gallery"
+      },
+      "position": 12
+    },
+    {
+      "original": "scrawl-cover.jpg",
+      "source": "/images/projects/scrawl.webp",
+      "width": 1024,
+      "height": 549,
+      "bytes": 27564,
+      "sha256": "17a063044a0d612a2f06a959c0a56af9a8342c2c812bfb6697cffb82cc591c26",
+      "translations": {
+        "en": {
+          "alt_text": "Scrawl KBTU social feed interface showing community channels and posts",
+          "caption": ""
+        },
+        "kk": {
+          "alt_text": "Қауымдастық арналары мен жазбалары көрсетілген Scrawl ҚБТУ әлеуметтік арнасы",
+          "caption": ""
+        },
+        "ru": {
+          "alt_text": "Интерфейс социальной ленты Scrawl для КБТУ со списком сообществ и публикаций",
+          "caption": ""
+        },
+        "nl": {
+          "alt_text": "Interface van de KBTU-feed Scrawl met communitykanalen en berichten",
+          "caption": ""
+        }
+      },
+      "placement": {
+        "kind": "project",
+        "slug": "scrawl",
+        "role": "cover"
+      },
+      "position": 13
+    },
+    {
+      "original": "student-marketplace-cover.jpg",
+      "source": "/images/projects/student-marketplace.webp",
+      "width": 1024,
+      "height": 585,
+      "bytes": 67902,
+      "sha256": "1c91cf36e4f42bf618943530e5a2cc6511d0080168d9f1df3e80992b2c0c14ca",
+      "translations": {
+        "en": {
+          "alt_text": "Student Marketplace web application showing the campus catalog and filters",
+          "caption": ""
+        },
+        "kk": {
+          "alt_text": "Кампус каталогы мен сүзгілері бар Student Marketplace веб-қосымшасы",
+          "caption": ""
+        },
+        "ru": {
+          "alt_text": "Веб-приложение Student Marketplace с каталогом товаров и фильтрами",
+          "caption": ""
+        },
+        "nl": {
+          "alt_text": "Webapplicatie Student Marketplace met campuscatalogus en filters",
+          "caption": ""
+        }
+      },
+      "placement": {
+        "kind": "project",
+        "slug": "student-marketplace",
+        "role": "cover"
+      },
+      "position": 14
+    },
+    {
+      "original": "smart-campus-cover.jpg",
+      "source": "/images/projects/smart-campus.webp",
+      "width": 723,
+      "height": 1024,
+      "bytes": 35130,
+      "sha256": "74b93f0a0c3651331d723daeea30e94c0714be89eeac29b8b5563dbcca13e71",
+      "translations": {
+        "en": {
+          "alt_text": "Smart Campus Room Availability Checker showing room filters and booking status",
+          "caption": ""
+        },
+        "kk": {
+          "alt_text": "Бөлме сүзгілері мен брондау күйін көрсететін Smart Campus бөлме қолжетімділігін тексеруші",
+          "caption": ""
+        },
+        "ru": {
+          "alt_text": "Сервис Smart Campus Room Availability Checker с фильтрами аудиторий и статусом доступности",
+          "caption": ""
+        },
+        "nl": {
+          "alt_text": "Smart Campus Room Availability Checker met ruimtefilters en boekingsstatus",
+          "caption": ""
+        }
+      },
+      "placement": {
+        "kind": "project",
+        "slug": "smart-campus",
+        "role": "cover"
+      },
+      "position": 15
+    },
+    {
+      "original": "museum-gallery-visit.jpg",
+      "source": "/images/personal/museum-gallery-visit.webp",
+      "width": 682,
+      "height": 1024,
+      "bytes": 168306,
+      "sha256": "944ce6f51abb30c768a96f16c8b65467bac14e9a933457991aaa2af3067f8ce2",
+      "translations": {
+        "en": {
+          "alt_text": "Aruzhan standing before framed landscape paintings in a museum gallery",
+          "caption": ""
+        },
+        "kk": {
+          "alt_text": "Музей галереясындағы пейзаж картиналарының алдында тұрған Аружан",
+          "caption": ""
+        },
+        "ru": {
+          "alt_text": "Аружан перед пейзажными картинами в музейной галерее",
+          "caption": ""
+        },
+        "nl": {
+          "alt_text": "Aruzhan voor ingelijste landschapsschilderijen in een museumgalerij",
+          "caption": ""
+        }
+      },
+      "placement": {
+        "kind": "interest",
+        "slug": "int-01",
+        "role": "gallery"
+      },
+      "position": 16
+    },
+    {
+      "original": "museum-van-gogh.jpg",
+      "source": "/images/personal/museum-van-gogh.webp",
+      "width": 682,
+      "height": 1024,
+      "bytes": 92464,
+      "sha256": "a0844a566988816efb7adabdd572f399979ab54320ef4648b808f47443088537",
+      "translations": {
+        "en": {
+          "alt_text": "Framed Van Gogh self-portrait painting on a museum wall",
+          "caption": ""
+        },
+        "kk": {
+          "alt_text": "Музей қабырғасындағы Ван Гог автопортреті",
+          "caption": ""
+        },
+        "ru": {
+          "alt_text": "Автопортрет Ван Гога в деревянной раме на стене музея",
+          "caption": ""
+        },
+        "nl": {
+          "alt_text": "Ingelijst zelfportret van Van Gogh aan een museummuur",
+          "caption": ""
+        }
+      },
+      "placement": {
+        "kind": "interest",
+        "slug": "int-01",
+        "role": "gallery"
+      },
+      "position": 17
     }
   ],
   "updates": {
