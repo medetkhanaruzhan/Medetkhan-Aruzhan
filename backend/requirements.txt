@@ -1,10 +1,17 @@
-Flask>=3.1,<4
-Flask-SQLAlchemy>=3.1,<4
-SQLAlchemy>=2.0,<2.1
-psycopg[binary]>=3.2,<4
-Flask-Migrate>=4.1,<5
-Werkzeug>=3.1,<4
-python-dotenv>=1.1,<2
-gunicorn>=23,<26
-pytest>=8,<10
-Pillow>=13,<14
+# Pinned runtime + migration/admin CLI dependencies. Dev/audit/image tools stay in requirements.lock.txt.
+alembic==1.20.1
+blinker==1.9.0
+click==8.5.1
+flask==3.1.3
+flask-migrate==4.1.0
+flask-sqlalchemy==3.1.1
+itsdangerous==2.2.0
+jinja2==3.1.6
+mako==1.4.3
+markupsafe==3.0.4
+psycopg==3.3.9
+psycopg-binary==3.3.9
+python-dotenv==1.2.4
+sqlalchemy==2.0.59
+typing-extensions==4.16.0
+werkzeug==3.1.9

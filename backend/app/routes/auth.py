@@ -4,7 +4,7 @@ from werkzeug.security import check_password_hash, generate_password_hash
 from ..extensions import db
 from ..models import Administrator, RateLimit, now
 from ..schemas.validation import email, password
-from ..security.guards import authenticated, consume, csrf, new_csrf, source, bucket
+from ..security.guards import authenticated, consume, csrf, new_csrf, source, bucket, origin_allowed
 
 bp = Blueprint("auth", __name__)
 DUMMY_HASH = generate_password_hash("not-an-account-password", method="scrypt")
@@ -17,7 +17,7 @@ def token():
 
 @bp.post("/auth/login")
 def login():
-    if request.headers.get("Origin") != current_app.config["ADMIN_ORIGIN"]:
+    if not origin_allowed("ADMIN"):
         abort(403)
     csrf()
     data = request.get_json()

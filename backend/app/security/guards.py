@@ -3,6 +3,7 @@ import hashlib
 import hmac
 import secrets
 import time
+from ipaddress import ip_address
 from datetime import timedelta
 from flask import abort, current_app, g, request, session
 from sqlalchemy import case
@@ -12,7 +13,18 @@ from ..models import Administrator, RateLimit, now
 
 
 def source():
+    if current_app.config.get("TRUST_VERCEL_PROXY"):
+        try:
+            return str(ip_address(request.headers.get("X-Vercel-Forwarded-For", "")))
+        except ValueError:
+            pass
     return request.remote_addr or "unknown"
+
+
+def origin_allowed(kind, origin=None):
+    origin = request.headers.get("Origin") if origin is None else origin
+    return bool(origin) and origin in (current_app.config[kind + "_ORIGIN"],
+                                      *current_app.config.get("VERCEL_ORIGINS", ()))
 
 
 def bucket(value):
@@ -52,7 +64,7 @@ def authenticated(fn):
             abort(401, description="Authentication required")
         # Origin is independent of CORS and is also enforced on same-origin writes.
         if request.method not in ("GET", "HEAD", "OPTIONS"):
-            if request.headers.get("Origin") != current_app.config["ADMIN_ORIGIN"]:
+            if not origin_allowed("ADMIN"):
                 abort(403, description="Origin denied")
             csrf()
         session["seen"] = stamp

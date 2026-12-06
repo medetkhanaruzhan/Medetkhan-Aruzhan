@@ -5,7 +5,7 @@ from itsdangerous import URLSafeTimedSerializer, BadSignature, SignatureExpired
 from ..extensions import db
 from ..models import ContactMessage
 from ..schemas.validation import email, text
-from ..security.guards import bucket, consume, source
+from ..security.guards import bucket, consume, source, origin_allowed
 
 bp = Blueprint("contact", __name__)
 
@@ -24,7 +24,7 @@ def token():
 
 @bp.post("/contact")
 def contact():
-    if request.headers.get("Origin") != current_app.config["FRONTEND_ORIGIN"]:
+    if not origin_allowed("FRONTEND"):
         abort(403, description="Origin denied")
     data = request.get_json()
     if not isinstance(data, dict):

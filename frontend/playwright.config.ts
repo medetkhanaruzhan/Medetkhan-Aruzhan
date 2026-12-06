@@ -4,5 +4,7 @@ export default defineConfig({
   // CMS tests and read-only catalog checks share one isolated database.
   workers:1,
   use:{baseURL:'http://127.0.0.1:4173',headless:true,launchOptions:{channel:'chrome'}},
-  webServer:{command:'npm run dev -- --host 127.0.0.1 --port 4173',url:'http://127.0.0.1:4173',reuseExistingServer:true},
+  webServer:{command:process.env.PLAYWRIGHT_SERVE_BUILD === '1'
+    ? 'npm run preview -- --host 127.0.0.1 --port 4173'
+    : 'npm run dev -- --host 127.0.0.1 --port 4173',url:'http://127.0.0.1:4173',reuseExistingServer:!process.env.CI},
 })

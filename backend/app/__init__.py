@@ -5,24 +5,35 @@ from flask import Flask, abort, jsonify, request, send_from_directory
 from dotenv import load_dotenv
 from sqlalchemy.exc import IntegrityError, SQLAlchemyError
 from werkzeug.exceptions import HTTPException
-from .config import DevelopmentConfig, TestingConfig, ProductionConfig, database_url
+from .config import DevelopmentConfig, TestingConfig, ProductionConfig, database_url, exact_origin, vercel_origins, require_database_tls
 from .extensions import db, migrate
 
 
 def create_app(overrides=None):
-    load_dotenv(Path(__file__).resolve().parents[1] / ".env", override=False)
+    on_vercel = os.environ.get("VERCEL") == "1"
+    hosted = on_vercel and os.environ.get("VERCEL_ENV") != "development"
+    if not on_vercel:
+        load_dotenv(Path(__file__).resolve().parents[1] / ".env", override=False)
     app = Flask(__name__, static_folder=None)
-    mode = os.environ.get("FLASK_ENV", "development")
+    mode = os.environ.get("FLASK_ENV", "production" if hosted else "development")
+    if hosted and mode != "production":
+        raise RuntimeError("Hosted Vercel environments require FLASK_ENV=production")
     variants = {"development": DevelopmentConfig, "testing": TestingConfig, "production": ProductionConfig}
     if mode not in variants:
         raise RuntimeError("Unsupported FLASK_ENV")
     app.config.from_object(variants[mode])
     key = os.environ.get("SECRET_KEY", "")
+    deployment_origins = vercel_origins(mode)
+    default_origin = (deployment_origins[-1] if os.environ.get("VERCEL_ENV") == "production"
+                      else deployment_origins[0]) if deployment_origins else "http://127.0.0.1:5173"
+    frontend_origin = os.environ.get("FRONTEND_ORIGIN") or default_origin
     app.config.update(
         SQLALCHEMY_DATABASE_URI=database_url(os.environ.get("DATABASE_URL", "postgresql+psycopg://localhost/portfolio")),
         SECRET_KEY=key,
-        FRONTEND_ORIGIN=os.environ.get("FRONTEND_ORIGIN", "http://127.0.0.1:5173"),
-        ADMIN_ORIGIN=os.environ.get("ADMIN_ORIGIN", os.environ.get("FRONTEND_ORIGIN", "http://127.0.0.1:5173")),
+        FRONTEND_ORIGIN=frontend_origin,
+        ADMIN_ORIGIN=os.environ.get("ADMIN_ORIGIN") or frontend_origin,
+        VERCEL_ORIGINS=deployment_origins,
+        TRUST_VERCEL_PROXY=hosted,
         SESSION_COOKIE_SECURE=mode == "production",
         TESTING=mode == "testing",
         ENVIRONMENT=mode,
@@ -31,13 +42,10 @@ def create_app(overrides=None):
         app.config.update(overrides)
     if len(app.config["SECRET_KEY"]) < 32 or app.config["SECRET_KEY"].startswith("replace-"):
         raise RuntimeError("Set a random SECRET_KEY of at least 32 characters")
+    for name in ("FRONTEND_ORIGIN", "ADMIN_ORIGIN"):
+        app.config[name] = exact_origin(app.config[name], mode == "production")
     if mode == "production":
-        for name in ("FRONTEND_ORIGIN", "ADMIN_ORIGIN"):
-            if not app.config[name].startswith("https://") or "*" in app.config[name]:
-                raise RuntimeError("Production origins must be exact HTTPS origins")
-        uri = app.config["SQLALCHEMY_DATABASE_URI"]
-        if "sslmode=require" not in uri and "sslmode=verify-full" not in uri:
-            raise RuntimeError("Production PostgreSQL requires TLS")
+        require_database_tls(app.config["SQLALCHEMY_DATABASE_URI"])
     db.init_app(app)
     migrate.init_app(app, db, directory=str(Path(__file__).resolve().parents[1] / "migrations"))
     from .routes import public, auth, admin, contact
@@ -54,8 +62,8 @@ def create_app(overrides=None):
     def headers(response):
         origin = request.headers.get("Origin")
         is_admin = "/admin" in request.path or "/auth" in request.path
-        permitted = app.config["ADMIN_ORIGIN"] if is_admin else app.config["FRONTEND_ORIGIN"]
-        if origin == permitted:
+        from .security.guards import origin_allowed
+        if origin_allowed("ADMIN" if is_admin else "FRONTEND", origin):
             response.headers["Access-Control-Allow-Origin"] = origin
             response.headers["Vary"] = "Origin"
             response.headers["Access-Control-Allow-Methods"] = "GET, POST, PUT, PATCH, DELETE, OPTIONS"
@@ -109,4 +117,6 @@ def create_app(overrides=None):
     register_owner_updates(app)
     from .services.final_refinement import register_final_refinement
     register_final_refinement(app)
+    from .services.deployment import register_deployment_check
+    register_deployment_check(app)
     return app

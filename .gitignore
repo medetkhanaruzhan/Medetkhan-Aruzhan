@@ -109,3 +109,6 @@ config.private.*
 .ruff_cache/
 .mypy_cache/
 .tox/
+
+# Vercel local linking, environment pulls and generated build artifacts
+.vercel/

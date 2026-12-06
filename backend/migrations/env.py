@@ -2,12 +2,12 @@ from alembic import context
 from flask import current_app
 from sqlalchemy import create_engine
 from sqlalchemy.pool import NullPool
-import os
-from app.config import database_url
+from app.config import migration_url
 
 target_metadata=current_app.extensions["migrate"].db.metadata
 configured=current_app.config["SQLALCHEMY_DATABASE_URI"]
-url=database_url(configured if current_app.testing else os.environ.get("DATABASE_URL_UNPOOLED") or configured)
+url=migration_url(configured, testing=current_app.testing,
+                  production=current_app.config["ENVIRONMENT"] == "production")
 if context.is_offline_mode():
     context.configure(url=url,target_metadata=target_metadata,literal_binds=True)
     with context.begin_transaction():
