@@ -6,9 +6,13 @@ describe('publication and contact boundaries', () => {
   it('excludes inferred skills and unknown social links in all locales', () => {
     for (const locale of ['en','kk','ru','nl'] as const) {
       const data = portfolio(locale)
-      expect(data.skills).toHaveLength(1)
+      expect(data.skills).toHaveLength(15)
       expect(data.skills[0].id).toBe('SKILL-01')
-      expect(data.socials).toEqual([])
+      expect(data.socials.map(link => link.url)).toEqual([
+        'https://www.linkedin.com/in/aruzhan-medetkhan-14b904342/',
+        'https://www.instagram.com/aryyme/',
+      ])
+      expect(data.skills.every(skill => skill.evidence_level !== 'suggested')).toBe(true)
       expect(data.projects).toEqual([])
       expect(data.records('courses')).toHaveLength(29)
     }

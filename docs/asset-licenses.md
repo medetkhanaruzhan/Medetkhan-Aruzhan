@@ -13,3 +13,9 @@ No image files were sourced or added during T2. The seed uses a replaceable deco
 # Additional asset record — 2026-12-06
 
 `frontend/public/images/stitch-sun-emblem.png` is an embedded PNG extracted from the owner-supplied `stitch_editorial_portfolio_frontend_system 2/home_mobile/code.html` export. Source folder preserved unchanged. Creator/license are not independently established; used in the requested local design preview, with rights confirmation required before public deployment. It is decorative (`alt=""`); the adjacent name supplies the brand link’s accessible label. Other project covers are native decorative CSS, with no copied repository screenshots, music or documents.
+
+## Original Stitch assets and font families — 2026-12-06
+
+- Floral JPEG: frontend/public/images/stitch-floral.jpg; extracted unchanged from the owner’s connected Stitch Home/Desktop HTML (project 17448751996265150931). Embedded source originally names the upload 18-297ef7.jpg. Used for the requested header/footer; creator/license are not independently established. Confirm ownership/permission before release, as with other supplied artwork. No random stock replacement or screenshot crop.
+- Cormorant regular/italic, Rubik regular and Source Code Pro regular variable TTFs: [Google Fonts source](https://github.com/google/fonts), ofl/cormorant, ofl/rubik, ofl/sourcecodepro. SIL Open Font License texts are included as family-OFL.txt next to local files. Names/character maps were inspected; fonts are served locally without third-party font requests.
+- Botanical branch: original inline SVG from the supplied Stitch portrait placeholder. Decorative, hidden from accessibility APIs; localized text identifies the pending portrait.

@@ -86,3 +86,14 @@ cd backend
 The command publishes the reviewed manifest, adds project technology tags and the supplied GitHub profile, and preserves existing CMS edits/drafts. Repeat imports insert zero. No schema change is required. Review manifest facts and translations before use outside the local preview. Technology tags are excluded from the personal Skills collection.
 
 For browser tests, run prepare_e2e.py before each full suite (it resets only isolated test rate buckets and rotates the synthetic account password), then run this importer in that E2E database. The suite uses one worker to keep CMS mutations isolated from catalog-count checks. A second local API at 5002 can be tested with `API_PROXY_TARGET=http://127.0.0.1:5002 npm --prefix frontend run test:e2e`; set that API’s exact allowed origins to http://127.0.0.1:4173. Keep the owner preview API at 5001 independent. Actual results, screenshots and remaining release limitations are in [docs/18-frontend-refresh-verification.md](docs/18-frontend-refresh-verification.md).
+
+## Stitch fidelity and confirmed owner content
+
+The current correction restores the original floral artwork, mosaic portrait mat, reference fonts and language/social buttons. Confirmed skills and supplied LinkedIn/Instagram links are persisted through an explicit content update:
+
+```sh
+cd backend
+.venv/bin/flask --app wsgi apply-owner-updates
+```
+
+Run it after migrations and the reviewed GitHub import. It preserves later custom CMS edits and publication choices; repeat runs change zero records. School information is shown only on Education. Missing portraits retain the source design’s botanical placeholder. `scripts/prepare_e2e.py` now prepares owner updates and the catalog automatically on isolated local test databases. Actual results and asset provenance are in [docs/19-stitch-fidelity-correction.md](docs/19-stitch-fidelity-correction.md).

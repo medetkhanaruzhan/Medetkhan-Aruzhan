@@ -5,7 +5,7 @@ test('public pages, locale/theme, semester and honest contact', async ({page}) =
   await page.goto('/en')
   await expect(page.locator('h1')).toContainText('Aruzhan')
   await page.evaluate(() => document.fonts.ready)
-  expect(await page.evaluate(() => document.fonts.check('16px Inter') && document.fonts.check('32px "Playfair Display"'))).toBeTruthy()
+  expect(await page.evaluate(() => document.fonts.check('16px Rubik') && document.fonts.check('32px Cormorant') && document.fonts.check('12px "Source Code Pro"'))).toBeTruthy()
   for (const path of ['about','education','projects','skills','university-life','achievements','future-plans','contact','privacy']) {
     await page.goto('/en/'+path)
     await expect(page.locator('h1')).toBeVisible()
@@ -13,7 +13,7 @@ test('public pages, locale/theme, semester and honest contact', async ({page}) =
   await page.goto('/en/education')
   await page.selectOption('#semester','additional')
   await expect(page.locator('.course-list')).toContainText('Turkish')
-  await page.selectOption('#site-language','kk')
+  await page.getByRole('button',{name:'Қазақша',exact:true}).click()
   await expect(page.locator('html')).toHaveAttribute('lang','kk')
   await expect(page.locator('#semester')).toHaveValue('additional')
   await page.getByRole('button',{name:'Қараңғы режим'}).click()

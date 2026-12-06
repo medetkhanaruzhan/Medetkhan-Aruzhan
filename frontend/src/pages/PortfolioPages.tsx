@@ -3,40 +3,35 @@ import { Action, AchievementCard, Empty, Gallery, PageHeading, Portrait, Project
 import { usePortfolio } from '../hooks/usePortfolio'
 import { mediaUrl, safeUrl } from '../services/content'
 import { projectCategory } from '../locales/projectCategories'
+import {SocialLinks} from '../components/SocialLinks'
+import {SkillsCollection} from '../components/SkillsCollection'
+import {editorial} from '../locales/editorial'
 
 export function HomePage() {
-  const {copy, text, url, seed, socials, projects, skills} = usePortfolio()
+  const {copy, text, url, seed, projects, locale} = usePortfolio()
   return <>
     <section className="shell hero">
       <div className="hero-intro">
-        <p className="eyebrow hero-role">{copy.role}</p>
+        <p className="eyebrow hero-role">{copy.role}<span aria-hidden="true"> / </span><span className="edition">{editorial[locale].edition}</span></p>
         <h1>{text('HOME-01')}</h1>
         <p className="hero-title">{seed.professional_title || copy.title}</p>
         <div className="hero-summary mosaic-edge"><p>{text('HOME-02')}</p></div>
         <div className="hero-links">
-          <div className="actions"><Action to={url('projects')}>{copy.viewWork}</Action><Action quiet to={url('about')}>{copy.about}</Action></div>
-          {socials.length > 0 && <ul className="inline-links">{socials.map(link => <li key={link.url}><a href={link.url} rel="me">{link.label}</a></li>)}</ul>}
+          <div className="actions"><Action to={url('projects')}>{copy.viewWork}<span aria-hidden="true"> →</span></Action><Action quiet to={url('about')}>{copy.about}</Action></div>
+          <SocialLinks/>
         </div>
       </div>
       <div className="hero-visual">
-        <div className="portrait-frame"><Portrait /><div className="portrait-caption"><span>KBTU</span><span>{seed.section_labels.education}</span></div></div>
+        <img className="hero-medallion" src="/images/stitch-sun-emblem.png" alt="" width="80" height="80"/><div className="portrait-frame"><Portrait /><div className="portrait-caption"><span>KBTU</span><span>{copy.role.split('·')[1]?.trim()}</span></div></div>
       </div>
     </section>
     <section className="section section-rule"><div className="shell">
-      <div className="section-head"><div><p className="eyebrow">{seed.section_labels.about}</p><h2>{copy.story}</h2></div><Link className="text-link" to={url('about')}>{copy.about}</Link></div>
-      <div className="story-panel"><div><p className="eyebrow">{copy.school}</p><p className="story-copy">{text('ABOUT-01')}</p><p>{text('EDU-02')}</p></div>
-        <div className="story-side"><span className="serif-callout">Python</span><p>{skills[0]?.text}</p><Link className="text-link" to={url('skills')}>{seed.section_labels.skills}</Link></div>
-      </div>
-    </div></section>
-    <section className="section education-band"><div className="shell">
-      <div className="section-head"><div><p className="eyebrow">{copy.academic}</p><h2>{seed.section_labels.education}</h2></div><Link className="text-link" to={url('education')}>{copy.courses}</Link></div>
-      <div className="education-preview"><div><p className="eyebrow">{copy.current}</p><h3>KBTU</h3><p>{text('EDU-01')}</p></div>
-        <div><p className="eyebrow">{copy.highSchool}</p><h3>№ 39</h3><p>{text('EDU-02')} {text('EDU-03')}</p></div>
-      </div>
-    </div></section>
-    <section className="section section-rule"><div className="shell">
       <div className="section-head"><div><p className="eyebrow">{copy.collection}</p><h2>{copy.selected}</h2></div><Link className="text-link" to={url('projects')}>{copy.projects}</Link></div>
       {projects.length ? <div className="projects project-grid">{projects.slice(0, 3).map(project => <ProjectCard key={project.slug} project={project} />)}</div> : <Empty>{copy.projectEmpty}</Empty>}
+    </div></section>
+    <section className="section skills-band"><div className="shell">
+      <div className="section-head"><div><p className="eyebrow">{copy.learning}</p><h2>{editorial[locale].tools}</h2></div><Link className="text-link" to={url('skills')}>{seed.section_labels.skills}</Link></div>
+      <SkillsCollection/>
     </div></section>
     <section className="shell section campus-preview">
       <div><p className="eyebrow">{seed.section_labels.activities}</p><h2>{copy.activityName}</h2><p>{text('ACT-01')}</p><Link className="text-link" to={url('university-life')}>{copy.activities}</Link></div>
@@ -53,12 +48,11 @@ export function AboutPage() {
   const {copy, text, seed, records, url} = usePortfolio()
   const interests = records('interests')
   return <>
-    <PageHeading title={seed.section_labels.about} kicker={copy.role}>{text('HOME-02')}</PageHeading>
+    <PageHeading title={seed.section_labels.about} kicker={copy.role}/>
     <section className="shell editorial-split section">
       <div className="prose-stack">
         <div><h2>{copy.story}</h2><p>{text('ABOUT-01')}</p></div>
-        <div><h2>{copy.school}</h2><p>{text('EDU-02')} {text('EDU-03')}</p></div>
-        <div><h2>{copy.current}</h2><p>{text('EDU-01')}</p><Link className="text-link" to={url('education')}>{seed.section_labels.education}</Link></div>
+        <Link className="text-link" to={url('education')}>{seed.section_labels.education} →</Link>
         {interests.length > 0 && <div><h2>{copy.interests}</h2>{interests.map(record => <p key={record.id}>{record.text}</p>)}</div>}
       </div>
       <Portrait />
@@ -142,14 +136,10 @@ export function ProjectDetailsPage() {
 }
 
 export function SkillsPage() {
-  const {copy, seed, skills} = usePortfolio()
-  const categories = [...new Set(skills.map(skill => skill.category ?? 'programming'))]
+  const {copy, seed} = usePortfolio()
   return <>
-    <PageHeading title={seed.section_labels.skills} kicker={copy.learning} />
-    <section className="shell section editorial-rows">{categories.map(category => <article key={category}>
-      <h2>{seed.skill_category_labels[category] ?? category}</h2>
-      <ul>{skills.filter(skill => (skill.category ?? 'programming') === category).map(skill => <li key={skill.id}>{skill.text}</li>)}</ul>
-    </article>)}</section>
+    <PageHeading title={seed.section_labels.skills} kicker={copy.learning}/>
+    <section className="shell section"><SkillsCollection/></section>
   </>
 }
 

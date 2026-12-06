@@ -13,7 +13,7 @@ test('reviewed GitHub projects, localized filters, contribution and responsive d
   }
   await page.selectOption('#category', 'Games & graphics')
   await expect(page.locator('.project-card')).toHaveCount(5)
-  await page.selectOption('#site-language', 'ru')
+  await page.getByRole('button',{name:'Русский',exact:true}).click()
   await expect(page.locator('#category')).toHaveValue('Games & graphics')
   await expect(page.locator('#category option:checked')).toHaveText('Игры и графика')
   await page.goto('/en/projects/scrawl')

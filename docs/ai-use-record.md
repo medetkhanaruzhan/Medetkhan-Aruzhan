@@ -147,3 +147,11 @@ Accepted: 20 source-reviewed entries covering all ten public repositories, owner
 Applied the React review and full-story verification guidance. Refined the actual frontend from the new reference, retained previous working CMS/API architecture and fixed a real stale-record edit race. Corrected an unordered-translation test assumption, ESM JSON import, accessible-name expectation, shared-fixture test concurrency and screenshot timing/label assumptions. See docs/18 for actual failed checks and fixes.
 
 33 Pytest, 3 Vitest, 5 Chrome Playwright, TypeScript, ESLint and production build passed. Matrices and real screenshots cover six widths, four locales and both themes; full-stack CMS regression used separate local PostgreSQL. The owner’s preview database was only given the authorized project import and scoped file-link corrections. No cloud connectivity, teacher approval or deployment is claimed. Git review/scan/synchronization follows the user’s persistent authorization.
+
+## E-09 — Correction following explicit owner design feedback
+
+2026-12-06, Asia/Almaty, Codex desktop. The previous revision omitted distinctive source details; the owner rejected it and supplied comparison screenshots. Exact request, two clarification questions and answers are in evidence/stitch-fidelity-correction-prompt.md. Asked which skills were personally used and which projects to feature, then implemented those answers.
+
+Restored the actual floral image through read-only connected Stitch download after the exported URL returned Google sign-in HTML. Reused the source mosaic/branch/emblem, locally hosted the actual reference font families with OFL licenses, implemented segmented locale controls and real owner-provided social URLs. Rejected an invented portrait, inferred skill levels and repetition of school information outside Education. The source design and earlier screenshots remain unchanged.
+
+Added an explicit known-value content correction command with repeatability and human-edit preservation tests. Corrected the newly found Dutch mobile grid overflow; adapted tests to real locale buttons/font families without dropping scenarios. 35 Pytest and 3 Vitest, TypeScript/ESLint/build passed. Browser and screenshot evidence is recorded in docs/19. No cloud connectivity, teacher approval or deployment is claimed.

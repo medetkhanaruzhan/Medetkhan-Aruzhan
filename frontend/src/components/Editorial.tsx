@@ -5,6 +5,7 @@ import { usePortfolio } from '../hooks/usePortfolio'
 import { mediaUrl, safeUrl } from '../services/content'
 import type { Media, Project } from '../types/portfolio'
 import { projectCategory } from '../locales/projectCategories'
+import {editorial} from '../locales/editorial'
 
 export function Action({to, children, quiet = false}: {to: string; children: ReactNode; quiet?: boolean}) {
   return <Link className={'action' + (quiet ? ' action--quiet' : '')} to={to}>{children}</Link>
@@ -20,11 +21,13 @@ export function Empty({children}: {children: ReactNode}) {
   return <div className="empty"><p>{children}</p></div>
 }
 export function Portrait({className = ''}: {className?: string}) {
-  const {seed} = usePortfolio()
+  const {seed, locale} = usePortfolio()
   const person = seed.profile_photo
   const source = person.alt?.trim() ? mediaUrl(person.source) : null
   return <figure className={'portrait ' + className}>
-    <img className="portrait-image" src={source ?? '/images/olive-study.jpg'} alt={source ? person.alt ?? '' : ''} width="900" height="1152" />
+    <div className="portrait-mat">{source
+      ? <img className="portrait-image" src={source} alt={person.alt ?? ''} width="900" height="1200" />
+      : <div className="portrait-placeholder"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M16 52C22 36 36 22 50 12M26 38C18 36 16 28 22 24C28 28 30 34 26 38ZM36 28C30 20 34 12 42 14C44 20 42 26 36 28ZM38 30C46 28 52 34 48 40C42 40 38 36 38 30Z"/></svg><span>{editorial[locale].portrait}</span></div>}</div>
   </figure>
 }
 export function Tags({tags}: {tags: string[]}) {
