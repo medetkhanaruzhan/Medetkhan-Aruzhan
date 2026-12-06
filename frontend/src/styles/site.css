@@ -449,7 +449,10 @@ textarea {resize:vertical}
 .about-museum-grid figure:nth-child(2) img {aspect-ratio:3/2}
 .about-interests-copy h3 {font-family:var(--serif);font-size:clamp(1.75rem,2.8vw,2.4rem);margin-bottom:.25rem}
 .public-site .project-card {border:var(--border);border-radius:3px;background:var(--canvas);box-shadow:none;height:100%}
-.public-site .project-art-link>img {aspect-ratio:16/10;object-fit:cover;object-position:top center;background:var(--surface)}
+.public-site .project-art-link>img {aspect-ratio:16/10;object-fit:cover;object-position:top center;background:var(--surface);transition:transform var(--duration)}
+.public-site .project-art-link[data-orientation="portrait"]>img {object-fit:contain;object-position:center;background:#f8f3f4;padding:.35rem}
+.public-site .project-card:hover .project-art-link>img {transform:scale(1.02)}
+.project-cover {max-height:700px;width:100%;object-fit:contain;background:var(--surface);border:var(--border);border-radius:3px}
 .public-site .project-card-copy {padding:1.35rem 1.4rem;gap:.25rem}
 .public-site .project-card-links {margin-top:auto;padding-top:.75rem}
 .public-site .project-art {border-radius:1px}

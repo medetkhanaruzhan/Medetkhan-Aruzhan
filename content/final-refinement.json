@@ -467,6 +467,102 @@
         "role": "gallery"
       },
       "position": 12
+    },
+    {
+      "original": "scrawl-cover.jpg",
+      "source": "/images/projects/scrawl.webp",
+      "width": 1024,
+      "height": 549,
+      "bytes": 27564,
+      "sha256": "17a063044a0d612a2f06a959c0a56af9a8342c2c812bfb6697cffb82cc591c26",
+      "translations": {
+        "en": {
+          "alt_text": "Scrawl KBTU social feed interface showing community channels and posts",
+          "caption": ""
+        },
+        "kk": {
+          "alt_text": "Қауымдастық арналары мен жазбалары көрсетілген Scrawl ҚБТУ әлеуметтік арнасы",
+          "caption": ""
+        },
+        "ru": {
+          "alt_text": "Интерфейс социальной ленты Scrawl для КБТУ со списком сообществ и публикаций",
+          "caption": ""
+        },
+        "nl": {
+          "alt_text": "Interface van de KBTU-feed Scrawl met communitykanalen en berichten",
+          "caption": ""
+        }
+      },
+      "placement": {
+        "kind": "project",
+        "slug": "scrawl",
+        "role": "cover"
+      },
+      "position": 13
+    },
+    {
+      "original": "student-marketplace-cover.jpg",
+      "source": "/images/projects/student-marketplace.webp",
+      "width": 1024,
+      "height": 585,
+      "bytes": 67902,
+      "sha256": "1c91cf36e4f42bf618943530e5a2cc6511d0080168d9f1df3e80992b2c0c14ca",
+      "translations": {
+        "en": {
+          "alt_text": "Student Marketplace web application showing the campus catalog and filters",
+          "caption": ""
+        },
+        "kk": {
+          "alt_text": "Кампус каталогы мен сүзгілері бар Student Marketplace веб-қосымшасы",
+          "caption": ""
+        },
+        "ru": {
+          "alt_text": "Веб-приложение Student Marketplace с каталогом товаров и фильтрами",
+          "caption": ""
+        },
+        "nl": {
+          "alt_text": "Webapplicatie Student Marketplace met campuscatalogus en filters",
+          "caption": ""
+        }
+      },
+      "placement": {
+        "kind": "project",
+        "slug": "student-marketplace",
+        "role": "cover"
+      },
+      "position": 14
+    },
+    {
+      "original": "smart-campus-cover.jpg",
+      "source": "/images/projects/smart-campus.webp",
+      "width": 723,
+      "height": 1024,
+      "bytes": 35130,
+      "sha256": "74b93f0a0c3651331d723daeea30e94c0714be89eeac29b8b5563dbcca13e71",
+      "translations": {
+        "en": {
+          "alt_text": "Smart Campus Room Availability Checker showing room filters and booking status",
+          "caption": ""
+        },
+        "kk": {
+          "alt_text": "Бөлме сүзгілері мен брондау күйін көрсететін Smart Campus бөлме қолжетімділігін тексеруші",
+          "caption": ""
+        },
+        "ru": {
+          "alt_text": "Сервис Smart Campus Room Availability Checker с фильтрами аудиторий и статусом доступности",
+          "caption": ""
+        },
+        "nl": {
+          "alt_text": "Smart Campus Room Availability Checker met ruimtefilters en boekingsstatus",
+          "caption": ""
+        }
+      },
+      "placement": {
+        "kind": "project",
+        "slug": "smart-campus",
+        "role": "cover"
+      },
+      "position": 15
     }
   ],
   "updates": {
