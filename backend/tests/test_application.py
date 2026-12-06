@@ -95,7 +95,7 @@ def test_seed_idempotency_and_human_edits(app,client):
         assert seed_content(True)==0
         assert next(t for t in db.session.get(ContentItem,row.id).translations if t.locale=="en").body=="Human-reviewed name"
     assert len(client.get("/api/subjects").json)==29
-    assert len(client.get("/api/skills").json)==1
+    assert len(client.get("/api/skills").json)==15
 
 
 def test_translation_fallback(app,client):

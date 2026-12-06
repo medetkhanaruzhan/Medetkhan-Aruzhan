@@ -105,4 +105,6 @@ def create_app(overrides=None):
     register_commands(app)
     from .services.github_import import register_import
     register_import(app)
+    from .services.owner_updates import register_owner_updates
+    register_owner_updates(app)
     return app

@@ -1,0 +1,187 @@
+{
+  "confirmed_at": "2026-12-06",
+  "source": "Owner request and direct clarification in this chat",
+  "social_links": [
+    {
+      "slug": "link-02",
+      "label": "LinkedIn",
+      "category": "linkedin",
+      "url": "https://www.linkedin.com/in/aruzhan-medetkhan-14b904342/"
+    },
+    {
+      "slug": "link-03",
+      "label": "Instagram",
+      "category": "instagram",
+      "url": "https://www.instagram.com/aryyme/"
+    }
+  ],
+  "confirmed_skills": [
+    "Python",
+    "Java",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Angular",
+    "HTML",
+    "CSS",
+    "Django",
+    "Django REST Framework",
+    "Flask",
+    "PostgreSQL",
+    "Git",
+    "Pytest",
+    "Vitest"
+  ],
+  "content_updates": {
+    "home-02": {
+      "kind": "about",
+      "locales": {
+        "en": {
+          "previous": "I’m a third-year Information Systems student at Kazakh-British Technical University (KBTU). I’m continuing to learn about software development and information systems.",
+          "text": "I’m a third-year Information Systems student at Kazakh-British Technical University (KBTU)."
+        },
+        "kk": {
+          "previous": "Мен Қазақстан-Британ техникалық университетінде (ҚБТУ) «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. Бағдарламалық жасақтама әзірлеу және ақпараттық жүйелер бойынша білімімді жетілдіріп жүрмін.",
+          "text": "Қазақстан-Британ техникалық университетінде (ҚБТУ) Ақпараттық жүйелер мамандығының үшінші курсында оқимын."
+        },
+        "ru": {
+          "previous": "Я студентка третьего курса специальности «Информационные системы» в Казахстанско-Британском техническом университете (КБТУ). Продолжаю изучать разработку программного обеспечения и информационные системы.",
+          "text": "Я студентка третьего курса специальности «Информационные системы» Казахстанско-Британского технического университета (КБТУ)."
+        },
+        "nl": {
+          "previous": "Ik zit in het derde jaar van de opleiding Informatiesystemen aan de Kazachs-Britse Technische Universiteit (KBTU). Ik verdiep me verder in softwareontwikkeling en informatiesystemen.",
+          "text": "Ik ben derdejaarsstudent Informatiesystemen aan de Kazakh-British Technical University (KBTU)."
+        }
+      }
+    },
+    "about-01": {
+      "kind": "about",
+      "locales": {
+        "en": {
+          "previous": "I became interested in information technology in ninth grade and started learning Python that year.",
+          "text": "My interest in technology began with Python. I continue to develop my knowledge of software development and information systems."
+        },
+        "kk": {
+          "previous": "Тоғызыншы сыныпта ақпараттық технологияларға қызығып, сол жылы Python тілін үйрене бастадым.",
+          "text": "Технологияға қызығушылығым Python тілінен басталды. Бағдарламалық жасақтама әзірлеу және ақпараттық жүйелер бойынша білімімді дамытып келемін."
+        },
+        "ru": {
+          "previous": "Я заинтересовалась информационными технологиями в девятом классе и тогда же начала изучать Python.",
+          "text": "Мой интерес к технологиям начался с Python. Продолжаю развивать знания в разработке программного обеспечения и информационных системах."
+        },
+        "nl": {
+          "previous": "Mijn interesse in informatietechnologie begon in de negende klas. Dat jaar begon ik ook Python te leren.",
+          "text": "Mijn interesse in technologie begon met Python. Ik blijf mijn kennis van softwareontwikkeling en informatiesystemen uitbreiden."
+        }
+      }
+    },
+    "skill-01": {
+      "kind": "skill",
+      "locales": {
+        "en": {
+          "previous": "Python (started learning in ninth grade)",
+          "text": "Python"
+        },
+        "kk": {
+          "previous": "Python (тоғызыншы сыныптан бастап үйрендім)",
+          "text": "Python"
+        },
+        "ru": {
+          "previous": "Python (начала изучать в девятом классе)",
+          "text": "Python"
+        },
+        "nl": {
+          "previous": "Python (begonnen met leren in de negende klas)",
+          "text": "Python"
+        }
+      }
+    }
+  },
+  "featured_projects": [
+    "scrawl",
+    "student-marketplace",
+    "smart-campus"
+  ],
+  "project_order": {
+    "scrawl": {
+      "previous": 6,
+      "value": 0
+    },
+    "student-marketplace": {
+      "previous": 7,
+      "value": 1
+    },
+    "smart-campus": {
+      "previous": 0,
+      "value": 2
+    },
+    "proposal-ai": {
+      "previous": 1,
+      "value": 3
+    },
+    "personal-portfolio": {
+      "previous": 2,
+      "value": 4
+    },
+    "web-development-labs": {
+      "previous": 3,
+      "value": 5
+    },
+    "java-oop": {
+      "previous": 4,
+      "value": 6
+    },
+    "python-practice": {
+      "previous": 5,
+      "value": 7
+    },
+    "cfo-cost-estimator": {
+      "previous": 8,
+      "value": 8
+    },
+    "snake-game": {
+      "previous": 9,
+      "value": 9
+    },
+    "paint-app": {
+      "previous": 10,
+      "value": 10
+    },
+    "racer-game": {
+      "previous": 11,
+      "value": 11
+    },
+    "analog-clock": {
+      "previous": 12,
+      "value": 12
+    },
+    "music-player": {
+      "previous": 13,
+      "value": 13
+    },
+    "postgres-phonebook": {
+      "previous": 14,
+      "value": 14
+    },
+    "angular-online-store": {
+      "previous": 15,
+      "value": 15
+    },
+    "django-shop-api": {
+      "previous": 16,
+      "value": 16
+    },
+    "csv-parser": {
+      "previous": 17,
+      "value": 17
+    },
+    "availability-engine": {
+      "previous": 18,
+      "value": 18
+    },
+    "architecture-diagrams": {
+      "previous": 19,
+      "value": 19
+    }
+  }
+}

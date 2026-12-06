@@ -34,7 +34,8 @@
     "enterprise-architecture": "Архитектура предприятия",
     "information-systems": "Информационные системы",
     "data-analysis": "Анализ данных",
-    "development-tools": "Инструменты разработки"
+    "development-tools": "Инструменты разработки",
+    "testing": "Тестирование"
   },
   "records": [
     {
@@ -51,7 +52,7 @@
       "source": "owner",
       "privacy": "Public",
       "status": "draft_review",
-      "text": "Я студентка третьего курса специальности «Информационные системы» в Казахстанско-Британском техническом университете (КБТУ). Продолжаю изучать разработку программного обеспечения и информационные системы."
+      "text": "Я студентка третьего курса специальности «Информационные системы» Казахстанско-Британского технического университета (КБТУ)."
     },
     {
       "id": "ABOUT-01",
@@ -59,7 +60,7 @@
       "source": "owner",
       "privacy": "Public",
       "status": "draft_review",
-      "text": "Я заинтересовалась информационными технологиями в девятом классе и тогда же начала изучать Python."
+      "text": "Мой интерес к технологиям начался с Python. Продолжаю развивать знания в разработке программного обеспечения и информационных системах."
     },
     {
       "id": "EDU-01",
@@ -428,7 +429,7 @@
       "status": "draft_review",
       "category": "programming",
       "evidence_level": "owner_reported_learning",
-      "text": "Python (начала изучать в девятом классе)"
+      "text": "Python"
     },
     {
       "id": "SKILL-02",
@@ -632,21 +633,21 @@
     {
       "id": "LINK-02",
       "section": "contact",
-      "source": "not_supplied",
+      "source": "owner",
       "privacy": "Public",
-      "status": "awaiting_input",
+      "status": "draft_review",
       "channel": "linkedin",
-      "value": null,
+      "value": "https://www.linkedin.com/in/aruzhan-medetkhan-14b904342/",
       "text": "LinkedIn"
     },
     {
       "id": "LINK-03",
       "section": "contact",
-      "source": "not_supplied",
+      "source": "owner",
       "privacy": "Public",
-      "status": "awaiting_input",
+      "status": "draft_review",
       "channel": "instagram",
-      "value": null,
+      "value": "https://www.instagram.com/aryyme/",
       "text": "Instagram"
     },
     {
@@ -684,6 +685,146 @@
       "privacy": "Public",
       "status": "draft_review",
       "text": "Форма обратной связи запрашивает ваше имя, адрес электронной почты для ответа и сообщение. Сайт фиксирует время отправки и отметку о прочтении. Администратор портфолио использует эти данные, чтобы обработать обращение и ответить на него. Доступ к сообщениям планируется предоставлять только вошедшему администратору через защищённый раздел по HTTPS. Предполагаемый срок хранения — до 90 дней с момента получения. Чтобы запросить более раннее удаление, отправьте запрос через ту же форму, указав исходный адрес электронной почты. Не отправляйте конфиденциальные сведения. Сайт может сохранять выбранные язык и тему и использовать сеансовый cookie для входа администратора."
+    },
+    {
+      "id": "SKILL-14",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "programming",
+      "evidence_level": "owner_reported_learning",
+      "text": "Java"
+    },
+    {
+      "id": "SKILL-15",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "programming",
+      "evidence_level": "owner_reported_learning",
+      "text": "JavaScript"
+    },
+    {
+      "id": "SKILL-16",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "programming",
+      "evidence_level": "owner_reported_learning",
+      "text": "TypeScript"
+    },
+    {
+      "id": "SKILL-17",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "frontend",
+      "evidence_level": "owner_reported_learning",
+      "text": "React"
+    },
+    {
+      "id": "SKILL-18",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "frontend",
+      "evidence_level": "owner_reported_learning",
+      "text": "Angular"
+    },
+    {
+      "id": "SKILL-19",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "frontend",
+      "evidence_level": "owner_reported_learning",
+      "text": "HTML"
+    },
+    {
+      "id": "SKILL-20",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "frontend",
+      "evidence_level": "owner_reported_learning",
+      "text": "CSS"
+    },
+    {
+      "id": "SKILL-21",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "backend",
+      "evidence_level": "owner_reported_learning",
+      "text": "Django"
+    },
+    {
+      "id": "SKILL-22",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "backend",
+      "evidence_level": "owner_reported_learning",
+      "text": "Django REST Framework"
+    },
+    {
+      "id": "SKILL-23",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "backend",
+      "evidence_level": "owner_reported_learning",
+      "text": "Flask"
+    },
+    {
+      "id": "SKILL-24",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "databases",
+      "evidence_level": "owner_reported_learning",
+      "text": "PostgreSQL"
+    },
+    {
+      "id": "SKILL-25",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "development-tools",
+      "evidence_level": "owner_reported_learning",
+      "text": "Git"
+    },
+    {
+      "id": "SKILL-26",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "testing",
+      "evidence_level": "owner_reported_learning",
+      "text": "Pytest"
+    },
+    {
+      "id": "SKILL-27",
+      "section": "skills",
+      "source": "owner",
+      "privacy": "Public",
+      "status": "draft_review",
+      "category": "testing",
+      "evidence_level": "owner_reported_learning",
+      "text": "Vitest"
     }
   ],
   "projects": [],

@@ -81,3 +81,7 @@ DATA-01 covers contact messages and metadata, authentication materials, database
 - [ ] Provide the approved GitHub profile, LinkedIn, Instagram, professional email and any additional links. The supplied repository URL serves as repository context.
 - [ ] Provide photos/screenshots when ready with creator, rights, permissions and localized alt text. Check the preferred name spelling in each language. The supplied spelling is used throughout for now.
 - [ ] Review the four translations, the award wording and the public contact policy. Confirm retention and backup behavior before launch. The owner’s account is the source for the award, with independent verification pending.
+
+## Owner correction — 2026-12-06
+
+The earlier inventory is historical. The owner supplied LinkedIn https://www.linkedin.com/in/aruzhan-medetkhan-14b904342/ and Instagram @aryyme (https://www.instagram.com/aryyme/) for public display. LINK-02/LINK-03 are now owner-supplied. They confirmed Java, JavaScript, TypeScript, React, Angular, HTML/CSS, Django/DRF, Flask, PostgreSQL, Git and Pytest/Vitest in addition to Python; new stable records are SKILL-14–SKILL-27, without proficiency claims. Suggested old records remain unpublished. School information is restricted to Education; introductory copy is shorter. Current translations and direct confirmations are in content/owner-public-updates.json and locale catalogs; see docs/19.
