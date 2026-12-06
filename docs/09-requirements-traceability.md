@@ -62,3 +62,9 @@ Evidence includes 32 PostgreSQL Pytest cases and full-stack Playwright CRUD/publ
 | NFR-01/10/11, AC-31/40/41 | Font/image delivery improved, but hosted performance/TLS/Neon NOT VERIFIED; public four-locale copy implemented, owner/native-speaker review and admin chrome localization remain pending |
 
 Latest: 37 Pytest, 3 Vitest, 7 Playwright, TypeScript/ESLint/build and migration check passed locally. Concrete commands, failures/corrections and submission limitations are consolidated in [final-refinement.md](final-refinement.md). Historical planned mappings above are retained as evidence, not current pass declarations.
+
+## Vercel production preparation — 2026-12-06
+
+The owner's explicit hosting request changes current deployment topology to one Vercel Services project while retaining React/Flask/SQLAlchemy/Alembic/Neon and all requirement IDs. FR-13/14/15/18–21/25–32 are regression-verified locally through the actual Services router and built frontend. NFR-08/11 production configuration now includes exact trusted origins, hosted production defaults, secure cookies, serverless pooling, direct/TLS/matching-target migration guards and a read-only readiness command. No schema migration or UI redesign was introduced.
+
+52 Pytest, 3 Vitest, 7 built-frontend Playwright plus 1 native Services smoke, TypeScript/ESLint/build, official JSON schema and Linux Python-wheel checks passed. The chosen Neon project's direct/pooled client TLS works, but tables=0; no production migration/seed/admin or Vercel deployment. AC-31/41 and real hosted acceptance remain NOT RUN, not passed. Exact settings, manual commands and limits: [vercel-deployment.md](vercel-deployment.md). Earlier InfinityFree/split-host mappings remain historical evidence.

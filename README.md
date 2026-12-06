@@ -63,16 +63,17 @@ Full-stack Playwright expects installed Chrome, Vite on 4173 and the backend con
 
 ## Deployment and secrets
 
-Public frontend/dist remains intended for InfinityFree. The Flask API and same-origin admin SPA are proposed for Vercel, with Neon PostgreSQL. Teacher acceptance and actual hosted verification remain pending. Package the built frontend/dist with the Flask app for its /admin, /assets, /fonts and /images handlers. Verify provider file inclusion and routing before release.
+The current owner-selected target is **one Vercel Services project** for the Vite frontend and Flask API under the same origin. See [the exact deployment guide](docs/vercel-deployment.md) for settings, variables, migration/admin commands, verification and blockers. Earlier InfinityFree/split-host records remain historical evidence; this request does not claim teacher approval.
 
-Set Neon pooled DATABASE_URL and direct DATABASE_URL_UNPOOLED with sslmode=require or verify-full. Set FLASK_ENV=production and strong SECRET_KEY, exact HTTPS public/admin origins and ADMIN_EMAIL. Serverless requests use NullPool; migrations use the direct URL. A compatible persistent Python host may run gunicorn --bind 127.0.0.1:5001 wsgi:app from backend.
+Use repository Root Directory `.`, Node 24.x, frontend service root `frontend` with `npm ci`/`npm run build`/`dist`, and backend service root `backend` with `wsgi:app`, Python 3.14 and the pinned runtime `requirements.txt`. Local development/tests still use `requirements.lock.txt`. Services is Beta; no cloud project or deployment was created. Git automatic deployment is explicitly disabled in `vercel.json`.
 
-VITE_API_BASE_URL is public configuration for the public API only. Admin always uses its own origin. Database URLs/passwords belong only in backend environment. Signed admin cookies are HttpOnly/SameSite=Lax and Secure in production. Credentials never enter localStorage.
+Set private `DATABASE_URL`, stable `SECRET_KEY` and `FLASK_ENV=production` in the correct Vercel environment. API calls remain relative; leave `VITE_API_BASE_URL` unset. Exact custom origins may use FRONTEND_ORIGIN/ADMIN_ORIGIN; otherwise trusted Vercel system URL metadata is used. Credentials must never use VITE-prefixed variables. Secure/HttpOnly/SameSite=Lax sessions and CSRF/origin checks remain enabled.
 
-Media uses owner-approved references and metadata, with local file inspection available through backend/scripts/inspect_image.py. Uploads and durable external media storage are not configured. Run flask --app wsgi cleanup on a controlled daily schedule for the 90-day retention policy and verify matching backup expiry. No email notifications are configured.
+Run migrations/seed/admin creation manually from a trusted checkout, not from builds or requests. Production migration commands require matching direct `DATABASE_URL_UNPOOLED` with TLS. `flask --app wsgi check-deployment --ready` is a read-only readiness check; it never migrates, seeds or creates accounts. No reset/stamp/downgrade/setup endpoint was added. Configure retention/backup operations separately; no destructive cleanup was run or scheduled.
 
-Actual results and remaining limits are in docs/16-implementation-verification.md. Regular GitHub pushes are authorized; no deployment has occurred.
+The owner chose Neon project spring-haze-47821236 / production / neondb. Direct and pooled client TLS connections were verified read-only; it currently has zero public tables. Review/apply the migrations and reviewed data/admin setup before release. Actual cloud build, hosted HTTPS/session checks and final domain remain unverified until the intended project is configured and deployment is explicitly authorized.
 
+Latest preparation checks: 52 PostgreSQL Pytest, 3 Vitest, 7 Playwright tests against built dist plus 1 native Vercel Services test; TypeScript/ESLint/build/schema validation and Linux Python-wheel resolution passed. Website UI/assets are unchanged.
 
 ## Reviewed GitHub projects and latest design revision
 

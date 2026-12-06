@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Almaty",
+  "vercel_cli": "68.0.0",
+  "services": "Beta",
+  "cloud_deployment": false,
+  "cloud_project_mutation": false,
+  "neon_production_mutation": false,
+  "neon_project": "spring-haze-47821236",
+  "branch": "production",
+  "database": "neondb",
+  "read_only_probes": [
+    {
+      "mode": "direct",
+      "connected": true,
+      "client_tls": true,
+      "public_tables": 0
+    },
+    {
+      "mode": "pooled",
+      "connected": true,
+      "client_tls": true,
+      "public_tables": 0
+    }
+  ],
+  "checks": {
+    "pytest": {
+      "passed": 52,
+      "seconds": 8.57
+    },
+    "vitest": {
+      "passed": 3
+    },
+    "playwright_built_frontend": {
+      "passed": 7,
+      "duration": "1.5m"
+    },
+    "playwright_native_services": {
+      "passed": 1,
+      "seconds": 14.1
+    },
+    "typescript": "passed",
+    "eslint": "passed",
+    "vite_production_build": "passed",
+    "linux_python314_runtime_wheels": 16,
+    "official_vercel_schema": "passed",
+    "read_only_local_ready_check": "passed",
+    "repeat_local_migration": "no new upgrade operations",
+    "ui_src_and_public": "unchanged from b1e58fe"
+  },
+  "vercel_schema_sha256": "b3e3878a3c4d4076f8e9dbdd834a6a7ad56361fd439107fa994befd6970b2b81"
+}
