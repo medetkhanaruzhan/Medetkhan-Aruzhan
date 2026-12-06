@@ -54,8 +54,9 @@ test('final public composition: four locales, both themes, desktop/mobile, metad
   }
   await page.goto('/en/about')
   await expect(page.locator('main')).toContainText('summer 2026')
+  await expect(page.locator('main')).toContainText('workshops and IT events')
   await expect(page.locator('main')).toContainText('Kazakh, Russian and English')
-  await expect(page.locator('.editorial-photo')).toHaveCount(5)
+  await expect(page.locator('.editorial-photo')).toHaveCount(7)
   await expect(page.locator('figcaption')).toHaveCount(0)
   await page.screenshot({path:'test-results/screenshots/final-about-mobile.png',animations:'disabled',fullPage:true})
   await page.goto('/en/university-life')

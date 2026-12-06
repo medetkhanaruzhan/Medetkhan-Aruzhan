@@ -12,10 +12,10 @@
         "nl": "Kunst, muziek en nieuwsgierigheid"
       },
       "body": {
-        "en": "Outside my studies, I enjoy drawing and art. Visiting museums gives me time to look closely at colour, texture and the stories behind a work. Travel is another way for me to discover art and see familiar things from a different perspective.\n\nI started learning piano in summer 2026. It is a new interest that I am taking time to explore, one piece at a time.",
-        "kk": "Оқудан тыс уақытта сурет салғанды және өнерді ұнатамын. Музейге барғанда түске, фактураға және туындының тарихына асықпай назар аударамын. Саяхат та өнермен танысуға және таныс нәрселерге басқа қырынан қарауға мүмкіндік береді.\n\n2026 жылдың жазында фортепиано үйрене бастадым. Бұл — әр шығарманы біртіндеп меңгеріп, зерттеп жүрген жаңа қызығушылығым.",
-        "ru": "Вне учёбы я люблю рисовать и интересуюсь искусством. В музеях мне нравится рассматривать цвет, фактуру и истории произведений. Путешествия помогают знакомиться с искусством и замечать привычные вещи с другой стороны.\n\nЛетом 2026 года я начала учиться играть на фортепиано. Это новое увлечение, которое я осваиваю постепенно, произведение за произведением.",
-        "nl": "Naast mijn studie teken ik graag en houd ik van kunst. In musea neem ik de tijd voor kleur, textuur en de verhalen achter een werk. Reizen laat me kunst ontdekken en vertrouwde dingen vanuit een ander perspectief bekijken.\n\nIn de zomer van 2026 ben ik piano gaan leren spelen. Het is een nieuwe interesse die ik rustig verken, stuk voor stuk."
+        "en": "Outside my studies, I enjoy drawing and art. Visiting museums gives me time to look closely at colour, texture and the stories behind a work. Travel is another way for me to discover art and see familiar things from a different perspective.\n\nI started learning piano in summer 2026. It is a new interest that I am taking time to explore, one piece at a time.\n\nIn my free time, I also attend workshops and IT events to keep learning and connect with the tech community.",
+        "kk": "Оқудан тыс уақытта сурет салғанды және өнерді ұнатамын. Музейге барғанда түске, фактураға және туындының тарихына асықпай назар аударамын. Саяхат та өнермен танысуға және таныс нәрселерге басқа қырынан қарауға мүмкіндік береді.\n\n2026 жылдың жазында фортепиано үйрене бастадым. Бұл — әр шығарманы біртіндеп меңгеріп, зерттеп жүрген жаңа қызығушылығым.\n\nБос уақытымда жаңа білім алып, IT қауымдастығымен байланысу үшін воркшоптар мен IT іс-шараларға да қатысамын.",
+        "ru": "Вне учёбы я люблю рисовать и интересуюсь искусством. В музеях мне нравится рассматривать цвет, фактуру и истории произведений. Путешествия помогают знакомиться с искусством и замечать привычные вещи с другой стороны.\n\nЛетом 2026 года я начала учиться играть на фортепиано. Это новое увлечение, которое я осваиваю постепенно, произведение за произведением.\n\nВ свободное время я также посещаю воркшопы и IT-мероприятия, чтобы узнавать новое и общаться с профессиональным сообществом.",
+        "nl": "Naast mijn studie teken ik graag en houd ik van kunst. In musea neem ik de tijd voor kleur, textuur en de verhalen achter een werk. Reizen laat me kunst ontdekken en vertrouwde dingen vanuit een ander perspectief bekijken.\n\nIn de zomer van 2026 ben ik piano gaan leren spelen. Het is een nieuwe interesse die ik rustig verken, stuk voor stuk.\n\nIn mijn vrije tijd bezoek ik ook workshops en IT-evenementen om bij te leren en contact te leggen met de techcommunity."
       }
     },
     {
@@ -563,6 +563,70 @@
         "role": "cover"
       },
       "position": 15
+    },
+    {
+      "original": "museum-gallery-visit.jpg",
+      "source": "/images/personal/museum-gallery-visit.webp",
+      "width": 682,
+      "height": 1024,
+      "bytes": 168306,
+      "sha256": "944ce6f51abb30c768a96f16c8b65467bac14e9a933457991aaa2af3067f8ce2",
+      "translations": {
+        "en": {
+          "alt_text": "Aruzhan standing before framed landscape paintings in a museum gallery",
+          "caption": ""
+        },
+        "kk": {
+          "alt_text": "Музей галереясындағы пейзаж картиналарының алдында тұрған Аружан",
+          "caption": ""
+        },
+        "ru": {
+          "alt_text": "Аружан перед пейзажными картинами в музейной галерее",
+          "caption": ""
+        },
+        "nl": {
+          "alt_text": "Aruzhan voor ingelijste landschapsschilderijen in een museumgalerij",
+          "caption": ""
+        }
+      },
+      "placement": {
+        "kind": "interest",
+        "slug": "int-01",
+        "role": "gallery"
+      },
+      "position": 16
+    },
+    {
+      "original": "museum-van-gogh.jpg",
+      "source": "/images/personal/museum-van-gogh.webp",
+      "width": 682,
+      "height": 1024,
+      "bytes": 92464,
+      "sha256": "a0844a566988816efb7adabdd572f399979ab54320ef4648b808f47443088537",
+      "translations": {
+        "en": {
+          "alt_text": "Framed Van Gogh self-portrait painting on a museum wall",
+          "caption": ""
+        },
+        "kk": {
+          "alt_text": "Музей қабырғасындағы Ван Гог автопортреті",
+          "caption": ""
+        },
+        "ru": {
+          "alt_text": "Автопортрет Ван Гога в деревянной раме на стене музея",
+          "caption": ""
+        },
+        "nl": {
+          "alt_text": "Ingelijst zelfportret van Van Gogh aan een museummuur",
+          "caption": ""
+        }
+      },
+      "placement": {
+        "kind": "interest",
+        "slug": "int-01",
+        "role": "gallery"
+      },
+      "position": 17
     }
   ],
   "updates": {
