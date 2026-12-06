@@ -53,27 +53,27 @@
   ],
   "media": [
     {
-      "original": "IMG_8581.JPG",
+      "original": "home-portrait.jpg",
       "source": "/images/personal/portrait.webp",
-      "width": 960,
-      "height": 1280,
-      "bytes": 322692,
-      "sha256": "fdf5f9022ea964dc91535783a9de4df8961ce3edced52c12e74ce82ad99352c5",
+      "width": 768,
+      "height": 1024,
+      "bytes": 277350,
+      "sha256": "a18d8826c1ad9833980baf57e1c230a1b05d933d9a7a2083cb63c877e01282d6",
       "translations": {
         "en": {
-          "alt_text": "Portrait of Aruzhan outdoors beside a canal and a brick castle",
+          "alt_text": "Portrait of Aruzhan kneeling beside a Shiba Inu dog in front of pink and white hydrangeas",
           "caption": ""
         },
         "kk": {
-          "alt_text": "Канал мен кірпіш қамал жанындағы Аружанның портреті",
+          "alt_text": "Аружан қызғылт және ақ гортензия гүлдерінің жанында шиба-ину итімен бірге",
           "caption": ""
         },
         "ru": {
-          "alt_text": "Аружан у канала на фоне кирпичного замка",
+          "alt_text": "Аружан рядом с собакой породы сиба-ину на фоне розовых и белых гортензий",
           "caption": ""
         },
         "nl": {
-          "alt_text": "Portret van Aruzhan bij een kanaal en een bakstenen kasteel",
+          "alt_text": "Portret van Aruzhan naast een Shiba Inu voor roze en witte hortensia's",
           "caption": ""
         }
       },
@@ -94,19 +94,19 @@
       "translations": {
         "en": {
           "alt_text": "Looking up at an ornate museum ceiling",
-          "caption": "Looking up at an ornate museum ceiling"
+          "caption": ""
         },
         "kk": {
           "alt_text": "Музейдің әшекейлі төбесін тамашалау",
-          "caption": "Музейдің әшекейлі төбесін тамашалау"
+          "caption": ""
         },
         "ru": {
           "alt_text": "Под сводами музейного зала",
-          "caption": "Под сводами музейного зала"
+          "caption": ""
         },
         "nl": {
           "alt_text": "Onder een rijk versierd museumplafond",
-          "caption": "Onder een rijk versierd museumplafond"
+          "caption": ""
         }
       },
       "placement": {
@@ -126,19 +126,19 @@
       "translations": {
         "en": {
           "alt_text": "A woven tapestry with figures, animals and foliage",
-          "caption": "A woven tapestry with figures, animals and foliage"
+          "caption": ""
         },
         "kk": {
           "alt_text": "Адамдар, жануарлар мен өсімдіктер бейнеленген гобелен",
-          "caption": "Адамдар, жануарлар мен өсімдіктер бейнеленген гобелен"
+          "caption": ""
         },
         "ru": {
           "alt_text": "Гобелен с фигурами людей, животными и растениями",
-          "caption": "Гобелен с фигурами людей, животными и растениями"
+          "caption": ""
         },
         "nl": {
           "alt_text": "Een wandtapijt met figuren, dieren en planten",
-          "caption": "Een wandtapijt met figuren, dieren en planten"
+          "caption": ""
         }
       },
       "placement": {
@@ -158,19 +158,19 @@
       "translations": {
         "en": {
           "alt_text": "The Mona Lisa on display in a museum",
-          "caption": "The Mona Lisa on display in a museum"
+          "caption": ""
         },
         "kk": {
           "alt_text": "Музейдегі Мона Лиза картинасы",
-          "caption": "Музейдегі Мона Лиза картинасы"
+          "caption": ""
         },
         "ru": {
           "alt_text": "Мона Лиза в музейной экспозиции",
-          "caption": "Мона Лиза в музейной экспозиции"
+          "caption": ""
         },
         "nl": {
           "alt_text": "De Mona Lisa in een museum",
-          "caption": "De Mona Lisa in een museum"
+          "caption": ""
         }
       },
       "placement": {
@@ -190,19 +190,19 @@
       "translations": {
         "en": {
           "alt_text": "Aruzhan looking into a library with tall bookshelves and arched windows",
-          "caption": "Aruzhan looking into a library with tall bookshelves and arched windows"
+          "caption": ""
         },
         "kk": {
           "alt_text": "Биік кітап сөрелері мен аркалы терезелері бар кітапханадағы Аружан",
-          "caption": "Биік кітап сөрелері мен аркалы терезелері бар кітапханадағы Аружан"
+          "caption": ""
         },
         "ru": {
           "alt_text": "Аружан в библиотеке с высокими книжными полками и арочными окнами",
-          "caption": "Аружан в библиотеке с высокими книжными полками и арочными окнами"
+          "caption": ""
         },
         "nl": {
           "alt_text": "Aruzhan in een bibliotheek met hoge boekenkasten en boogramen",
-          "caption": "Aruzhan in een bibliotheek met hoge boekenkasten en boogramen"
+          "caption": ""
         }
       },
       "placement": {
@@ -222,19 +222,19 @@
       "translations": {
         "en": {
           "alt_text": "Chandeliers above a long table in an ornate museum interior",
-          "caption": "Chandeliers above a long table in an ornate museum interior"
+          "caption": ""
         },
         "kk": {
           "alt_text": "Музейдің сәнді залындағы ұзын үстел үстіндегі люстралар",
-          "caption": "Музейдің сәнді залындағы ұзын үстел үстіндегі люстралар"
+          "caption": ""
         },
         "ru": {
           "alt_text": "Люстры над длинным столом в парадном музейном интерьере",
-          "caption": "Люстры над длинным столом в парадном музейном интерьере"
+          "caption": ""
         },
         "nl": {
           "alt_text": "Kroonluchters boven een lange tafel in een rijk versierd museuminterieur",
-          "caption": "Kroonluchters boven een lange tafel in een rijk versierd museuminterieur"
+          "caption": ""
         }
       },
       "placement": {
@@ -286,19 +286,19 @@
       "translations": {
         "en": {
           "alt_text": "A group photograph at a university recognition event",
-          "caption": "A group photograph at a university recognition event"
+          "caption": ""
         },
         "kk": {
           "alt_text": "Университеттегі марапаттау шарасының топтық суреті",
-          "caption": "Университеттегі марапаттау шарасының топтық суреті"
+          "caption": ""
         },
         "ru": {
           "alt_text": "Общее фото университетского мероприятия с вручением благодарностей",
-          "caption": "Общее фото университетского мероприятия с вручением благодарностей"
+          "caption": ""
         },
         "nl": {
           "alt_text": "Een groepsfoto bij een universitaire bijeenkomst met dankbetuigingen",
-          "caption": "Een groepsfoto bij een universitaire bijeenkomst met dankbetuigingen"
+          "caption": ""
         }
       },
       "placement": {
@@ -318,19 +318,19 @@
       "translations": {
         "en": {
           "alt_text": "Aruzhan with university representatives at a recognition event",
-          "caption": "Aruzhan with university representatives at a recognition event"
+          "caption": ""
         },
         "kk": {
           "alt_text": "Аружан университет өкілдерімен марапаттау шарасында",
-          "caption": "Аружан университет өкілдерімен марапаттау шарасында"
+          "caption": ""
         },
         "ru": {
           "alt_text": "Аружан с представителями университета на вручении благодарности",
-          "caption": "Аружан с представителями университета на вручении благодарности"
+          "caption": ""
         },
         "nl": {
           "alt_text": "Aruzhan met vertegenwoordigers van de universiteit bij een dankbetuiging",
-          "caption": "Aruzhan met vertegenwoordigers van de universiteit bij een dankbetuiging"
+          "caption": ""
         }
       },
       "placement": {
@@ -350,19 +350,19 @@
       "translations": {
         "en": {
           "alt_text": "A KBTU meeting room with an admissions campaign presentation",
-          "caption": "A KBTU meeting room with an admissions campaign presentation"
+          "caption": ""
         },
         "kk": {
           "alt_text": "Қабылдау науқаны туралы презентация көрсетілген ҚБТУ мәжіліс залы",
-          "caption": "Қабылдау науқаны туралы презентация көрсетілген ҚБТУ мәжіліс залы"
+          "caption": ""
         },
         "ru": {
           "alt_text": "Зал КБТУ с презентацией об итогах приёмной кампании",
-          "caption": "Зал КБТУ с презентацией об итогах приёмной кампании"
+          "caption": ""
         },
         "nl": {
           "alt_text": "Een vergaderzaal van KBTU met een presentatie over de toelatingscampagne",
-          "caption": "Een vergaderzaal van KBTU met een presentatie over de toelatingscampagne"
+          "caption": ""
         }
       },
       "placement": {
@@ -435,6 +435,38 @@
         "role": "gallery"
       },
       "position": 11
+    },
+    {
+      "original": "kbtu-choice-card.jpg",
+      "source": "/images/personal/kbtu-choice-card.webp",
+      "width": 1024,
+      "height": 592,
+      "bytes": 52838,
+      "sha256": "53992b7e1868f20b7ebf49b08d6d6f40a4a6a7c045a9d0a828f5f0a37da79a70",
+      "translations": {
+        "en": {
+          "alt_text": "Digital KBTU Choice member card for Aruzhan M, Year 3 SITE Almaty",
+          "caption": ""
+        },
+        "kk": {
+          "alt_text": "Аружан М. үшін KBTU Choice мүшелік картасы, 3-курс, SITE, Алматы",
+          "caption": ""
+        },
+        "ru": {
+          "alt_text": "Цифровая карта участника KBTU Choice на имя Aruzhan M, 3 курс SITE, Алматы",
+          "caption": ""
+        },
+        "nl": {
+          "alt_text": "Digitale KBTU Choice-lidmaatschapskaart voor Aruzhan M, derdejaars SITE Almaty",
+          "caption": ""
+        }
+      },
+      "placement": {
+        "kind": "activity",
+        "slug": "act-01",
+        "role": "gallery"
+      },
+      "position": 12
     }
   ],
   "updates": {

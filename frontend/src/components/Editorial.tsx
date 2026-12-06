@@ -34,7 +34,7 @@ export function Photo({item, className = ''}: {item?: Media; className?: string}
   const source = item?.alt.trim() ? mediaUrl(item.source) : null
   if (!source || !item) return null
   return <figure className={'editorial-photo ' + className}>
-    <img src={source} alt={item.alt} width={item.width} height={item.height} loading="lazy" decoding="async"/>
+    <img src={source} alt={item.alt} width={item.width} height={item.height} decoding="async"/>
     {item.caption && <figcaption>{item.caption}</figcaption>}
   </figure>
 }

@@ -3,7 +3,6 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { usePortfolio } from '../hooks/usePortfolio'
 import { useTheme } from '../hooks/preferences'
 import {LanguageSelector} from '../components/LanguageSelector'
-import {SocialLinks} from '../components/SocialLinks'
 
 const navigation = [
   ['about', 'about'], ['education', 'education'], ['projects', 'projects'], ['skills', 'skills'],
@@ -95,9 +94,7 @@ export function PortfolioLayout() {
     <main id="main" tabIndex={-1}><Outlet /></main>
     <footer className="site-footer">
       <div className="shell footer-inner">
-        <Link className="footer-brand" to={url()}><img src="/images/stitch-sun-emblem.webp" width="40" height="40" alt=""/><span>{text('HOME-01')}<small>{copy.role}</small></span></Link>
-        <SocialLinks labels/>
-        <nav aria-label={copy.contact}>
+        <nav aria-label={copy.explore}>
           <Link to={url('privacy')}>{seed.section_labels.privacy}</Link>
           <Link to={url('future-plans')}>{seed.section_labels.future}</Link>
           <a href="#top">{copy.top}</a>

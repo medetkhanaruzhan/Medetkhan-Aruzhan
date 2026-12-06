@@ -47,15 +47,28 @@ export function HomePage() {
 export function AboutPage() {
   const {copy, text, seed, records, url} = usePortfolio()
   const interests = records('interests')
+  const museumPhotos = interests[0]?.media ?? []
+  const libraryPhoto = interests[1]?.media?.[0]
   return <>
     <PageHeading title={seed.section_labels.about} kicker={copy.role}/>
-    <section className="shell section about-essay">
-      <article className="prose-stack"><h2>{copy.story}</h2><Paragraphs text={text('ABOUT-01')}/>
-        {interests.map(record => <Paragraphs key={record.id} text={record.text}/>)}
-        <Link className="text-link" to={url('education')}>{seed.section_labels.education} →</Link>
-      </article>
-      <aside className="about-photographs"><Photo item={interests[0]?.media?.[0]}/><Photo item={interests[1]?.media?.[0]}/></aside>
-      <div className="museum-details">{interests[0]?.media?.slice(1).map(image => <Photo key={image.source} item={image}/>)}</div>
+    <section className="shell section about-editorial">
+      <div className="about-opening">
+        <article className="prose-stack">
+          <h2>{copy.story}</h2>
+          <Paragraphs text={text('ABOUT-01')}/>
+        </article>
+        <Photo item={libraryPhoto} className="about-feature-photo"/>
+      </div>
+      <div className="about-culture">
+        <div className="about-museum-grid">
+          {museumPhotos.map(image => <Photo key={image.source} item={image}/>)}
+        </div>
+        <article className="prose-stack about-interests-copy">
+          <h3>{copy.interests}</h3>
+          {interests.map(record => <Paragraphs key={record.id} text={record.text}/>)}
+          <Link className="text-link" to={url('education')}>{seed.section_labels.education} →</Link>
+        </article>
+      </div>
     </section>
   </>
 }
@@ -148,16 +161,34 @@ export function ActivitiesPage() {
   const {copy, seed, records, locale} = usePortfolio()
   const activities = records('activities')
   const achievements = records('achievements')
+  const activityMedia = activities[0]?.media ?? []
   return <>
     <PageHeading title={seed.section_labels.activities} kicker={copy.role}/>
     <section className="shell section university-story">
-      <div className="editorial-split"><article className="prose-stack"><p className="eyebrow">{editorial[locale].community}</p><h2>{copy.activityName}</h2>{activities.map(record => <Paragraphs key={record.id} text={record.text}/>)}</article>
-      <Photo item={activities[0]?.media?.[0]} className="university-group"/></div>
-      <div className="university-recognition editorial-split">
-        <Photo item={achievements[0]?.media?.[0]}/>
-        <article className="prose-stack"><p className="eyebrow">2026 · {copy.awards}</p><h2>{copy.award}</h2>{achievements.map(record => <Paragraphs key={record.id} text={record.text}/>)}</article>
+      <div className="university-lead">
+        <article className="prose-stack">
+          <p className="eyebrow">{editorial[locale].community}</p>
+          <h2>{copy.activityName}</h2>
+          {activities.map(record => <Paragraphs key={record.id} text={record.text}/>)}
+        </article>
+        <div className="university-media-stack">
+          <Photo item={activityMedia[0]} className="university-featured"/>
+          {(activityMedia[2] || activityMedia[1]) && (
+            <div className="university-supporting">
+              <Photo item={activityMedia[2]} className="university-card-photo"/>
+              <Photo item={activityMedia[1]} className="university-hall-photo"/>
+            </div>
+          )}
+        </div>
       </div>
-      <div className="university-context"><Photo item={activities[0]?.media?.[1]}/><p className="photo-note">{editorial[locale].communityNote}</p></div>
+      <div className="university-recognition editorial-split">
+        <Photo item={achievements[0]?.media?.[0]} className="university-award-photo"/>
+        <article className="prose-stack">
+          <p className="eyebrow">2026 · {copy.awards}</p>
+          <h2>{copy.award}</h2>
+          {achievements.map(record => <Paragraphs key={record.id} text={record.text}/>)}
+        </article>
+      </div>
     </section>
   </>
 }

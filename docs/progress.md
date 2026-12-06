@@ -1,6 +1,6 @@
 # Compact project handoff
 
-Updated 2026-12-06, Asia/Almaty. Latest actual work: owner-authorized final content/photo/navigation/design refinement. Read [final-refinement.md](final-refinement.md) for consolidated audit, decisions, commands, verification, defects and submission limits. Preserve prior evidence. No deployment or teacher approval.
+Updated 2026-12-06, Asia/Almaty. Latest actual work: owner-authorized visual refinement and photo integration (simplified footer, Recent Projects heading/card alignment, About Me editorial layout without artificial captions, University Life KBTU Choice card integration, and new Home portrait). Read [final-refinement.md](final-refinement.md) for consolidated audit, decisions, commands, verification, defects and submission limits. Preserve prior evidence. No deployment or teacher approval.
 
 ## Repository and authorization
 
