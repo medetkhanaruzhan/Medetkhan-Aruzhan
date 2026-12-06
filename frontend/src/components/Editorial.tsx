@@ -26,9 +26,20 @@ export function Portrait({className = ''}: {className?: string}) {
   const source = person.alt?.trim() ? mediaUrl(person.source) : null
   return <figure className={'portrait ' + className}>
     <div className="portrait-mat">{source
-      ? <img className="portrait-image" src={source} alt={person.alt ?? ''} width="900" height="1200" />
+      ? <img className="portrait-image" src={source} alt={person.alt ?? ''} width={person.width ?? 960} height={person.height ?? 1280} fetchPriority="high" />
       : <div className="portrait-placeholder"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M16 52C22 36 36 22 50 12M26 38C18 36 16 28 22 24C28 28 30 34 26 38ZM36 28C30 20 34 12 42 14C44 20 42 26 36 28ZM38 30C46 28 52 34 48 40C42 40 38 36 38 30Z"/></svg><span>{editorial[locale].portrait}</span></div>}</div>
   </figure>
+}
+export function Photo({item, className = ''}: {item?: Media; className?: string}) {
+  const source = item?.alt.trim() ? mediaUrl(item.source) : null
+  if (!source || !item) return null
+  return <figure className={'editorial-photo ' + className}>
+    <img src={source} alt={item.alt} width={item.width} height={item.height} loading="lazy" decoding="async"/>
+    {item.caption && <figcaption>{item.caption}</figcaption>}
+  </figure>
+}
+export function Paragraphs({text}: {text?: string | null}) {
+  return text?.split(/\n\s*\n/).map((paragraph, index) => <p key={index}>{paragraph}</p>)
 }
 export function Tags({tags}: {tags: string[]}) {
   return tags.length > 0 && <ul className="tags">{tags.map(tag => <li key={tag}>{tag}</li>)}</ul>
@@ -76,13 +87,4 @@ export function Gallery({items, fallback = false}: {items: Media[]; fallback?: b
       {active && <figure><img src={active.source} alt={active.alt}/>{active.caption && <figcaption>{active.caption}</figcaption>}</figure>}
     </dialog>
   </div>
-}
-export function AchievementCard() {
-  const {copy, text} = usePortfolio()
-  const achievement = text('ACH-01')
-  if (!achievement) return null
-  return <article className="award">
-    <div className="award-year" aria-hidden="true">2026</div>
-    <div><p className="eyebrow">{copy.awards}</p><h2>{copy.award}</h2><p>{achievement}</p></div>
-  </article>
 }

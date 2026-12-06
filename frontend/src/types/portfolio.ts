@@ -6,6 +6,8 @@ export interface Media {
   source: string
   alt: string
   caption?: string
+  width?: number
+  height?: number
 }
 
 export interface Project {
@@ -31,6 +33,8 @@ export interface ContentRecord {
   privacy: string
   status: string
   text: string | null
+  title?: string
+  media?: Media[]
   semester?: number | null
   completion_status?: string | null
   category?: string
@@ -46,7 +50,7 @@ export interface Seed {
   skill_category_labels: Record<string, string>
   records: ContentRecord[]
   projects: Project[]
-  profile_photo: { source: string | null; alt: string | null }
+  profile_photo: { source: string | null; alt: string | null; width?: number; height?: number }
   additional_social_links: SocialLink[]
 }
 export interface Profile { name: string; introduction: string; biography: string; portrait: Media | null }

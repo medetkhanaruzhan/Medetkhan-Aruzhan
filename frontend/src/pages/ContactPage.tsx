@@ -1,6 +1,5 @@
 import { useRef, useState } from 'react'
 import type { FormEvent } from 'react'
-import { Link } from 'react-router-dom'
 import { PageHeading } from '../components/Editorial'
 import { usePortfolio } from '../hooks/usePortfolio'
 import { api, contactAvailable } from '../services/api'
@@ -34,7 +33,7 @@ function ContactFieldControl({field, value, error, onChange}: {
 }
 
 export function ContactPage() {
-  const {copy, locale, seed, socials, url} = usePortfolio()
+  const {copy, locale, seed, socials} = usePortfolio()
   const [fields,setFields] = useState(empty)
   const [errors,setErrors] = useState<ContactErrors>({})
   const [phase,setPhase] = useState<Phase>('idle')
@@ -72,7 +71,6 @@ export function ContactPage() {
     <section className="shell section contact-layout">
       <aside>
         {!contactAvailable && <p className="notice" id="form-availability">{copy.unavailable}</p>}
-        <Link className="text-link" to={url('privacy')}>{seed.section_labels.privacy}</Link>
         {socials.length > 0 && <ul className="inline-links">{socials.map(link => <li key={link.url}><a href={link.url}>{link.label}</a></li>)}</ul>}
       </aside>
       <form noValidate onSubmit={submit} aria-describedby={contactAvailable ? undefined : 'form-availability'} aria-busy={phase === 'loading'}>

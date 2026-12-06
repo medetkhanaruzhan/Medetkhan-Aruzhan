@@ -1,7 +1,7 @@
 import type {Locale} from '../types/portfolio'
-export const editorial: Record<Locale, {edition: string; portrait: string; tools: string}> = {
-  en:{edition:'Portfolio edition 01',portrait:'Portrait · 3:4',tools:'Skills & tools'},
-  kk:{edition:'Портфолио · 01',portrait:'Портрет · 3:4',tools:'Дағдылар мен құралдар'},
-  ru:{edition:'Портфолио · 01',portrait:'Портрет · 3:4',tools:'Навыки и инструменты'},
-  nl:{edition:'Portfolio-editie 01',portrait:'Portret · 3:4',tools:'Vaardigheden en tools'},
+export const editorial: Record<Locale, {edition: string; portrait: string; tools: string; community: string; communityNote: string; futureNote: string}> = {
+  en:{edition:'Portfolio edition 01',portrait:'Portrait · 3:4',tools:'Skills & tools',community:'Volunteering & university events',communityNote:'University life also means contributing beyond the classroom: open days, outreach and admissions events.',futureNote:'Personal photographs of the Booking.com office. They accompany a future career ambition.'},
+  kk:{edition:'Портфолио · 01',portrait:'Портрет · 3:4',tools:'Дағдылар мен құралдар',community:'Еріктілік және университет іс-шаралары',communityNote:'Университет өмірі аудиториямен шектелмейді: ашық есік күндері, таныстыру және қабылдау шараларына да үлес қосамын.',futureNote:'Booking.com кеңсесінің жеке фотосуреттері. Олар болашақ мансаптық мақсатпен байланысты.'},
+  ru:{edition:'Портфолио · 01',portrait:'Портрет · 3:4',tools:'Навыки и инструменты',community:'Волонтёрство и университетские события',communityNote:'Университетская жизнь продолжается за пределами аудиторий: дни открытых дверей, знакомство абитуриентов с университетом и приёмная кампания.',futureNote:'Личные фотографии офиса Booking.com, сопровождающие рассказ о будущей карьерной цели.'},
+  nl:{edition:'Portfolio-editie 01',portrait:'Portret · 3:4',tools:'Vaardigheden en tools',community:'Vrijwilligerswerk en universitaire evenementen',communityNote:'Het universiteitsleven gaat verder dan de collegezaal: open dagen, voorlichting en toelatingsevenementen.',futureNote:'Persoonlijke foto’s van het Booking.com-kantoor bij een toekomstige loopbaanambitie.'},
 }

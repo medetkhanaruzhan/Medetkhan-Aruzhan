@@ -62,6 +62,7 @@ export function AdminApp() {
     { id: number; source: string; review_status: string }[]
   >([]);
   const [mediaJSON, setMediaJSON] = useState("");
+  const [mediaId, setMediaId] = useState("");
   const refresh = useCallback(async () => {
     const [content, inbox, summary, media] = await Promise.all([
       adminRequest<Content[]>("admin/content"),
@@ -775,7 +776,14 @@ export function AdminApp() {
                 Change password
               </button>
             </form>
-            <h2>Register image reference</h2>
+            <h2>Image references & translations</h2>
+            <label>Edit existing image
+              <select aria-label="Edit existing image" value={mediaId} onChange={e => {
+                setMediaId(e.target.value);
+                const asset = assets.find(asset => asset.id === Number(e.target.value));
+                setMediaJSON(asset ? JSON.stringify(asset, null, 2) : "");
+              }}><option value="">Register a new reference</option>{assets.map(asset => <option key={asset.id} value={asset.id}>{asset.source}</option>)}</select>
+            </label>
             <p>
               Only register images you have permission to publish. Supply
               source, mime, bytes, width, height, rights_basis, review_status
@@ -786,19 +794,21 @@ export function AdminApp() {
                 e.preventDefault();
                 void action(async () => {
                   await adminRequest(
-                    "admin/media",
-                    "POST",
+                    mediaId ? "admin/media/" + mediaId : "admin/media",
+                    mediaId ? "PUT" : "POST",
                     JSON.parse(mediaJSON),
                   );
                   setMediaJSON("");
-                  setNotice("Media registered.");
                   await refresh();
+                  setMediaId("");
+                  setNotice("Media saved.");
                 });
               }}
             >
               <label>
                 Image metadata JSON
                 <textarea
+                  aria-label="Image metadata JSON"
                   rows={10}
                   required
                   value={mediaJSON}
@@ -806,7 +816,7 @@ export function AdminApp() {
                 />
               </label>
               <button className="action" disabled={busy}>
-                Register reference
+                Save image reference
               </button>
             </form>
           </section>

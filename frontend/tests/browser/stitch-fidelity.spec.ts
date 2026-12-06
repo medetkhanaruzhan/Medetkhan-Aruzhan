@@ -6,7 +6,7 @@ test('source design details, supplied social links, confirmed skills and school 
   await expect(page.locator('h1')).toBeVisible()
   await expect(page.locator('.hero .social-links a[aria-label="LinkedIn"]')).toHaveAttribute('href','https://www.linkedin.com/in/aruzhan-medetkhan-14b904342/')
   await expect(page.locator('.hero .social-links a[aria-label="Instagram"]')).toHaveAttribute('href','https://www.instagram.com/aryyme/')
-  await expect(page.locator('.portrait-placeholder')).toBeVisible()
+  await expect(page.locator('.portrait-image')).toHaveAttribute('src','/images/personal/portrait.webp')
   expect(await page.locator('.site-header').evaluate(el => getComputedStyle(el).backgroundImage)).toContain('stitch-floral.jpg')
   expect(await page.locator('.site-footer').evaluate(el => getComputedStyle(el).backgroundImage)).toContain('stitch-floral.jpg')
   expect(await page.locator('.portrait-mat').evaluate(el => getComputedStyle(el).backgroundImage)).toContain('linear-gradient')

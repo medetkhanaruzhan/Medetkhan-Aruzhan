@@ -25,7 +25,7 @@ test("real login, PostgreSQL content edits, public refresh, inbox and logout", a
     ["project", "projects", "/en/projects"],
     ["education", "education", "/en/education"],
     ["skill", "skills", "/en/skills"],
-    ["achievement", "achievements", "/en/achievements"],
+    ["achievement", "achievements", "/en/university-life"],
     ["activity", "activities", "/en/university-life"],
   ];
   for (const [kind, screen, publicPath] of resources) {
@@ -169,6 +169,19 @@ test("real login, PostgreSQL content edits, public refresh, inbox and logout", a
   await expect(
     page.getByRole("heading", { name: "E2E inbox verification" }),
   ).not.toBeVisible();
+  const asset = (await (await page.request.get('/api/v1/admin/media')).json()).find((m: {source:string}) => m.source.endsWith('university-recognition.webp'));
+  try {
+    await page.goto('/admin/settings');
+    await page.getByLabel('Edit existing image', {exact:true}).selectOption(String(asset.id));
+    const updated = {...asset, translations:{...asset.translations,en:{...asset.translations.en,caption:'Synthetic CMS photo caption'}}};
+    await page.getByLabel('Image metadata JSON', {exact:true}).fill(JSON.stringify(updated));
+    await page.getByRole('button',{name:'Save image reference',exact:true}).click();
+    await expect(page.getByRole('status')).toHaveText('Media saved.');
+    await page.goto('/en/university-life');
+    await expect(page.locator('figcaption').filter({hasText:'Synthetic CMS photo caption'})).toBeVisible();
+  } finally {
+    expect((await page.request.put('/api/v1/admin/media/'+asset.id,{headers,data:asset})).status()).toBe(200);
+  }
   await page.goto("/admin");
   await expect(page.locator(".admin-stats > div")).toHaveCount(4);
   await page.screenshot({

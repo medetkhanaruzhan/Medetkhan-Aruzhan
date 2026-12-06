@@ -1,5 +1,5 @@
 import { Link, useParams, useSearchParams } from 'react-router-dom'
-import { Action, AchievementCard, Empty, Gallery, PageHeading, Portrait, ProjectCard, Tags } from '../components/Editorial'
+import { Action, Empty, Gallery, PageHeading, Portrait, ProjectCard, Tags, Photo, Paragraphs } from '../components/Editorial'
 import { usePortfolio } from '../hooks/usePortfolio'
 import { mediaUrl, safeUrl } from '../services/content'
 import { projectCategory } from '../locales/projectCategories'
@@ -8,21 +8,21 @@ import {SkillsCollection} from '../components/SkillsCollection'
 import {editorial} from '../locales/editorial'
 
 export function HomePage() {
-  const {copy, text, url, seed, projects, locale} = usePortfolio()
+  const {copy, text, url, seed, projects, locale, records} = usePortfolio()
   return <>
     <section className="shell hero">
       <div className="hero-intro">
         <p className="eyebrow hero-role">{copy.role}<span aria-hidden="true"> / </span><span className="edition">{editorial[locale].edition}</span></p>
         <h1>{text('HOME-01')}</h1>
         <p className="hero-title">{seed.professional_title || copy.title}</p>
-        <div className="hero-summary mosaic-edge"><p>{text('HOME-02')}</p></div>
+        <div className="hero-summary"><p>{text('HOME-02')}</p></div>
         <div className="hero-links">
           <div className="actions"><Action to={url('projects')}>{copy.viewWork}<span aria-hidden="true"> →</span></Action><Action quiet to={url('about')}>{copy.about}</Action></div>
           <SocialLinks/>
         </div>
       </div>
       <div className="hero-visual">
-        <img className="hero-medallion" src="/images/stitch-sun-emblem.png" alt="" width="80" height="80"/><div className="portrait-frame"><Portrait /><div className="portrait-caption"><span>KBTU</span><span>{copy.role.split('·')[1]?.trim()}</span></div></div>
+        <img className="hero-medallion" src="/images/stitch-sun-emblem.webp" alt="" width="80" height="80"/><div className="portrait-frame"><Portrait /><div className="portrait-caption"><span>KBTU</span><span>{copy.role.split('·')[1]?.trim()}</span></div></div>
       </div>
     </section>
     <section className="section section-rule"><div className="shell">
@@ -35,7 +35,7 @@ export function HomePage() {
     </div></section>
     <section className="shell section campus-preview">
       <div><p className="eyebrow">{seed.section_labels.activities}</p><h2>{copy.activityName}</h2><p>{text('ACT-01')}</p><Link className="text-link" to={url('university-life')}>{copy.activities}</Link></div>
-      <AchievementCard/>
+      <Photo item={records("activities")[0]?.media?.[0]} className="campus-photo"/>
     </section>
     <section className="cta-band section"><div className="shell section-head">
       <div><p className="eyebrow">{seed.section_labels.contact}</p><h2>{copy.contact}</h2><p>{copy.contactLead}</p></div>
@@ -49,13 +49,13 @@ export function AboutPage() {
   const interests = records('interests')
   return <>
     <PageHeading title={seed.section_labels.about} kicker={copy.role}/>
-    <section className="shell editorial-split section">
-      <div className="prose-stack">
-        <div><h2>{copy.story}</h2><p>{text('ABOUT-01')}</p></div>
+    <section className="shell section about-essay">
+      <article className="prose-stack"><h2>{copy.story}</h2><Paragraphs text={text('ABOUT-01')}/>
+        {interests.map(record => <Paragraphs key={record.id} text={record.text}/>)}
         <Link className="text-link" to={url('education')}>{seed.section_labels.education} →</Link>
-        {interests.length > 0 && <div><h2>{copy.interests}</h2>{interests.map(record => <p key={record.id}>{record.text}</p>)}</div>}
-      </div>
-      <Portrait />
+      </article>
+      <aside className="about-photographs"><Photo item={interests[0]?.media?.[0]}/><Photo item={interests[1]?.media?.[0]}/></aside>
+      <div className="museum-details">{interests[0]?.media?.slice(1).map(image => <Photo key={image.source} item={image}/>)}</div>
     </section>
   </>
 }
@@ -69,14 +69,15 @@ export function EducationPage() {
   const label = semester === null ? copy.moreCourses : copy.semesters + ' ' + semester
   return <>
     <PageHeading title={seed.section_labels.education} kicker={copy.role} />
-    <section className="shell section timeline">
+    <section className="shell section academic-layout"><div className="timeline">
       <h2>{copy.academic}</h2>
       <ol>
         <li><h3>{copy.highSchool}</h3><p>{text('EDU-02')} {text('EDU-03')}</p></li>
         <li><h3>{copy.university}</h3><p>{text('EDU-01')}</p></li>
         {records("education").filter(r=>!["EDU-01","EDU-02","EDU-03"].includes(r.id)).map(r=><li key={r.id}><p>{r.text}</p></li>)}
       </ol>
-      <div className="semester-picker">
+      </div><Photo item={records("education").find(r => r.id === "EDU-01")?.media?.[0]} className="education-photo"/></section>
+    <section className="shell section courses-section"><div className="semester-picker">
         <label htmlFor="semester">{copy.courses}</label>
         <select id="semester" value={semester ?? 'additional'} onChange={e => setParams({semester: e.target.value}, {replace: true})}>
           {[1,2,3,4,5].map(number => <option key={number} value={number}>{copy.semesters} {number}</option>)}
@@ -144,26 +145,33 @@ export function SkillsPage() {
 }
 
 export function ActivitiesPage() {
-  const {copy, seed, records} = usePortfolio()
+  const {copy, seed, records, locale} = usePortfolio()
+  const activities = records('activities')
+  const achievements = records('achievements')
   return <>
-    <PageHeading title={seed.section_labels.activities} kicker={copy.role} />
-    <section className="shell section editorial-split"><article className="prose-stack"><h2>{copy.activityName}</h2>{records("activities").map(r=><p key={r.id}>{r.text}</p>)}</article>
-      <Gallery items={[]} fallback />
+    <PageHeading title={seed.section_labels.activities} kicker={copy.role}/>
+    <section className="shell section university-story">
+      <div className="editorial-split"><article className="prose-stack"><p className="eyebrow">{editorial[locale].community}</p><h2>{copy.activityName}</h2>{activities.map(record => <Paragraphs key={record.id} text={record.text}/>)}</article>
+      <Photo item={activities[0]?.media?.[0]} className="university-group"/></div>
+      <div className="university-recognition editorial-split">
+        <Photo item={achievements[0]?.media?.[0]}/>
+        <article className="prose-stack"><p className="eyebrow">2026 · {copy.awards}</p><h2>{copy.award}</h2>{achievements.map(record => <Paragraphs key={record.id} text={record.text}/>)}</article>
+      </div>
+      <div className="university-context"><Photo item={activities[0]?.media?.[1]}/><p className="photo-note">{editorial[locale].communityNote}</p></div>
     </section>
   </>
 }
 
-export function AchievementsPage() {
-  const {copy, seed, records} = usePortfolio()
-  return <><PageHeading title={seed.section_labels.achievements} kicker={copy.role} /><section className="shell section"><AchievementCard />{records("achievements").filter(r=>r.id!=="ACH-01").map(r=><article key={r.id} className="award"><p>{r.text}</p></article>)}</section></>
-}
-
 export function FuturePage() {
-  const {copy, seed, records} = usePortfolio()
+  const {copy, seed, records, locale} = usePortfolio()
   const goals = records('future')
-  return <><PageHeading title={seed.section_labels.future} kicker={copy.role}/><section className="shell section">
-    {goals.length ? <ul className="course-list">{goals.map(goal => <li key={goal.id}>{goal.text}</li>)}</ul> : <Empty>{copy.plansEmpty}</Empty>}
-  </section></>
+  return <><PageHeading title={seed.section_labels.future} kicker={copy.role}/>
+    {goals.map(goal => <section key={goal.id} className="shell section future-essay">
+      <article className="prose-stack"><h2>{goal.title}</h2><Paragraphs text={goal.text}/></article>
+      <div className="future-photographs">{goal.media?.map(image => <Photo key={image.source} item={image}/>)}</div>
+      {!!goal.media?.length && <p className="photo-note">{editorial[locale].futureNote}</p>}
+    </section>)}
+  </>
 }
 
 export function PrivacyPage() {

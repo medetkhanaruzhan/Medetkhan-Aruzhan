@@ -20,6 +20,8 @@ test('public pages, locale/theme, semester and honest contact', async ({page}) =
   await page.reload()
   await expect(page.locator('html')).toHaveAttribute('data-theme','dark')
   await page.goto('/en/contact')
+  await expect(page.locator('main a[href$="/privacy"],main a[href$="/future-plans"]')).toHaveCount(0)
+  await expect(page.locator('footer a[href="/en/privacy"]')).toBeVisible()
   await page.getByRole('button',{name:'Send message'}).click()
   await expect(page.locator('[aria-invalid=true]')).toHaveCount(4)
   for (const [name,value] of Object.entries({name:'Test',email:'test@example.com',subject:'Question',message:'This is a valid test message.'})) await page.locator('[name='+name+']').fill(value)

@@ -387,3 +387,66 @@ textarea {resize:vertical}
  .header-inner {width:calc(100% - 1.5rem)}.header-controls {gap:.25rem}.language-switch button {min-width:28px;padding-inline:.25rem}
  .hero-links .social-links {margin-left:0}.site-footer nav {flex-wrap:wrap}
 }
+
+/* Final personal-photo composition: retain the botanical source artwork. */
+.hero {grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);padding-block:3.5rem 4.5rem}
+.hero h1 {font-size:clamp(4.2rem,6.8vw,7rem);font-weight:500;line-height:.97;letter-spacing:-.035em;max-width:9ch}
+.hero-visual {max-width:460px}
+.hero-summary {padding:0;border:0;background:none;max-width:48ch;overflow:visible;margin-top:1.7rem}
+[data-theme=dark] .hero-summary {background:none}
+.hero-summary p {font-size:1.05rem;line-height:1.85}
+.hero .portrait-image {aspect-ratio:3/4}
+.hero-links {margin-top:2rem}
+.editorial-photo img {width:100%;height:auto;background:var(--surface)}
+.editorial-photo figcaption {font-family:var(--mono);font-size:.68rem;line-height:1.65;color:var(--muted);margin-top:.8rem;max-width:65ch}
+.editorial-photo {min-width:0}
+.campus-photo img {aspect-ratio:4/3;object-position:center 65%}
+.page-heading {padding-top:clamp(2.75rem,5vw,5rem);padding-bottom:1.25rem;border-bottom:var(--border)}
+.page-heading h1 {font-size:clamp(3.4rem,6vw,5.5rem);line-height:1}
+.page-heading+.section {padding-top:3rem}
+.prose-stack p {line-height:1.95;max-width:62ch}
+.prose-stack h2 {max-width:18ch}
+.academic-layout {display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.6fr);gap:var(--space);align-items:center}
+.academic-layout .timeline>ol {grid-template-columns:1fr}
+.education-photo {max-width:300px;justify-self:end}
+.courses-section {padding-top:0}
+.university-story .editorial-split {grid-template-columns:1fr 1.1fr;align-items:center}
+.university-recognition {margin-block:5rem;padding-block:3rem;border-block:var(--border)}
+.university-context {display:grid;grid-template-columns:minmax(0,.5fr) minmax(0,1fr);gap:var(--space);align-items:center;max-width:850px;margin-inline:auto}
+.university-context img {max-height:540px;object-fit:contain}
+.photo-note {font-family:var(--serif);font-style:italic;font-size:clamp(1.3rem,2vw,1.8rem);line-height:1.6;color:var(--muted);max-width:45ch}
+.future-essay>article {max-width:760px;margin-inline:auto}
+.future-photographs {display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:var(--space);max-width:960px;margin:3.5rem auto 2rem}
+.future-photographs figure:last-child {margin-top:6rem}
+.future-photographs img {max-height:650px;object-fit:cover}
+.future-essay>.photo-note {margin-inline:auto;text-align:center}
+.privacy-copy {max-width:850px;font-size:1.08rem;line-height:2}
+@media(min-width:1600px) {.hero h1 {font-size:7rem}.hero {padding-block:3.5rem 4.5rem}}
+@media(max-width:1150px) {.hero h1 {font-size:clamp(3.5rem,7vw,5.5rem)}.hero {gap:2rem}.hero-visual {max-width:390px}}
+@media(max-width:700px) {
+ .hero {display:flex;padding-block:2.5rem 3rem;gap:1.6rem}.hero h1 {font-size:clamp(3.7rem,13vw,5.5rem);max-width:10ch}
+ .hero-visual {width:88%;max-width:390px;margin-top:.5rem}.hero-summary p {font-size:1rem}
+ .hero .portrait-image {aspect-ratio:3/4}.hero-links {margin-top:1.5rem}
+ .page-heading h1 {font-size:clamp(3rem,12vw,4.5rem)}
+ .academic-layout,.university-story .editorial-split,.university-context {grid-template-columns:1fr;gap:2rem}
+ .education-photo {justify-self:start;width:65%;max-width:280px}
+ .university-recognition {margin-block:3rem;padding-block:2.5rem}.university-recognition .editorial-photo {order:2}
+ .university-context .editorial-photo {max-width:300px;margin-inline:auto}
+ .future-photographs {gap:1rem;margin-top:2.5rem}.future-photographs figure:last-child {margin-top:3rem}
+ .editorial-photo figcaption {font-size:.65rem}
+}
+.about-essay {display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.9fr);gap:3rem var(--space);align-items:start}
+.about-photographs {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:1.25rem}
+.about-photographs figure:last-child {margin-top:7rem}
+.about-photographs img {aspect-ratio:3/4;object-fit:cover}
+.museum-details {grid-column:1/-1;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;border-top:var(--border);padding-top:2.5rem;align-items:start}
+.museum-details img {height:260px;object-fit:contain}
+.public-site .project-card {box-shadow:none;border-radius:0;background:none;border-width:0 0 1px}
+.public-site .project-card-copy {padding-inline:.2rem}
+.public-site .project-art {border-radius:1px}
+.contact-layout {grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.contact-layout aside {border-left:3px solid var(--blush);padding-left:1.5rem;position:sticky;top:8rem}
+@media(max-width:900px) {.about-essay {grid-template-columns:1fr}.about-photographs {max-width:640px}.museum-details img {height:220px}}
+@media(max-width:700px) {.about-essay {gap:2rem}.about-photographs figure:last-child {margin-top:3rem}.museum-details {gap:1rem;padding-top:2rem}.museum-details img {height:160px}.contact-layout {grid-template-columns:1fr}.contact-layout aside {position:static}}
+.museum-details {grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr)}
+.editorial-photo figcaption {overflow-wrap:anywhere;hyphens:auto}
