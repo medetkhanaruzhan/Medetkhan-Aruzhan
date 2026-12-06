@@ -97,3 +97,18 @@ cd backend
 ```
 
 Run it after migrations and the reviewed GitHub import. It preserves later custom CMS edits and publication choices; repeat runs change zero records. School information is shown only on Education. Missing portraits retain the source design’s botanical placeholder. `scripts/prepare_e2e.py` now prepares owner updates and the catalog automatically on isolated local test databases. Actual results and asset provenance are in [docs/19-stitch-fidelity-correction.md](docs/19-stitch-fidelity-correction.md).
+
+## Final personal-content refinement
+
+The current audit, changes, photo inventory, tests and submission limits are consolidated in [docs/final-refinement.md](docs/final-refinement.md). Main navigation has seven destinations; activities and achievements share University Life, while their admin management stays separate. Plans and Privacy are footer-only. About contains the confirmed interests/languages, and Home uses the owner's selected IMG_8581 portrait.
+
+After the existing reviewed seed/catalog/owner-update commands, explicitly import the new approved prose, policies and twelve photographs:
+
+```sh
+cd backend
+.venv/bin/flask --app wsgi apply-final-refinement
+```
+
+Re-running preserves CMS edits/drafts and changes zero. No migration is needed. Manage the new interest/future records under Admin Profile; edit image alternatives/captions/review metadata under Settings and assign media in the content editor. Files are reviewed static references, not an upload service. The private Choice QR badge and duplicate group image are excluded. E2E preparation includes this importer automatically.
+
+Latest local verification: 37 Pytest, 3 Vitest, 7 Chrome Playwright tests, TypeScript, ESLint, migration check and production build passed. Public axe scans cover 88 combinations with zero tagged WCAG A/AA violations; independent/manual review, fluent admin localization, hosted performance/TLS/Neon and submission PDFs/demo remain outstanding. No deployment has occurred.

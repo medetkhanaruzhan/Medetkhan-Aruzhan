@@ -49,3 +49,16 @@ Requirement IDs and business behavior are retained. FR-18, FR-21, FR-29 and FR-3
 FR-01–15 public content/routes/localization/themes now consume the database snapshot through PortfolioProvider. FR-16/17 contact persistence, validation and spam controls are implemented. FR-18–21 administrator login, protection, logout and password change are implemented with revocation. FR-22–27 CMS CRUD, profile, education/subjects and four-language editing/publication gates are implemented. FR-28 private inbox management and FR-29 PostgreSQL/SQLAlchemy persistence are implemented. FR-30/31 session expiry and persistent failure throttles and FR-32 safe API errors are implemented.
 
 Evidence includes 32 PostgreSQL Pytest cases and full-stack Playwright CRUD/public-refresh/contact/inbox/logout workflows in docs/16-implementation-verification.md. These results cover implementation behavior locally. All 42 AC are not declared passed: performance, complete fluent admin UI localization, independent-person review, backup restore and deployed-site/TLS checks remain pending. No requirement IDs were reassigned.
+
+## Final refinement coverage — 2026-12-06
+
+| IDs retained | Current implementation / actual evidence |
+| --- | --- |
+| FR-01/02/03/07/10, FR-26/27 | Home portrait, preserved biography + integrated interests, Education facade and prose plans use approved CMS records/media; final_refinement importer and PostgreSQL regression tests |
+| FR-08/09/15/25 | University Life combines existing text/event media; three legacy route aliases redirect; seven-link desktop/mobile menus; separate activities/achievements admin CRUD verified |
+| FR-05/06/11/13/14 | Existing 20-project catalog, 15 personal skills and 3 socials preserved; project filtering/links/details, semester query, four locales and both themes verified in Playwright |
+| FR-12/16–21/28–32 | Policy updated for actual collection/inbox/preferences; existing secure contact/admin behavior regression passed; media PUT requires session, CSRF and complete approved alt translations |
+| NFR-02/03/04/05 | 216 final page/locale/theme/width combinations; 88 axe public surfaces + login with zero tagged violations; keyboard/reflow checks and real final screenshots. Independent/manual full audit remains pending |
+| NFR-01/10/11, AC-31/40/41 | Font/image delivery improved, but hosted performance/TLS/Neon NOT VERIFIED; public four-locale copy implemented, owner/native-speaker review and admin chrome localization remain pending |
+
+Latest: 37 Pytest, 3 Vitest, 7 Playwright, TypeScript/ESLint/build and migration check passed locally. Concrete commands, failures/corrections and submission limitations are consolidated in [final-refinement.md](final-refinement.md). Historical planned mappings above are retained as evidence, not current pass declarations.

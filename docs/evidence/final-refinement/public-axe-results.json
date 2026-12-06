@@ -1,0 +1,794 @@
+[
+  {
+    "locale": "en",
+    "theme": "light",
+    "route": "",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "light",
+    "route": "/about",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "light",
+    "route": "/education",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "light",
+    "route": "/projects",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "light",
+    "route": "/projects/scrawl",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "light",
+    "route": "/skills",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "light",
+    "route": "/university-life",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "light",
+    "route": "/future-plans",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "light",
+    "route": "/contact",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "light",
+    "route": "/privacy",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "light",
+    "route": "/unknown-page",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "dark",
+    "route": "",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "dark",
+    "route": "/about",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "dark",
+    "route": "/education",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "dark",
+    "route": "/projects",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "dark",
+    "route": "/projects/scrawl",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "dark",
+    "route": "/skills",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "dark",
+    "route": "/university-life",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "dark",
+    "route": "/future-plans",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "dark",
+    "route": "/contact",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "dark",
+    "route": "/privacy",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "en",
+    "theme": "dark",
+    "route": "/unknown-page",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "light",
+    "route": "",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "light",
+    "route": "/about",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "light",
+    "route": "/education",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "light",
+    "route": "/projects",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "light",
+    "route": "/projects/scrawl",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "light",
+    "route": "/skills",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "light",
+    "route": "/university-life",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "light",
+    "route": "/future-plans",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "light",
+    "route": "/contact",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "light",
+    "route": "/privacy",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "light",
+    "route": "/unknown-page",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "dark",
+    "route": "",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "dark",
+    "route": "/about",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "dark",
+    "route": "/education",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "dark",
+    "route": "/projects",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "dark",
+    "route": "/projects/scrawl",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "dark",
+    "route": "/skills",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "dark",
+    "route": "/university-life",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "dark",
+    "route": "/future-plans",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "dark",
+    "route": "/contact",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "dark",
+    "route": "/privacy",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "kk",
+    "theme": "dark",
+    "route": "/unknown-page",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "light",
+    "route": "",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "light",
+    "route": "/about",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "light",
+    "route": "/education",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "light",
+    "route": "/projects",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "light",
+    "route": "/projects/scrawl",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "light",
+    "route": "/skills",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "light",
+    "route": "/university-life",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "light",
+    "route": "/future-plans",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "light",
+    "route": "/contact",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "light",
+    "route": "/privacy",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "light",
+    "route": "/unknown-page",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "dark",
+    "route": "",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "dark",
+    "route": "/about",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "dark",
+    "route": "/education",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "dark",
+    "route": "/projects",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "dark",
+    "route": "/projects/scrawl",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "dark",
+    "route": "/skills",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "dark",
+    "route": "/university-life",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "dark",
+    "route": "/future-plans",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "dark",
+    "route": "/contact",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "dark",
+    "route": "/privacy",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "ru",
+    "theme": "dark",
+    "route": "/unknown-page",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "light",
+    "route": "",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "light",
+    "route": "/about",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "light",
+    "route": "/education",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "light",
+    "route": "/projects",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "light",
+    "route": "/projects/scrawl",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "light",
+    "route": "/skills",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "light",
+    "route": "/university-life",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "light",
+    "route": "/future-plans",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "light",
+    "route": "/contact",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "light",
+    "route": "/privacy",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "light",
+    "route": "/unknown-page",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "dark",
+    "route": "",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "dark",
+    "route": "/about",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "dark",
+    "route": "/education",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "dark",
+    "route": "/projects",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "dark",
+    "route": "/projects/scrawl",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "dark",
+    "route": "/skills",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "dark",
+    "route": "/university-life",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "dark",
+    "route": "/future-plans",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "dark",
+    "route": "/contact",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "dark",
+    "route": "/privacy",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "locale": "nl",
+    "theme": "dark",
+    "route": "/unknown-page",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  }
+]
