@@ -1,0 +1,852 @@
+{
+  "reviewed_at": "2026-12-06",
+  "profile_url": "https://github.com/medetkhanaruzhan",
+  "projects": [
+    {
+      "slug": "smart-campus",
+      "repository": "smart-campus-practice",
+      "title": "Smart Campus",
+      "category": "Web applications",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Vitest"
+      ],
+      "source_url": "https://github.com/medetkhanaruzhan/smart-campus-practice",
+      "status": "published",
+      "translations": {
+        "en": {
+          "title": "Smart Campus",
+          "summary": "A study-room availability checker with room filters, time-slot validation and clear booking explanations.",
+          "body": "A study-room availability checker with room filters, time-slot validation and clear booking explanations. An academic React application using fictional rooms and schedules. The explanation adapter is simulated; availability is determined by deterministic rules in the browser.",
+          "contribution": "Repository maintainer, feature author and test reviewer, as documented in the project README."
+        },
+        "kk": {
+          "title": "Smart Campus",
+          "summary": "Аудитория сүзгілері, уақыт аралығын тексеру және бронь нәтижесін түсіндіру мүмкіндігі бар оқу бөлмелерінің қолжетімділігін тексеру құралы.",
+          "body": "Аудитория сүзгілері, уақыт аралығын тексеру және бронь нәтижесін түсіндіру мүмкіндігі бар оқу бөлмелерінің қолжетімділігін тексеру құралы. Жалған бөлмелер мен кестелерді қолданатын оқу React қосымшасы. Түсіндіру адаптері симуляцияланған, ал қолжетімділік браузердегі нақты ережелермен анықталады.",
+          "contribution": "Жобаның README құжатында көрсетілгендей, репозиторийді жүргізу, функцияларды әзірлеу және тесттерді шолу."
+        },
+        "ru": {
+          "title": "Smart Campus",
+          "summary": "Проверка доступности учебных аудиторий: фильтры помещений, валидация времени и объяснение результата бронирования.",
+          "body": "Проверка доступности учебных аудиторий: фильтры помещений, валидация времени и объяснение результата бронирования. Учебное React-приложение с вымышленными аудиториями и расписаниями. Адаптер объяснений имитируется, а доступность определяется детерминированными правилами в браузере.",
+          "contribution": "В README проекта указана роль: поддержка репозитория, разработка функций и ревью тестов."
+        },
+        "nl": {
+          "title": "Smart Campus",
+          "summary": "Een beschikbaarheidschecker voor studieruimtes met filters, tijdslotvalidatie en uitleg bij het resultaat.",
+          "body": "Een beschikbaarheidschecker voor studieruimtes met filters, tijdslotvalidatie en uitleg bij het resultaat. Een academische React-app met fictieve ruimtes en roosters. De uitlegadapter is gesimuleerd; vaste regels in de browser bepalen de beschikbaarheid.",
+          "contribution": "Volgens de project-README: repositorybeheer, functieontwikkeling en testreview."
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/smart-campus-practice/blob/main/README.md",
+        "https://github.com/medetkhanaruzhan/smart-campus-practice/blob/main/src/App.tsx",
+        "https://github.com/medetkhanaruzhan/smart-campus-practice/blob/main/package.json"
+      ]
+    },
+    {
+      "slug": "proposal-ai",
+      "repository": "Cloud-computing-for-BigData",
+      "title": "ProposalAI",
+      "category": "Python & data",
+      "technologies": [
+        "Python",
+        "Streamlit"
+      ],
+      "source_url": "https://github.com/medetkhanaruzhan/Cloud-computing-for-BigData",
+      "status": "published",
+      "translations": {
+        "en": {
+          "title": "ProposalAI",
+          "summary": "A Streamlit tool that assembles technical proposals for CCTV, networks, POS and IT infrastructure.",
+          "body": "A Streamlit tool that assembles technical proposals for CCTV, networks, POS and IT infrastructure. The SIS 4 prototype combines bill-of-material calculators, cost/risk scoring and a rule-based executive summary. Its documented demo runs locally without external model API keys.",
+          "contribution": ""
+        },
+        "kk": {
+          "title": "ProposalAI",
+          "summary": "Бейнебақылау, желілер, POS және АТ инфрақұрылымы үшін техникалық ұсыныстар құрастыратын Streamlit құралы.",
+          "body": "Бейнебақылау, желілер, POS және АТ инфрақұрылымы үшін техникалық ұсыныстар құрастыратын Streamlit құралы. SIS 4 прототипі жабдық тізімін есептеуді, құн мен тәуекелді бағалауды және ережелерге негізделген қорытындыны біріктіреді. Құжатталған демо сыртқы модель API кілттерінсіз жергілікті іске қосылады.",
+          "contribution": ""
+        },
+        "ru": {
+          "title": "ProposalAI",
+          "summary": "Streamlit-инструмент для составления технических предложений по видеонаблюдению, сетям, POS и ИТ-инфраструктуре.",
+          "body": "Streamlit-инструмент для составления технических предложений по видеонаблюдению, сетям, POS и ИТ-инфраструктуре. Прототип SIS 4 объединяет расчёт состава оборудования, оценку стоимости и рисков и резюме на основе правил. Документированная демоверсия запускается локально без API-ключей внешних моделей.",
+          "contribution": ""
+        },
+        "nl": {
+          "title": "ProposalAI",
+          "summary": "Een Streamlit-tool die technische voorstellen voor camerabewaking, netwerken, kassasystemen en IT-infrastructuur samenstelt.",
+          "body": "Een Streamlit-tool die technische voorstellen voor camerabewaking, netwerken, kassasystemen en IT-infrastructuur samenstelt. Het SIS 4-prototype combineert materiaallijsten, kosten- en risicoscores en een samenvatting op basis van regels. De beschreven demo draait lokaal zonder API-sleutels voor externe modellen.",
+          "contribution": ""
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/Cloud-computing-for-BigData/blob/main/SIS%204/README.md",
+        "https://github.com/medetkhanaruzhan/Cloud-computing-for-BigData/blob/main/SIS%204/requirements.txt"
+      ]
+    },
+    {
+      "slug": "personal-portfolio",
+      "repository": "Medetkhan-Aruzhan",
+      "title": "Personal Portfolio",
+      "category": "Full-stack",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Flask",
+        "PostgreSQL"
+      ],
+      "source_url": "https://github.com/medetkhanaruzhan/Medetkhan-Aruzhan",
+      "status": "published",
+      "translations": {
+        "en": {
+          "title": "Personal Portfolio",
+          "summary": "A four-language portfolio with an editorial interface and a database-backed content management system.",
+          "body": "A four-language portfolio with an editorial interface and a database-backed content management system. Built incrementally for Software Engineering TSIS #01. It includes protected administrator editing, a contact inbox, theme switching and automated local verification. Production deployment is pending.",
+          "contribution": "Portfolio owner, with AI-assisted implementation and engineering review documented in the repository."
+        },
+        "kk": {
+          "title": "Personal Portfolio",
+          "summary": "Редакциялық интерфейсі және дерекқорға негізделген мазмұнды басқару жүйесі бар төрттілді портфолио.",
+          "body": "Редакциялық интерфейсі және дерекқорға негізделген мазмұнды басқару жүйесі бар төрттілді портфолио. Software Engineering TSIS #01 үшін кезең-кезеңімен әзірленген. Қорғалған әкімші редакторы, хабарламалар жәшігі, тақырып ауыстыру және жергілікті автоматтандырылған тексерулер бар. Production жариялау әлі орындалмаған.",
+          "contribution": "Репозиторийде құжатталған AI көмегімен әзірлеу және инженерлік шолумен жасалған портфолио иесі."
+        },
+        "ru": {
+          "title": "Personal Portfolio",
+          "summary": "Портфолио на четырёх языках с редакционным интерфейсом и системой управления контентом на PostgreSQL.",
+          "body": "Портфолио на четырёх языках с редакционным интерфейсом и системой управления контентом на PostgreSQL. Разработано поэтапно для Software Engineering TSIS #01. Реализованы защищённая админка, inbox, переключение темы и автоматизированная локальная проверка. Production-развёртывание ещё предстоит.",
+          "contribution": "Владелица портфолио; AI-assisted разработка и инженерные проверки зафиксированы в репозитории."
+        },
+        "nl": {
+          "title": "Personal Portfolio",
+          "summary": "Een viertalig portfolio met een redactionele vormgeving en een databaseregelde contentbeheeromgeving.",
+          "body": "Een viertalig portfolio met een redactionele vormgeving en een databaseregelde contentbeheeromgeving. Stapsgewijs ontwikkeld voor Software Engineering TSIS #01, met beveiligd beheer, een berichteninbox, themawisseling en geautomatiseerde lokale controles. Productiedeployment staat nog open.",
+          "contribution": "Portfolio-eigenaar; AI-ondersteunde implementatie en technische controle zijn vastgelegd in de repository."
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/Medetkhan-Aruzhan"
+      ]
+    },
+    {
+      "slug": "web-development-labs",
+      "repository": "Web-Dev",
+      "title": "Web Development Labs",
+      "category": "Coursework",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "TypeScript",
+        "Angular",
+        "Django"
+      ],
+      "source_url": "https://github.com/medetkhanaruzhan/Web-Dev",
+      "status": "published",
+      "translations": {
+        "en": {
+          "title": "Web Development Labs",
+          "summary": "A collection of web-development labs, from HTML and CSS exercises to Angular applications and Django dependencies.",
+          "body": "A collection of web-development labs, from HTML and CSS exercises to Angular applications and Django dependencies. The repository contains multiple academic exercises, including an online-store frontend. It is presented as a learning collection rather than a deployed commercial product.",
+          "contribution": ""
+        },
+        "kk": {
+          "title": "Web Development Labs",
+          "summary": "HTML және CSS жаттығуларынан Angular қосымшалары мен Django тәуелділіктеріне дейінгі веб-әзірлеу зертханалық жұмыстарының жинағы.",
+          "body": "HTML және CSS жаттығуларынан Angular қосымшалары мен Django тәуелділіктеріне дейінгі веб-әзірлеу зертханалық жұмыстарының жинағы. Репозиторийде интернет-дүкен фронтендін қоса алғанда бірнеше оқу жаттығуы бар. Бұл — жарияланған коммерциялық өнім емес, оқу жұмыстарының жинағы.",
+          "contribution": ""
+        },
+        "ru": {
+          "title": "Web Development Labs",
+          "summary": "Коллекция лабораторных по веб-разработке: HTML/CSS, Angular-приложения и работы с зависимостями Django.",
+          "body": "Коллекция лабораторных по веб-разработке: HTML/CSS, Angular-приложения и работы с зависимостями Django. В репозитории несколько учебных работ, включая фронтенд интернет-магазина. Это учебная коллекция; публичный коммерческий запуск не заявляется.",
+          "contribution": ""
+        },
+        "nl": {
+          "title": "Web Development Labs",
+          "summary": "Een verzameling webontwikkelingslabs, van HTML/CSS-oefeningen tot Angular-apps en werk met Django-afhankelijkheden.",
+          "body": "Een verzameling webontwikkelingslabs, van HTML/CSS-oefeningen tot Angular-apps en werk met Django-afhankelijkheden. De repository bevat meerdere studieopdrachten, waaronder een webwinkelfrontend. Het wordt als leermateriaal gepresenteerd; een commerciële lancering wordt niet geclaimd.",
+          "contribution": ""
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/Web-Dev/blob/main/lab5/online-store/package.json",
+        "https://github.com/medetkhanaruzhan/Web-Dev/blob/main/lab10/requirements.txt"
+      ]
+    },
+    {
+      "slug": "java-oop",
+      "repository": "OOP",
+      "title": "Object-Oriented Java",
+      "category": "Coursework",
+      "technologies": [
+        "Java"
+      ],
+      "source_url": "https://github.com/medetkhanaruzhan/OOP",
+      "status": "published",
+      "translations": {
+        "en": {
+          "title": "Object-Oriented Java",
+          "summary": "Java exercises exploring classes, inheritance and interfaces.",
+          "body": "Java exercises exploring classes, inheritance and interfaces. Source examples include Animal/Cat, Person/Student/Staff and restaurant-related classes. These are academic exercises; no production application or proficiency level is claimed.",
+          "contribution": ""
+        },
+        "kk": {
+          "title": "Object-Oriented Java",
+          "summary": "Кластарды, мұрагерлікті және интерфейстерді зерттейтін Java жаттығулары.",
+          "body": "Кластарды, мұрагерлікті және интерфейстерді зерттейтін Java жаттығулары. Мысалдарда Animal/Cat, Person/Student/Staff және мейрамханаға қатысты кластар бар. Бұлар — оқу жаттығулары, production қосымша немесе біліктілік деңгейі мәлімделмейді.",
+          "contribution": ""
+        },
+        "ru": {
+          "title": "Object-Oriented Java",
+          "summary": "Упражнения на Java по классам, наследованию и интерфейсам.",
+          "body": "Упражнения на Java по классам, наследованию и интерфейсам. В исходниках есть Animal/Cat, Person/Student/Staff и классы для ресторанного примера. Это учебные задания без заявления о production-приложении или уровне владения.",
+          "contribution": ""
+        },
+        "nl": {
+          "title": "Object-Oriented Java",
+          "summary": "Java-oefeningen rond klassen, overerving en interfaces.",
+          "body": "Java-oefeningen rond klassen, overerving en interfaces. Voorbeelden bevatten Animal/Cat, Person/Student/Staff en restaurantklassen. Het gaat om studieoefeningen; een productietoepassing of vaardigheidsniveau wordt niet geclaimd.",
+          "contribution": ""
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/OOP/blob/main/week05/src/problem1/Animal.java",
+        "https://github.com/medetkhanaruzhan/OOP/blob/main/src/week10/CanHavePizza.java"
+      ]
+    },
+    {
+      "slug": "python-practice",
+      "repository": "PP2",
+      "title": "Python Practice",
+      "category": "Coursework",
+      "technologies": [
+        "Python"
+      ],
+      "source_url": "https://github.com/medetkhanaruzhan/PP2",
+      "status": "published",
+      "translations": {
+        "en": {
+          "title": "Python Practice",
+          "summary": "Programming exercises covering Python collections, functions, files and small interactive programs.",
+          "body": "Programming exercises covering Python collections, functions, files and small interactive programs. The repository groups work by laboratory assignment. Only the source collection is linked; bundled music and other third-party media are not copied into this portfolio.",
+          "contribution": ""
+        },
+        "kk": {
+          "title": "Python Practice",
+          "summary": "Python коллекциялары, функциялар, файлдар және шағын интерактивті бағдарламалар бойынша жаттығулар.",
+          "body": "Python коллекциялары, функциялар, файлдар және шағын интерактивті бағдарламалар бойынша жаттығулар. Жұмыстар зертханалық тапсырмалар бойынша топтастырылған. Тек бастапқы кодқа сілтеме берілген; репозиторийдегі музыка мен үшінші тарап медиасы портфолиоға көшірілмейді.",
+          "contribution": ""
+        },
+        "ru": {
+          "title": "Python Practice",
+          "summary": "Практика Python: коллекции, функции, файлы и небольшие интерактивные программы.",
+          "body": "Практика Python: коллекции, функции, файлы и небольшие интерактивные программы. Работы сгруппированы по лабораторным. Добавлена ссылка на исходники; музыка и другие сторонние медиа из репозитория в портфолио не копируются.",
+          "contribution": ""
+        },
+        "nl": {
+          "title": "Python Practice",
+          "summary": "Python-oefeningen met collecties, functies, bestanden en kleine interactieve programma’s.",
+          "body": "Python-oefeningen met collecties, functies, bestanden en kleine interactieve programma’s. Het werk is per practicum gegroepeerd. Alleen de broncode wordt gelinkt; meegeleverde muziek en andere media van derden worden niet naar dit portfolio gekopieerd.",
+          "contribution": ""
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/PP2/blob/main/Lab02/dictionaries.py",
+        "https://github.com/medetkhanaruzhan/PP2/blob/main/Lab04/generators/a.py"
+      ]
+    },
+    {
+      "slug": "scrawl",
+      "repository": "Scrawl",
+      "title": "Scrawl",
+      "category": "Full-stack",
+      "technologies": [
+        "Python",
+        "Django",
+        "Django REST Framework",
+        "Angular",
+        "TypeScript"
+      ],
+      "status": "published",
+      "source_url": "https://github.com/medetkhanaruzhan/Scrawl",
+      "translations": {
+        "en": {
+          "title": "Scrawl",
+          "summary": "A team-built campus discussion platform for the KBTU community, with posts, comments and user profiles.",
+          "body": "A team-built campus discussion platform for the KBTU community, with posts, comments and user profiles.",
+          "contribution": "Backend development (confirmed by the portfolio owner)."
+        },
+        "kk": {
+          "title": "Scrawl",
+          "summary": "ҚБТУ қауымдастығына арналған жазбалар, пікірлер және пайдаланушы профильдері бар командалық платформа.",
+          "body": "ҚБТУ қауымдастығына арналған жазбалар, пікірлер және пайдаланушы профильдері бар командалық платформа.",
+          "contribution": "Бэкенд әзірлеу (портфолио иесі растаған)."
+        },
+        "ru": {
+          "title": "Scrawl",
+          "summary": "Командная платформа для сообщества КБТУ: публикации, комментарии и профили пользователей.",
+          "body": "Командная платформа для сообщества КБТУ: публикации, комментарии и профили пользователей.",
+          "contribution": "Разработка бэкенда — роль подтверждена владелицей портфолио."
+        },
+        "nl": {
+          "title": "Scrawl",
+          "summary": "Een teamproject voor de KBTU-gemeenschap met berichten, reacties en gebruikersprofielen.",
+          "body": "Een teamproject voor de KBTU-gemeenschap met berichten, reacties en gebruikersprofielen.",
+          "contribution": "Backendontwikkeling, bevestigd door de portfolio-eigenaar."
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/Scrawl"
+      ]
+    },
+    {
+      "slug": "student-marketplace",
+      "repository": "Student-Marketplace",
+      "title": "Student Marketplace",
+      "category": "Full-stack",
+      "technologies": [
+        "Python",
+        "PostgreSQL",
+        "HTML",
+        "CSS"
+      ],
+      "status": "published",
+      "source_url": "https://github.com/medetkhanaruzhan/Student-Marketplace",
+      "translations": {
+        "en": {
+          "title": "Student Marketplace",
+          "summary": "A student marketplace with listings, search, category filters and transaction-backed purchases.",
+          "body": "A student marketplace with listings, search, category filters and transaction-backed purchases. The linked repository is a team fork. Its public main branch documents the marketplace and database features; the additional contribution above is owner-reported.",
+          "contribution": "My work covered RBAC, frontend, authentication, authorization and messaging, as confirmed for this portfolio."
+        },
+        "kk": {
+          "title": "Student Marketplace",
+          "summary": "Тауарлар, іздеу, санат сүзгілері және транзакциялық сатып алулары бар студенттік маркетплейс.",
+          "body": "Тауарлар, іздеу, санат сүзгілері және транзакциялық сатып алулары бар студенттік маркетплейс. Сілтемедегі репозиторий — командалық fork. Ашық main тармағы маркетплейс пен дерекқор мүмкіндіктерін сипаттайды; жоғарыдағы қосымша үлес иесінің мәліметіне негізделген.",
+          "contribution": "Портфолио үшін расталған үлесім — RBAC, фронтенд, аутентификация, авторизация және хабар алмасу."
+        },
+        "ru": {
+          "title": "Student Marketplace",
+          "summary": "Студенческий маркетплейс с объявлениями, поиском, категориями и покупками в транзакциях БД.",
+          "body": "Студенческий маркетплейс с объявлениями, поиском, категориями и покупками в транзакциях БД. Ссылка ведёт на fork командного проекта. Публичная main-ветка описывает маркетплейс и БД; дополнительные направления личного вклада указаны со слов владелицы.",
+          "contribution": "Мой вклад — RBAC, фронтенд, аутентификация, авторизация и обмен сообщениями; роль подтверждена для портфолио."
+        },
+        "nl": {
+          "title": "Student Marketplace",
+          "summary": "Een studentenmarktplaats met advertenties, zoeken, categoriefilters en transactionele aankopen.",
+          "body": "Een studentenmarktplaats met advertenties, zoeken, categoriefilters en transactionele aankopen. De link verwijst naar een fork van het teamproject. De publieke main-branch beschrijft marktplaats- en databasefuncties; de extra persoonlijke bijdrage is door de eigenaar opgegeven.",
+          "contribution": "Mijn bijdrage omvatte RBAC, frontend, authenticatie, autorisatie en berichten, bevestigd voor dit portfolio."
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/Student-Marketplace"
+      ]
+    },
+    {
+      "slug": "cfo-cost-estimator",
+      "repository": "Cloud-computing-for-BigData",
+      "title": "CFO Bot",
+      "category": "Cloud tools",
+      "technologies": [
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "status": "published",
+      "source_url": "https://github.com/medetkhanaruzhan/Cloud-computing-for-BigData/tree/main/CFO-bot",
+      "translations": {
+        "en": {
+          "title": "CFO Bot",
+          "summary": "A browser-based cloud-cost calculator with itemized estimates and a configurable contingency.",
+          "body": "A browser-based cloud-cost calculator with itemized estimates and a configurable contingency. Uses the project's fixed example rates, not verified current provider pricing. No live deployment is asserted here.",
+          "contribution": ""
+        },
+        "kk": {
+          "title": "CFO Bot",
+          "summary": "Шығындарды жеке есептеп, резерв пайызын реттеуге мүмкіндік беретін браузерлік бұлт шығыны калькуляторы.",
+          "body": "Шығындарды жеке есептеп, резерв пайызын реттеуге мүмкіндік беретін браузерлік бұлт шығыны калькуляторы. Жобаның бекітілген мысал тарифтерін пайдаланады; провайдердің ағымдағы бағалары тексерілмеген. Live-жариялау мәлімделмейді.",
+          "contribution": ""
+        },
+        "ru": {
+          "title": "CFO Bot",
+          "summary": "Браузерный калькулятор облачных затрат с детализацией и настраиваемым резервом.",
+          "body": "Браузерный калькулятор облачных затрат с детализацией и настраиваемым резервом. Использует заданные в проекте примерные тарифы, а не проверенные актуальные цены провайдеров. Live-развёртывание здесь не заявляется.",
+          "contribution": ""
+        },
+        "nl": {
+          "title": "CFO Bot",
+          "summary": "Een browsercalculator voor cloudkosten met een uitsplitsing en instelbare reserve.",
+          "body": "Een browsercalculator voor cloudkosten met een uitsplitsing en instelbare reserve. Gebruikt vaste voorbeeldtarieven uit het project, geen geverifieerde actuele providerprijzen. Een live deployment wordt hier niet geclaimd.",
+          "contribution": ""
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/Cloud-computing-for-BigData/tree/main/CFO-bot"
+      ]
+    },
+    {
+      "slug": "snake-game",
+      "repository": "PP2",
+      "title": "Snake",
+      "category": "Games & graphics",
+      "technologies": [
+        "Python",
+        "Pygame"
+      ],
+      "status": "published",
+      "source_url": "https://github.com/medetkhanaruzhan/PP2/tree/main/Lab08",
+      "translations": {
+        "en": {
+          "title": "Snake",
+          "summary": "A Pygame Snake exercise with movement, food generation and collision checks, with a later laboratory iteration.",
+          "body": "A Pygame Snake exercise with movement, food generation and collision checks, with a later laboratory iteration.",
+          "contribution": ""
+        },
+        "kk": {
+          "title": "Snake",
+          "summary": "Қозғалыс, тамақ генерациясы және соқтығысуды тексеруі бар, кейінгі зертханалық нұсқасы да сақталған Pygame Snake жаттығуы.",
+          "body": "Қозғалыс, тамақ генерациясы және соқтығысуды тексеруі бар, кейінгі зертханалық нұсқасы да сақталған Pygame Snake жаттығуы.",
+          "contribution": ""
+        },
+        "ru": {
+          "title": "Snake",
+          "summary": "Snake на Pygame: движение, генерация еды и проверка столкновений; в репозитории есть следующая лабораторная версия.",
+          "body": "Snake на Pygame: движение, генерация еды и проверка столкновений; в репозитории есть следующая лабораторная версия.",
+          "contribution": ""
+        },
+        "nl": {
+          "title": "Snake",
+          "summary": "Een Snake-oefening in Pygame met beweging, voedselgeneratie en botsingscontrole; er is ook een latere labversie.",
+          "body": "Een Snake-oefening in Pygame met beweging, voedselgeneratie en botsingscontrole; er is ook een latere labversie.",
+          "contribution": ""
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/PP2/tree/main/Lab08"
+      ]
+    },
+    {
+      "slug": "paint-app",
+      "repository": "PP2",
+      "title": "Paint",
+      "category": "Games & graphics",
+      "technologies": [
+        "Python",
+        "Pygame"
+      ],
+      "status": "published",
+      "source_url": "https://github.com/medetkhanaruzhan/PP2/blob/main/Lab08/paint.py",
+      "translations": {
+        "en": {
+          "title": "Paint",
+          "summary": "A small interactive drawing application, with a second version in Lab09.",
+          "body": "A small interactive drawing application, with a second version in Lab09.",
+          "contribution": ""
+        },
+        "kk": {
+          "title": "Paint",
+          "summary": "Lab09 ішінде екінші нұсқасы бар шағын интерактивті сурет салу қосымшасы.",
+          "body": "Lab09 ішінде екінші нұсқасы бар шағын интерактивті сурет салу қосымшасы.",
+          "contribution": ""
+        },
+        "ru": {
+          "title": "Paint",
+          "summary": "Небольшое интерактивное приложение для рисования; в Lab09 есть вторая версия.",
+          "body": "Небольшое интерактивное приложение для рисования; в Lab09 есть вторая версия.",
+          "contribution": ""
+        },
+        "nl": {
+          "title": "Paint",
+          "summary": "Een kleine interactieve tekenapp, met een tweede versie in Lab09.",
+          "body": "Een kleine interactieve tekenapp, met een tweede versie in Lab09.",
+          "contribution": ""
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/PP2/blob/main/Lab08/paint.py"
+      ]
+    },
+    {
+      "slug": "racer-game",
+      "repository": "PP2",
+      "title": "Racer",
+      "category": "Games & graphics",
+      "technologies": [
+        "Python",
+        "Pygame"
+      ],
+      "status": "published",
+      "source_url": "https://github.com/medetkhanaruzhan/PP2/blob/main/Lab08/racer.py",
+      "translations": {
+        "en": {
+          "title": "Racer",
+          "summary": "An arcade driving exercise using player, enemy and coin objects.",
+          "body": "An arcade driving exercise using player, enemy and coin objects.",
+          "contribution": ""
+        },
+        "kk": {
+          "title": "Racer",
+          "summary": "Ойыншы, қарсылас және монета объектілерін қолданатын аркадалық көлік жүргізу жаттығуы.",
+          "body": "Ойыншы, қарсылас және монета объектілерін қолданатын аркадалық көлік жүргізу жаттығуы.",
+          "contribution": ""
+        },
+        "ru": {
+          "title": "Racer",
+          "summary": "Аркадная учебная игра с объектами игрока, противников и монет.",
+          "body": "Аркадная учебная игра с объектами игрока, противников и монет.",
+          "contribution": ""
+        },
+        "nl": {
+          "title": "Racer",
+          "summary": "Een arcade-rijoefening met objecten voor de speler, tegenstanders en munten.",
+          "body": "Een arcade-rijoefening met objecten voor de speler, tegenstanders en munten.",
+          "contribution": ""
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/PP2/blob/main/Lab08/racer.py"
+      ]
+    },
+    {
+      "slug": "analog-clock",
+      "repository": "PP2",
+      "title": "Analog Clock",
+      "category": "Games & graphics",
+      "technologies": [
+        "Python",
+        "Pygame"
+      ],
+      "status": "published",
+      "source_url": "https://github.com/medetkhanaruzhan/PP2/blob/main/Lab07/01.py",
+      "translations": {
+        "en": {
+          "title": "Analog Clock",
+          "summary": "An analog-clock exercise using real time and rotated clock hands.",
+          "body": "An analog-clock exercise using real time and rotated clock hands.",
+          "contribution": ""
+        },
+        "kk": {
+          "title": "Analog Clock",
+          "summary": "Нақты уақытты және бұрылатын тілдерді қолданатын аналогтық сағат жаттығуы.",
+          "body": "Нақты уақытты және бұрылатын тілдерді қолданатын аналогтық сағат жаттығуы.",
+          "contribution": ""
+        },
+        "ru": {
+          "title": "Analog Clock",
+          "summary": "Упражнение с аналоговыми часами, реальным временем и вращением стрелок.",
+          "body": "Упражнение с аналоговыми часами, реальным временем и вращением стрелок.",
+          "contribution": ""
+        },
+        "nl": {
+          "title": "Analog Clock",
+          "summary": "Een analoge klokoefening met actuele tijd en gedraaide wijzers.",
+          "body": "Een analoge klokoefening met actuele tijd en gedraaide wijzers.",
+          "contribution": ""
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/PP2/blob/main/Lab07/01.py"
+      ]
+    },
+    {
+      "slug": "music-player",
+      "repository": "PP2",
+      "title": "Music Player",
+      "category": "Games & graphics",
+      "technologies": [
+        "Python",
+        "Pygame"
+      ],
+      "status": "published",
+      "source_url": "https://github.com/medetkhanaruzhan/PP2/blob/main/Lab07/02.py",
+      "translations": {
+        "en": {
+          "title": "Music Player",
+          "summary": "A local music-player exercise with track loading. Only source code is linked; bundled music is not copied.",
+          "body": "A local music-player exercise with track loading. Only source code is linked; bundled music is not copied.",
+          "contribution": ""
+        },
+        "kk": {
+          "title": "Music Player",
+          "summary": "Тректерді жүктейтін жергілікті музыкалық ойнатқыш жаттығуы. Тек кодқа сілтеме берілген, музыка көшірілмейді.",
+          "body": "Тректерді жүктейтін жергілікті музыкалық ойнатқыш жаттығуы. Тек кодқа сілтеме берілген, музыка көшірілмейді.",
+          "contribution": ""
+        },
+        "ru": {
+          "title": "Music Player",
+          "summary": "Учебный локальный музыкальный плеер с загрузкой треков. Добавлена только ссылка на код, музыка не копируется.",
+          "body": "Учебный локальный музыкальный плеер с загрузкой треков. Добавлена только ссылка на код, музыка не копируется.",
+          "contribution": ""
+        },
+        "nl": {
+          "title": "Music Player",
+          "summary": "Een lokale muziekspeler-oefening met het laden van nummers. Alleen broncode wordt gelinkt; muziek wordt niet gekopieerd.",
+          "body": "Een lokale muziekspeler-oefening met het laden van nummers. Alleen broncode wordt gelinkt; muziek wordt niet gekopieerd.",
+          "contribution": ""
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/PP2/blob/main/Lab07/02.py"
+      ]
+    },
+    {
+      "slug": "postgres-phonebook",
+      "repository": "PP2",
+      "title": "PostgreSQL Phonebook",
+      "category": "Python & data",
+      "technologies": [
+        "Python",
+        "PostgreSQL"
+      ],
+      "status": "published",
+      "source_url": "https://github.com/medetkhanaruzhan/PP2/blob/main/Lab11/suppliers/phonebook.py",
+      "translations": {
+        "en": {
+          "title": "PostgreSQL Phonebook",
+          "summary": "A command-line phonebook with CSV import, search, updates, deletion and pagination.",
+          "body": "A command-line phonebook with CSV import, search, updates, deletion and pagination.",
+          "contribution": ""
+        },
+        "kk": {
+          "title": "PostgreSQL Phonebook",
+          "summary": "CSV импорты, іздеу, өзгерту, жою және беттеу мүмкіндіктері бар командалық жол телефон анықтамалығы.",
+          "body": "CSV импорты, іздеу, өзгерту, жою және беттеу мүмкіндіктері бар командалық жол телефон анықтамалығы.",
+          "contribution": ""
+        },
+        "ru": {
+          "title": "PostgreSQL Phonebook",
+          "summary": "Консольная телефонная книга с CSV-импортом, поиском, обновлением, удалением и пагинацией.",
+          "body": "Консольная телефонная книга с CSV-импортом, поиском, обновлением, удалением и пагинацией.",
+          "contribution": ""
+        },
+        "nl": {
+          "title": "PostgreSQL Phonebook",
+          "summary": "Een telefoonboek op de opdrachtregel met CSV-import, zoeken, bijwerken, verwijderen en paginering.",
+          "body": "Een telefoonboek op de opdrachtregel met CSV-import, zoeken, bijwerken, verwijderen en paginering.",
+          "contribution": ""
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/PP2/blob/main/Lab11/suppliers/phonebook.py"
+      ]
+    },
+    {
+      "slug": "angular-online-store",
+      "repository": "Web-Dev",
+      "title": "Angular Online Store",
+      "category": "Web applications",
+      "technologies": [
+        "Angular",
+        "TypeScript",
+        "HTML",
+        "CSS"
+      ],
+      "status": "published",
+      "source_url": "https://github.com/medetkhanaruzhan/Web-Dev/tree/main/lab5/online-store",
+      "translations": {
+        "en": {
+          "title": "Angular Online Store",
+          "summary": "An academic online-store frontend built with Angular and TypeScript.",
+          "body": "An academic online-store frontend built with Angular and TypeScript.",
+          "contribution": ""
+        },
+        "kk": {
+          "title": "Angular Online Store",
+          "summary": "Angular және TypeScript арқылы жасалған оқу интернет-дүкенінің фронтенді.",
+          "body": "Angular және TypeScript арқылы жасалған оқу интернет-дүкенінің фронтенді.",
+          "contribution": ""
+        },
+        "ru": {
+          "title": "Angular Online Store",
+          "summary": "Учебный фронтенд интернет-магазина на Angular и TypeScript.",
+          "body": "Учебный фронтенд интернет-магазина на Angular и TypeScript.",
+          "contribution": ""
+        },
+        "nl": {
+          "title": "Angular Online Store",
+          "summary": "Een academische webwinkelfrontend met Angular en TypeScript.",
+          "body": "Een academische webwinkelfrontend met Angular en TypeScript.",
+          "contribution": ""
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/Web-Dev/tree/main/lab5/online-store"
+      ]
+    },
+    {
+      "slug": "django-shop-api",
+      "repository": "Web-Dev",
+      "title": "Django Shop API",
+      "category": "Web applications",
+      "technologies": [
+        "Python",
+        "Django",
+        "Django REST Framework"
+      ],
+      "status": "published",
+      "source_url": "https://github.com/medetkhanaruzhan/Web-Dev/tree/main/lab10",
+      "translations": {
+        "en": {
+          "title": "Django Shop API",
+          "summary": "A shop API exercise with Product and Category models, serializers and multiple view patterns.",
+          "body": "A shop API exercise with Product and Category models, serializers and multiple view patterns.",
+          "contribution": ""
+        },
+        "kk": {
+          "title": "Django Shop API",
+          "summary": "Product және Category модельдері, сериализаторлары және бірнеше view үлгісі бар дүкен API жаттығуы.",
+          "body": "Product және Category модельдері, сериализаторлары және бірнеше view үлгісі бар дүкен API жаттығуы.",
+          "contribution": ""
+        },
+        "ru": {
+          "title": "Django Shop API",
+          "summary": "Учебный API магазина с моделями Product и Category, сериализаторами и разными вариантами views.",
+          "body": "Учебный API магазина с моделями Product и Category, сериализаторами и разными вариантами views.",
+          "contribution": ""
+        },
+        "nl": {
+          "title": "Django Shop API",
+          "summary": "Een winkel-API-oefening met Product- en Category-modellen, serializers en verschillende viewpatronen.",
+          "body": "Een winkel-API-oefening met Product- en Category-modellen, serializers en verschillende viewpatronen.",
+          "contribution": ""
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/Web-Dev/tree/main/lab10"
+      ]
+    },
+    {
+      "slug": "csv-parser",
+      "repository": "Cloud-computing-for-BigData",
+      "title": "CSV Parser",
+      "category": "Python & data",
+      "technologies": [
+        "Python"
+      ],
+      "status": "published",
+      "source_url": "https://github.com/medetkhanaruzhan/Cloud-computing-for-BigData/tree/main/TSIS%202",
+      "translations": {
+        "en": {
+          "title": "CSV Parser",
+          "summary": "Two iterations of a CSV parser, including validation and logging support.",
+          "body": "Two iterations of a CSV parser, including validation and logging support.",
+          "contribution": ""
+        },
+        "kk": {
+          "title": "CSV Parser",
+          "summary": "Валидация мен логтау қолдауы бар CSV парсерінің екі итерациясы.",
+          "body": "Валидация мен логтау қолдауы бар CSV парсерінің екі итерациясы.",
+          "contribution": ""
+        },
+        "ru": {
+          "title": "CSV Parser",
+          "summary": "Две итерации CSV-парсера, включая поддержку валидации и логирования.",
+          "body": "Две итерации CSV-парсера, включая поддержку валидации и логирования.",
+          "contribution": ""
+        },
+        "nl": {
+          "title": "CSV Parser",
+          "summary": "Twee iteraties van een CSV-parser, met ondersteuning voor validatie en logging.",
+          "body": "Twee iteraties van een CSV-parser, met ondersteuning voor validatie en logging.",
+          "contribution": ""
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/Cloud-computing-for-BigData/tree/main/TSIS%202"
+      ]
+    },
+    {
+      "slug": "availability-engine",
+      "repository": "Software-Engineering",
+      "title": "Availability Engine Practice",
+      "category": "Coursework",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vitest"
+      ],
+      "status": "published",
+      "source_url": "https://github.com/medetkhanaruzhan/Software-Engineering",
+      "translations": {
+        "en": {
+          "title": "Availability Engine Practice",
+          "summary": "An earlier room-availability checker with validation logic and mutation-testing coursework, related to Smart Campus.",
+          "body": "An earlier room-availability checker with validation logic and mutation-testing coursework, related to Smart Campus.",
+          "contribution": ""
+        },
+        "kk": {
+          "title": "Availability Engine Practice",
+          "summary": "Smart Campus-пен байланысты, тексеру логикасы және мутациялық тестілеу жұмыстары бар ертерек аудитория қолжетімділігін тексеру құралы.",
+          "body": "Smart Campus-пен байланысты, тексеру логикасы және мутациялық тестілеу жұмыстары бар ертерек аудитория қолжетімділігін тексеру құралы.",
+          "contribution": ""
+        },
+        "ru": {
+          "title": "Availability Engine Practice",
+          "summary": "Ранняя учебная версия проверки аудиторий с валидацией и работами по mutation testing, связанная со Smart Campus.",
+          "body": "Ранняя учебная версия проверки аудиторий с валидацией и работами по mutation testing, связанная со Smart Campus.",
+          "contribution": ""
+        },
+        "nl": {
+          "title": "Availability Engine Practice",
+          "summary": "Een eerdere oefening voor ruimtebeschikbaarheid met validatie en mutation-testingwerk, gerelateerd aan Smart Campus.",
+          "body": "Een eerdere oefening voor ruimtebeschikbaarheid met validatie en mutation-testingwerk, gerelateerd aan Smart Campus.",
+          "contribution": ""
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/Software-Engineering"
+      ]
+    },
+    {
+      "slug": "architecture-diagrams",
+      "repository": "qwerty",
+      "title": "API & Frontend Diagrams",
+      "category": "System design",
+      "technologies": [
+        "draw.io"
+      ],
+      "status": "published",
+      "source_url": "https://github.com/medetkhanaruzhan/qwerty",
+      "translations": {
+        "en": {
+          "title": "API & Frontend Diagrams",
+          "summary": "A small repository containing an editable draw.io diagram and a frontend diagram export.",
+          "body": "A small repository containing an editable draw.io diagram and a frontend diagram export.",
+          "contribution": ""
+        },
+        "kk": {
+          "title": "API & Frontend Diagrams",
+          "summary": "Өңделетін draw.io диаграммасы мен фронтенд диаграммасының экспорты сақталған шағын репозиторий.",
+          "body": "Өңделетін draw.io диаграммасы мен фронтенд диаграммасының экспорты сақталған шағын репозиторий.",
+          "contribution": ""
+        },
+        "ru": {
+          "title": "API & Frontend Diagrams",
+          "summary": "Небольшой репозиторий с редактируемой draw.io-диаграммой и экспортом схемы фронтенда.",
+          "body": "Небольшой репозиторий с редактируемой draw.io-диаграммой и экспортом схемы фронтенда.",
+          "contribution": ""
+        },
+        "nl": {
+          "title": "API & Frontend Diagrams",
+          "summary": "Een kleine repository met een bewerkbaar draw.io-diagram en een export van een frontenddiagram.",
+          "body": "Een kleine repository met een bewerkbaar draw.io-diagram en een export van een frontenddiagram.",
+          "contribution": ""
+        }
+      },
+      "sources": [
+        "https://github.com/medetkhanaruzhan/qwerty"
+      ]
+    }
+  ],
+  "pending": [],
+  "excluded": [],
+  "owner_confirmations": {
+    "date": "2026-12-06",
+    "Scrawl": "Backend development",
+    "Student-Marketplace": "RBAC/frontend/authentication/authorization/messaging"
+  }
+}

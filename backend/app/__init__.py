@@ -103,4 +103,6 @@ def create_app(overrides=None):
 
     from .services.seed import register_commands
     register_commands(app)
+    from .services.github_import import register_import
+    register_import(app)
     return app

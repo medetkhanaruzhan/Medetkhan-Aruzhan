@@ -90,10 +90,10 @@ def test_seed_idempotency_and_human_edits(app,client):
         assert count>30
         assert seed_content(True)==0
         row=db.session.execute(db.select(ContentItem).filter_by(slug="home-01")).scalar_one()
-        row.translations[0].body="Human-reviewed name"
+        next(t for t in row.translations if t.locale=="en").body="Human-reviewed name"
         db.session.commit()
         assert seed_content(True)==0
-        assert db.session.get(ContentItem,row.id).translations[0].body=="Human-reviewed name"
+        assert next(t for t in db.session.get(ContentItem,row.id).translations if t.locale=="en").body=="Human-reviewed name"
     assert len(client.get("/api/subjects").json)==29
     assert len(client.get("/api/skills").json)==1
 

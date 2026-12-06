@@ -50,7 +50,7 @@ def published(kind=None):
 
 
 def snapshot(locale):
-    items = [item for item in published() if item.kind != "skill" or item.skill_evidence != "suggested"]
+    items = [item for item in published() if item.kind != "skill" or (item.skill_evidence != "suggested" and item.category != "repository-technology")]
     records = [record(item, locale) for item in items if item.kind != "project"]
     # Stable T2 IDs are preserved in the content slug.
     for row in records:

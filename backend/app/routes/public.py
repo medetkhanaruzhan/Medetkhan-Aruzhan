@@ -42,7 +42,7 @@ def listing(resource):
     if resource not in RESOURCES:
         abort(404)
     lang = locale()
-    rows = [record(i, lang) for i in published(RESOURCES[resource]) if i.kind != "skill" or i.skill_evidence != "suggested"]
+    rows = [record(i, lang) for i in published(RESOURCES[resource]) if i.kind != "skill" or (i.skill_evidence != "suggested" and i.category != "repository-technology")]
     if resource == "social-links":
         return jsonify([{"label": r["text"], "url": r["value"]} for r in rows if r["value"]])
     return jsonify(rows)
